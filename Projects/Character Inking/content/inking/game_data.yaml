@@ -1,0 +1,68 @@
+version: 1
+modules:
+  - entries:
+      Characters/Rengar/Skins/Skin0:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Base_MD_Material
+
+      Characters/Rengar/Skins/Skin1:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Predator_Base_MD_Material
+
+      Characters/Rengar/Skins/Skin2:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: defaultMat1
+
+      Characters/Rengar/Skins/Skin3:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: SW_Rengar_MAT
+
+      Characters/Rengar/Skins/Skin4:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Predator_Base_MD_Material
+
+      Characters/Rengar/Skins/Skin5:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Predator_Base_MD_Material
+
+      Characters/Rengar/Skins/Skin6:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Predator_Base_MD_Material
+
+      Characters/Rengar/Skins/Skin7:
+        skinMeshProperties.OutlineCategorySubmeshes:
+          - !embed(CharacterOutlineSubmeshes)
+            category: Jade_Inking
+            Submeshes: Rengar_Predator_Base_MD_Material
+
+  - target: data/characters/rengar/old_allskins.bin
+    objects:
+      Jade_Inking:
+        class: CharacterOutlineCategory
+        set:
+          Material: !link Jade_Inking_Mat
+
+      Jade_Inking_Mat:
+        class: StaticMaterialDef
+        set:
+          name: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:name'
+          samplerValues: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:samplerValues'
+          paramValues: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:paramValues'
+          shaderMacros: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:shaderMacros'
+          techniques: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:techniques'
+          childTechniques: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:childTechniques'
+          dynamicMaterial: !ref 'Maps/Shipping/Map453/Materials/Jade_CharacterOutline_Default_inst:dynamicMaterial'
