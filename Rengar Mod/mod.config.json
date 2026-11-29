@@ -6,6 +6,12 @@
   "authors": [
     "BACKSTAB ZedVeZed Renghub"
   ],
+  "tags": [
+    "champion-skin"
+  ],
+  "champions": [
+    "Rengar"
+  ],
   "layers": [
     {
       "name": "base",
