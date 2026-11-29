@@ -5,47 +5,55 @@
 			<ChildrenList>
 				<SoundBank Name="old_sfx_audio" ID="{1B116D7F-384A-4ACD-A1FA-2C4B87E03614}">
 					<ObjectInclusionList>
+						<ObjectRef Name="RengarE_OC_3" ID="{9553751C-7C31-4023-8A9F-9A42FF43B163}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OnAttack_1" ID="{CC117BD2-ADCB-4027-B5A8-802D90A0A62E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="P_Leap_Grass_2" ID="{35DC7F47-8292-4053-AF31-C25E05CF1DBF}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OH_2" ID="{71EEEEE4-C9C8-40B9-B8B1-5C0BA500F5F5}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OML_2" ID="{81D67C6A-ABA5-4108-ACA8-46B1C6FCD989}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarEEmp_OML_3" ID="{6ED4FAF7-F0D0-416A-BF57-9EB4D13E44C2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OC_1" ID="{0B7668E0-C923-41AD-AFE6-E66CC7632F75}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OH_3" ID="{59FE4F50-92A4-41C6-A499-32412EE6284A}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarEEmp_OML_4" ID="{98011692-6A5F-4244-9184-EFB0B319E367}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OML_4" ID="{1BE6F46F-702A-4228-8636-F1DBCB60EC31}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="P_FeroNEW" ID="{1115ADD1-98CD-4267-80C7-6F991E0A4321}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OML_1" ID="{16F3CA20-B4AF-42F6-AF89-9D8551C5F1A6}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OML_4" ID="{2210D35B-39DA-4328-AC2C-A921499D1DB9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarE_OC_4" ID="{8A15CB75-B41A-437E-B593-3B99ED6669E4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OH_2" ID="{C6E1DD81-4A12-43EA-AC67-4864D2FF1B16}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OH_1" ID="{1D237401-0274-43FC-87F3-8258D189CE12}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_Stab_4" ID="{8CDF7C9E-4D32-455A-B368-AE107DDCE010}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarE_OC_2" ID="{631F43DF-10FA-4568-9CCB-778B702635E7}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarE_OC_1" ID="{BF28111C-F010-4596-A3D5-82C1E787A856}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="QEmp_Stab_1" ID="{02E74E5B-B788-45B7-8150-2F905C21B37F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OML_3" ID="{16A6CC43-4865-4606-948A-670169669600}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_Stab_1" ID="{113F0488-19AF-46B6-979B-899AD4749F0C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarEEmp_OH_1" ID="{44BFE114-6E84-4716-810D-9A0B40B0FAF2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_Stab_2" ID="{D6A67879-B301-47A6-B8A8-21E4064C48C4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="WEmp_Heal" ID="{6974BFF9-61A1-4903-B4AB-E50D2360E022}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OnAttack_4" ID="{76099219-9B87-4911-80D0-A88BD7538185}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarE_onhit_3" ID="{261E9304-D121-493D-9023-57CDFBD862E2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OH_4" ID="{6CB82B2B-2764-495F-BEE1-CFC9FFA7A632}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="W_ArmrNEW_1" ID="{FA5ABF90-7E58-4962-AD5A-1A0A71FB568E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="QEmp_Stab_2" ID="{D6B64D93-2D3A-49AA-A9C5-BE15A3522A91}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="W_RoarNEW_1" ID="{5E30D4BF-08CD-49AF-8123-7D54C47A9B5E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OH_3" ID="{572EE94F-0788-4A07-903B-449A472E0890}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="QEmp_Stab_3" ID="{EDFB04EB-C619-4A38-B57F-5A2BCAB2A5C7}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="P_Dash_1" ID="{FEE5CD93-DE28-4A96-87B2-1F0CB069D212}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="RengarE_onhit_1" ID="{6AEA052F-22D8-4AA2-AAE0-72B13749FA60}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OC_3" ID="{D9F0D58D-62F0-4AD6-8250-5768ED1F4C98}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OnAttack_3" ID="{41312C08-1A67-4AF1-B4DE-75FF71C87A64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarEEmp_OH_3" ID="{FB3BBBFB-AA19-4C3E-A411-6EDC66EE9622}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarE_onhit_4" ID="{34A02B30-78A8-4BC4-A66A-0E8A417183E0}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="RengarE_OML" ID="{59979036-8F45-4C6F-BB8A-55B4CE3CC590}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-						<ObjectRef Name="RengarE_OC_3" ID="{6682D3BB-08B8-4C81-A51D-91B4162B50FC}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="W_RoarNEW_2" ID="{4191FFF4-764D-4CA1-87ED-18D2765C7EEB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="P_Leap_Grass_1" ID="{A38A4B5A-7E31-4CC6-A580-D56DF729F17F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="RengarE_onhit_2" ID="{CC07DBBB-C878-4D3E-A0F8-A94B5A1EC1F9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OH_1" ID="{EBBE8B1D-D63F-4D5C-94F9-3CF708986BA3}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarE_OC_4" ID="{FA54EFF9-3D62-4D72-A695-C5C6DD13765A}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OnAttack_2" ID="{CBDCDFD4-2FF5-4D7B-8241-1124803AAF0D}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="HeadhunterEEmp_OML_3" ID="{1CAA1A77-46C6-4D9F-A0E4-A92D77A552DF}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_OC_2" ID="{39E892D8-27D1-4E01-9E88-F2B1EEEE3AD3}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="W_ArmrNEW_2" ID="{34C94265-2CCD-4E8A-A865-3BC15D1F863A}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OH_4" ID="{DBA57DFE-0A32-4E90-8DFA-C60A35C6B17F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OML_2" ID="{70F9EA77-8F94-4E9A-B78B-FFFE7D6D4EC6}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="P_Dash_2" ID="{1084A436-B2AB-4F05-8C90-E11ADF6D0F2D}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="W_RoarNEW_3" ID="{34E85532-8345-4F64-8568-490342C266B1}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+						<ObjectRef Name="RengarEEmp_OML_1" ID="{4587DFC4-329A-4F6B-BE2B-2B1A7D9CE4A2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="Q_Stab_3" ID="{D363C81E-E1C7-4FCB-8B3B-1590EC623983}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 						<ObjectRef Name="QEmp_Stab_4" ID="{BE482B82-2D0C-4FDE-9CFE-8E335360EE8D}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
 					</ObjectInclusionList>

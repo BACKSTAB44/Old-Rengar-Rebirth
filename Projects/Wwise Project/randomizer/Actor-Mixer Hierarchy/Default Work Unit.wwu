@@ -979,7 +979,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="RengarE_OC_3" ID="{6682D3BB-08B8-4C81-A51D-91B4162B50FC}" ShortID="963920341">
+						<Sound Name="RengarE_OC_1" ID="{BF28111C-F010-4596-A3D5-82C1E787A856}" ShortID="144386726">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -989,7 +989,51 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarE_OC_3" ID="{204BE6AD-ED06-44E2-8AB5-3B61B5FCB9E5}">
+								<AudioFileSource Name="RengarE_OC_1" ID="{96146003-E5D2-45DB-AC10-232F94C1D622}">
+									<Language>SFX</Language>
+									<AudioFile>RengarE_OC_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="807475615"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarE_OC_1" ID="{96146003-E5D2-45DB-AC10-232F94C1D622}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarE_OC_2" ID="{631F43DF-10FA-4568-9CCB-778B702635E7}" ShortID="423668004">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarE_OC_2" ID="{E55B9E95-60A0-440C-B85B-A12B261381F7}">
+									<Language>SFX</Language>
+									<AudioFile>RengarE_OC_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="893708859"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarE_OC_2" ID="{E55B9E95-60A0-440C-B85B-A12B261381F7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarE_OC_3" ID="{9553751C-7C31-4023-8A9F-9A42FF43B163}" ShortID="1029349853">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarE_OC_3" ID="{FED18D47-CA72-428B-87CD-78E01E7968E1}">
 									<Language>SFX</Language>
 									<AudioFile>RengarE_OC_3.wav</AudioFile>
 									<MediaIDList>
@@ -998,10 +1042,10 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarE_OC_3" ID="{204BE6AD-ED06-44E2-8AB5-3B61B5FCB9E5}" Platform="Linked"/>
+								<ActiveSource Name="RengarE_OC_3" ID="{FED18D47-CA72-428B-87CD-78E01E7968E1}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="RengarE_OC_4" ID="{8A15CB75-B41A-437E-B593-3B99ED6669E4}" ShortID="851295412">
+						<Sound Name="RengarE_OC_4" ID="{FA54EFF9-3D62-4D72-A695-C5C6DD13765A}" ShortID="770529434">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -1011,7 +1055,7 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarE_OC_4" ID="{253433D9-7C36-4B21-BCE0-BF936ACECEB7}">
+								<AudioFileSource Name="RengarE_OC_4" ID="{3B53B1BB-BA86-4CBC-92F9-EB572463ADC6}">
 									<Language>SFX</Language>
 									<AudioFile>RengarE_OC_4.wav</AudioFile>
 									<MediaIDList>
@@ -1020,7 +1064,7 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarE_OC_4" ID="{253433D9-7C36-4B21-BCE0-BF936ACECEB7}" Platform="Linked"/>
+								<ActiveSource Name="RengarE_OC_4" ID="{3B53B1BB-BA86-4CBC-92F9-EB572463ADC6}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
@@ -1171,6 +1215,50 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="RengarE_onhit_2" ID="{318659CB-FCA2-4FBE-9C3B-7B7EEC21148B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarE_onhit_3" ID="{261E9304-D121-493D-9023-57CDFBD862E2}" ShortID="654424753">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarE_onhit_3" ID="{5D40A50D-8D2C-44DE-A84C-D118C0FAEE29}">
+									<Language>SFX</Language>
+									<AudioFile>RengarE_onhit_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="512393751"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarE_onhit_3" ID="{5D40A50D-8D2C-44DE-A84C-D118C0FAEE29}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarE_onhit_4" ID="{34A02B30-78A8-4BC4-A66A-0E8A417183E0}" ShortID="317519366">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarE_onhit_4" ID="{A7B3CB4F-068D-4C70-9362-1E066DB0F172}">
+									<Language>SFX</Language>
+									<AudioFile>RengarE_onhit_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="378530708"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarE_onhit_4" ID="{A7B3CB4F-068D-4C70-9362-1E066DB0F172}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
@@ -1475,7 +1563,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="RengarEEmp_OH_1" ID="{44BFE114-6E84-4716-810D-9A0B40B0FAF2}" ShortID="721561317">
+						<Sound Name="RengarEEmp_OH_1" ID="{1D237401-0274-43FC-87F3-8258D189CE12}" ShortID="445774714">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -1485,7 +1573,7 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarEEmp_OH_1" ID="{AD374FBC-82C7-4586-B01C-F078B9EBBC04}">
+								<AudioFileSource Name="RengarEEmp_OH_1" ID="{D63C40F9-05E0-4E71-BCDF-6908BB6D6A4C}">
 									<Language>SFX</Language>
 									<AudioFile>RengarEEmp_OH_1.wav</AudioFile>
 									<MediaIDList>
@@ -1494,10 +1582,10 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarEEmp_OH_1" ID="{AD374FBC-82C7-4586-B01C-F078B9EBBC04}" Platform="Linked"/>
+								<ActiveSource Name="RengarEEmp_OH_1" ID="{D63C40F9-05E0-4E71-BCDF-6908BB6D6A4C}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="RengarEEmp_OH_3" ID="{FB3BBBFB-AA19-4C3E-A411-6EDC66EE9622}" ShortID="338649993">
+						<Sound Name="RengarEEmp_OH_2" ID="{71EEEEE4-C9C8-40B9-B8B1-5C0BA500F5F5}" ShortID="358808198">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -1507,7 +1595,29 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarEEmp_OH_3" ID="{B529C781-CF20-4D3D-8386-BCBF19839A0D}">
+								<AudioFileSource Name="RengarEEmp_OH_2" ID="{8AFB33BB-8702-4BCB-8971-8D429AF6CCCB}">
+									<Language>SFX</Language>
+									<AudioFile>RengarEEmp_OH_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="538901060"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarEEmp_OH_2" ID="{8AFB33BB-8702-4BCB-8971-8D429AF6CCCB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarEEmp_OH_3" ID="{572EE94F-0788-4A07-903B-449A472E0890}" ShortID="886098768">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarEEmp_OH_3" ID="{19BE9FDC-80C9-4E4B-81FD-405F0EBEA4F8}">
 									<Language>SFX</Language>
 									<AudioFile>RengarEEmp_OH_3.wav</AudioFile>
 									<MediaIDList>
@@ -1516,7 +1626,29 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarEEmp_OH_3" ID="{B529C781-CF20-4D3D-8386-BCBF19839A0D}" Platform="Linked"/>
+								<ActiveSource Name="RengarEEmp_OH_3" ID="{19BE9FDC-80C9-4E4B-81FD-405F0EBEA4F8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarEEmp_OH_4" ID="{DBA57DFE-0A32-4E90-8DFA-C60A35C6B17F}" ShortID="491705933">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarEEmp_OH_4" ID="{BB242B18-3B0B-41FA-8287-74CD69429F1F}">
+									<Language>SFX</Language>
+									<AudioFile>RengarEEmp_OH_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="245970227"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarEEmp_OH_4" ID="{BB242B18-3B0B-41FA-8287-74CD69429F1F}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
@@ -1561,7 +1693,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="RengarEEmp_OML_3" ID="{6ED4FAF7-F0D0-416A-BF57-9EB4D13E44C2}" ShortID="868754491">
+						<Sound Name="RengarEEmp_OML_1" ID="{4587DFC4-329A-4F6B-BE2B-2B1A7D9CE4A2}" ShortID="319099455">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -1571,7 +1703,51 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarEEmp_OML_3" ID="{FB9352DF-BB86-4E5A-93FB-34FDA2CCE87E}">
+								<AudioFileSource Name="RengarEEmp_OML_1" ID="{EEE183BE-751D-4E46-A2EA-2DAE9B426966}">
+									<Language>SFX</Language>
+									<AudioFile>RengarEEmp_OML_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="188191846"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarEEmp_OML_1" ID="{EEE183BE-751D-4E46-A2EA-2DAE9B426966}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarEEmp_OML_2" ID="{70F9EA77-8F94-4E9A-B78B-FFFE7D6D4EC6}" ShortID="632485605">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarEEmp_OML_2" ID="{661AFE36-4C8E-4019-9EBC-A0A6A4C2C3C2}">
+									<Language>SFX</Language>
+									<AudioFile>RengarEEmp_OML_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="851874346"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="RengarEEmp_OML_2" ID="{661AFE36-4C8E-4019-9EBC-A0A6A4C2C3C2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="RengarEEmp_OML_3" ID="{16A6CC43-4865-4606-948A-670169669600}" ShortID="476416411">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="RengarEEmp_OML_3" ID="{B7BBBFC1-B4B7-4D58-B6AC-499ABB177689}">
 									<Language>SFX</Language>
 									<AudioFile>RengarEEmp_OML_3.wav</AudioFile>
 									<MediaIDList>
@@ -1580,10 +1756,10 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarEEmp_OML_3" ID="{FB9352DF-BB86-4E5A-93FB-34FDA2CCE87E}" Platform="Linked"/>
+								<ActiveSource Name="RengarEEmp_OML_3" ID="{B7BBBFC1-B4B7-4D58-B6AC-499ABB177689}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="RengarEEmp_OML_4" ID="{98011692-6A5F-4244-9184-EFB0B319E367}" ShortID="891647837">
+						<Sound Name="RengarEEmp_OML_4" ID="{1BE6F46F-702A-4228-8636-F1DBCB60EC31}" ShortID="953599519">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -1593,7 +1769,7 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="RengarEEmp_OML_4" ID="{29E52092-854B-4738-A100-D8EB2F7EBE17}">
+								<AudioFileSource Name="RengarEEmp_OML_4" ID="{83FBBDEB-9665-4206-B672-C4AC9C81B981}">
 									<Language>SFX</Language>
 									<AudioFile>RengarEEmp_OML_4.wav</AudioFile>
 									<MediaIDList>
@@ -1602,7 +1778,7 @@
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="RengarEEmp_OML_4" ID="{29E52092-854B-4738-A100-D8EB2F7EBE17}" Platform="Linked"/>
+								<ActiveSource Name="RengarEEmp_OML_4" ID="{83FBBDEB-9665-4206-B672-C4AC9C81B981}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
