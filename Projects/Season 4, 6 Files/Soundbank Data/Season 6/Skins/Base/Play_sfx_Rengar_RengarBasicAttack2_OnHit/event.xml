@@ -1,0 +1,3025 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SoundEvent skin="Base" name="Play_sfx_Rengar_RengarBasicAttack2_OnHit" eventIndex="0275" eventId="3944749384">
+  <Files>
+    <TxtpFiles>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack2_OnHit-0275-event [impact_material=Metal] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack2_OnHit-0275-event [impact_material=Stone] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack2_OnHit-0275-event [impact_material=Wood] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack2_OnHit-0275-event [impact_material=flesh] {r} {d}.txtp"/>
+    </TxtpFiles>
+    <WemFiles count="16">
+      <Wem file="wems/1070872980/446334907.wem" id="446334907"/>
+      <Wem file="wems/1070872980/774789221.wem" id="774789221"/>
+      <Wem file="wems/1070872980/805802863.wem" id="805802863"/>
+      <Wem file="wems/1070872980/809692764.wem" id="809692764"/>
+      <Wem file="wems/19378665/389892028.wem" id="389892028"/>
+      <Wem file="wems/19378665/516565708.wem" id="516565708"/>
+      <Wem file="wems/19378665/71313816.wem" id="71313816"/>
+      <Wem file="wems/19378665/931874155.wem" id="931874155"/>
+      <Wem file="wems/428521287/377502607.wem" id="377502607"/>
+      <Wem file="wems/428521287/430629880.wem" id="430629880"/>
+      <Wem file="wems/428521287/56325493.wem" id="56325493"/>
+      <Wem file="wems/428521287/93136753.wem" id="93136753"/>
+      <Wem file="wems/678484099/1017736109.wem" id="1017736109"/>
+      <Wem file="wems/678484099/1054137726.wem" id="1054137726"/>
+      <Wem file="wems/678484099/356315846.wem" id="356315846"/>
+      <Wem file="wems/678484099/684673882.wem" id="684673882"/>
+    </WemFiles>
+  </Files>
+  <Wwise>
+    <ParentFirstHierarchy soundObjects="20" hierarchyObjects="29">
+<HierarchyNode type="CAkActorMixer" index="193" id="982537671" parentId="0">
+  <ObjectData>
+<obj na="CAkActorMixer" ix="193">
+				<fld ty="u8" na="eHircType" va="7" vf="0x07 [Actor-Mixer]"/>
+				<fld ty="u32" na="dwSectionSize" va="79" vf="0x4F"/>
+				<fld ty="sid" na="ulID" va="982537671"/>
+				<obj na="ActorMixerInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="211064428" hn="aazx97pe"/>
+						<fld ty="tid" na="DirectParentID" va="0"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="1" vf="0x01"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="1" vf="0x01">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="1"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+							<fld ty="u8" na="cbIs2DPositioningAvailable" va="0" vf="0x00"/>
+							<fld ty="u8" na="cbIs3DPositioningAvailable" va="1" vf="0x01"/>
+							<fld ty="u32" na="eType" va="1" vf="0x01 [2DPositioning]"/>
+							<fld ty="tid" na="uAttenuationID" va="134343538"/>
+							<fld ty="u8" na="bIsSpatialized" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsDynamic" va="1" vf="0x01"/>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="0"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="2522"/>
+						<fld ty="tid" na="ulChildID" va="2524"/>
+						<fld ty="tid" na="ulChildID" va="2526"/>
+						<fld ty="tid" na="ulChildID" va="2528"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <OtherChildReferences><ChildRef id="2522"/><ChildRef id="2526"/></OtherChildReferences>
+  <Children>
+<HierarchyNode type="CAkActorMixer" index="150" id="2524" parentId="982537671">
+  <ObjectData>
+<obj na="CAkActorMixer" ix="150">
+				<fld ty="u8" na="eHircType" va="7" vf="0x07 [Actor-Mixer]"/>
+				<fld ty="u32" na="dwSectionSize" va="54" vf="0x36"/>
+				<fld ty="sid" na="ulID" va="2524"/>
+				<obj na="ActorMixerInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="982537671"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="0"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="2"/>
+						<fld ty="tid" na="ulChildID" va="2525"/>
+						<fld ty="tid" na="ulChildID" va="908568032"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <OtherChildReferences><ChildRef id="2525"/></OtherChildReferences>
+  <Children>
+<HierarchyNode type="CAkSwitchCntr" index="149" id="908568032" parentId="2524">
+  <ObjectData>
+<obj na="CAkSwitchCntr" ix="149">
+				<fld ty="u8" na="eHircType" va="6" vf="0x06 [Switch Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="217" vf="0xD9"/>
+				<fld ty="sid" na="ulID" va="908568032"/>
+				<obj na="SwitchCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2524"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="0" vf="0x00 [Volume]"/>
+										<fld ty="uni" na="pValue" va="-11.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="0" vf="0x00 [Volume]"/>
+										<fld ty="uni" na="min" va="-2.0"/>
+										<fld ty="uni" na="max" va="0"/>
+									</obj>
+								</lst>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="0"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u32" na="eGroupType" va="0" vf="0x00 [Switch]"/>
+					<fld ty="tid" na="ulGroupID" va="1559186049" hn="Impact_Material"/>
+					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="Flesh"/>
+					<fld ty="u8" na="bIsContinuousValidation" va="0" vf="0x00"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="19378665"/>
+						<fld ty="tid" na="ulChildID" va="428521287"/>
+						<fld ty="tid" na="ulChildID" va="678484099"/>
+						<fld ty="tid" na="ulChildID" va="1070872980"/>
+					</obj>
+					<fld ty="u32" na="ulNumSwitchGroups" va="4"/>
+					<lst na="SwitchList" co="4">
+						<obj na="CAkSwitchPackage" ix="0">
+							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="Flesh"/>
+							<fld ty="u32" na="ulNumItems" va="1"/>
+							<obj na="NodeList">
+								<fld ty="tid" na="NodeID" va="428521287"/>
+							</obj>
+						</obj>
+						<obj na="CAkSwitchPackage" ix="1">
+							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="Metal"/>
+							<fld ty="u32" na="ulNumItems" va="1"/>
+							<obj na="NodeList">
+								<fld ty="tid" na="NodeID" va="19378665"/>
+							</obj>
+						</obj>
+						<obj na="CAkSwitchPackage" ix="2">
+							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="Stone"/>
+							<fld ty="u32" na="ulNumItems" va="1"/>
+							<obj na="NodeList">
+								<fld ty="tid" na="NodeID" va="678484099"/>
+							</obj>
+						</obj>
+						<obj na="CAkSwitchPackage" ix="3">
+							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="Wood"/>
+							<fld ty="u32" na="ulNumItems" va="1"/>
+							<obj na="NodeList">
+								<fld ty="tid" na="NodeID" va="1070872980"/>
+							</obj>
+						</obj>
+					</lst>
+					<fld ty="u32" na="ulNumSwitchParams" va="4"/>
+					<lst na="rParams" co="4">
+						<obj na="AkSwitchNodeParams" ix="0">
+							<fld ty="tid" na="ulNodeID" va="428521287"/>
+							<fld ty="u8" na="bIsFirstOnly" va="0" vf="0x00"/>
+							<fld ty="u8" na="bContinuePlayback" va="0" vf="0x00"/>
+							<fld ty="u32" na="eOnSwitchMode" va="1" vf="0x01 [Stop]"/>
+							<fld ty="s32" na="FadeOutTime" va="0"/>
+							<fld ty="s32" na="FadeInTime" va="0"/>
+						</obj>
+						<obj na="AkSwitchNodeParams" ix="1">
+							<fld ty="tid" na="ulNodeID" va="19378665"/>
+							<fld ty="u8" na="bIsFirstOnly" va="0" vf="0x00"/>
+							<fld ty="u8" na="bContinuePlayback" va="0" vf="0x00"/>
+							<fld ty="u32" na="eOnSwitchMode" va="1" vf="0x01 [Stop]"/>
+							<fld ty="s32" na="FadeOutTime" va="0"/>
+							<fld ty="s32" na="FadeInTime" va="0"/>
+						</obj>
+						<obj na="AkSwitchNodeParams" ix="2">
+							<fld ty="tid" na="ulNodeID" va="678484099"/>
+							<fld ty="u8" na="bIsFirstOnly" va="0" vf="0x00"/>
+							<fld ty="u8" na="bContinuePlayback" va="0" vf="0x00"/>
+							<fld ty="u32" na="eOnSwitchMode" va="1" vf="0x01 [Stop]"/>
+							<fld ty="s32" na="FadeOutTime" va="0"/>
+							<fld ty="s32" na="FadeInTime" va="0"/>
+						</obj>
+						<obj na="AkSwitchNodeParams" ix="3">
+							<fld ty="tid" na="ulNodeID" va="1070872980"/>
+							<fld ty="u8" na="bIsFirstOnly" va="0" vf="0x00"/>
+							<fld ty="u8" na="bContinuePlayback" va="0" vf="0x00"/>
+							<fld ty="u32" na="eOnSwitchMode" va="1" vf="0x01 [Stop]"/>
+							<fld ty="s32" na="FadeOutTime" va="0"/>
+							<fld ty="s32" na="FadeInTime" va="0"/>
+						</obj>
+					</lst>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkRanSeqCntr" index="133" id="19378665" parentId="908568032">
+  <ObjectData>
+<obj na="CAkRanSeqCntr" ix="133">
+				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="129" vf="0x81"/>
+				<fld ty="sid" na="ulID" va="19378665"/>
+				<obj na="RanSeqCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="908568032"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="0" vf="0x00 [Volume]"/>
+										<fld ty="uni" na="pValue" va="-1.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u16" na="sLoopCount" va="1"/>
+					<fld ty="u16" na="sLoopModMin" va="0"/>
+					<fld ty="u16" na="sLoopModMax" va="0"/>
+					<fld ty="f32" na="fTransitionTime" va="1000.0"/>
+					<fld ty="f32" na="fTransitionTimeModMin" va="0.0"/>
+					<fld ty="f32" na="fTransitionTimeModMax" va="0.0"/>
+					<fld ty="u16" na="wAvoidRepeatCount" va="0"/>
+					<fld ty="u8" na="eTransitionMode" va="0" vf="0x00 [Disabled]"/>
+					<fld ty="u8" na="eRandomMode" va="1" vf="0x01 [Shuffle]"/>
+					<fld ty="u8" na="eMode" va="0" vf="0x00 [Random]"/>
+					<fld ty="u8" na="_bIsUsingWeight" va="0" vf="0x00"/>
+					<fld ty="u8" na="bResetPlayListAtEachPlay" va="1" vf="0x01"/>
+					<fld ty="u8" na="bIsRestartBackward" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsContinuous" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsGlobal" va="1" vf="0x01"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="346011055"/>
+						<fld ty="tid" na="ulChildID" va="635357592"/>
+						<fld ty="tid" na="ulChildID" va="655705066"/>
+						<fld ty="tid" na="ulChildID" va="710695956"/>
+					</obj>
+					<obj na="CAkPlayList">
+						<fld ty="u16" na="ulPlayListItem" va="4"/>
+						<lst na="pItems" co="4">
+							<obj na="AkPlaylistItem" ix="0">
+								<fld ty="tid" na="ulPlayID" va="635357592"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="1">
+								<fld ty="tid" na="ulPlayID" va="710695956"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="2">
+								<fld ty="tid" na="ulPlayID" va="655705066"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="3">
+								<fld ty="tid" na="ulPlayID" va="346011055"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+						</lst>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkSound" index="129" id="346011055" parentId="19378665" sourceIds="71313816">
+  <ObjectData>
+<obj na="CAkSound" ix="129">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="346011055"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="71313816" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="194048" vf="0x2F600"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="7167" vf="0x1BFF"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="19378665"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="71313816" path="wems/19378665/71313816.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="130" id="635357592" parentId="19378665" sourceIds="931874155">
+  <ObjectData>
+<obj na="CAkSound" ix="130">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="635357592"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="931874155" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="173104" vf="0x2A430"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="6903" vf="0x1AF7"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="19378665"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="931874155" path="wems/19378665/931874155.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="131" id="655705066" parentId="19378665" sourceIds="389892028">
+  <ObjectData>
+<obj na="CAkSound" ix="131">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="655705066"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="389892028" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="187216" vf="0x2DB50"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="6832" vf="0x1AB0"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="19378665"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="389892028" path="wems/19378665/389892028.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="132" id="710695956" parentId="19378665" sourceIds="516565708">
+  <ObjectData>
+<obj na="CAkSound" ix="132">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="710695956"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="516565708" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="180016" vf="0x2BF30"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="7190" vf="0x1C16"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="19378665"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="516565708" path="wems/19378665/516565708.wem"/></MediaReferences>
+
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+<HierarchyNode type="CAkRanSeqCntr" index="138" id="428521287" parentId="908568032">
+  <ObjectData>
+<obj na="CAkRanSeqCntr" ix="138">
+				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="124" vf="0x7C"/>
+				<fld ty="sid" na="ulID" va="428521287"/>
+				<obj na="RanSeqCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="908568032"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u16" na="sLoopCount" va="1"/>
+					<fld ty="u16" na="sLoopModMin" va="0"/>
+					<fld ty="u16" na="sLoopModMax" va="0"/>
+					<fld ty="f32" na="fTransitionTime" va="1000.0"/>
+					<fld ty="f32" na="fTransitionTimeModMin" va="0.0"/>
+					<fld ty="f32" na="fTransitionTimeModMax" va="0.0"/>
+					<fld ty="u16" na="wAvoidRepeatCount" va="0"/>
+					<fld ty="u8" na="eTransitionMode" va="0" vf="0x00 [Disabled]"/>
+					<fld ty="u8" na="eRandomMode" va="1" vf="0x01 [Shuffle]"/>
+					<fld ty="u8" na="eMode" va="0" vf="0x00 [Random]"/>
+					<fld ty="u8" na="_bIsUsingWeight" va="0" vf="0x00"/>
+					<fld ty="u8" na="bResetPlayListAtEachPlay" va="1" vf="0x01"/>
+					<fld ty="u8" na="bIsRestartBackward" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsContinuous" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsGlobal" va="1" vf="0x01"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="74113534"/>
+						<fld ty="tid" na="ulChildID" va="683812041"/>
+						<fld ty="tid" na="ulChildID" va="688288961"/>
+						<fld ty="tid" na="ulChildID" va="758449517"/>
+					</obj>
+					<obj na="CAkPlayList">
+						<fld ty="u16" na="ulPlayListItem" va="4"/>
+						<lst na="pItems" co="4">
+							<obj na="AkPlaylistItem" ix="0">
+								<fld ty="tid" na="ulPlayID" va="74113534"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="1">
+								<fld ty="tid" na="ulPlayID" va="688288961"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="2">
+								<fld ty="tid" na="ulPlayID" va="683812041"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="3">
+								<fld ty="tid" na="ulPlayID" va="758449517"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+						</lst>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkSound" index="134" id="74113534" parentId="428521287" sourceIds="377502607">
+  <ObjectData>
+<obj na="CAkSound" ix="134">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="74113534"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="377502607" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="109648" vf="0x1AC50"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="14286" vf="0x37CE"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="428521287"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="377502607" path="wems/428521287/377502607.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="135" id="683812041" parentId="428521287" sourceIds="56325493">
+  <ObjectData>
+<obj na="CAkSound" ix="135">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="683812041"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="56325493" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="142224" vf="0x22B90"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="12070" vf="0x2F26"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="428521287"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="56325493" path="wems/428521287/56325493.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="136" id="688288961" parentId="428521287" sourceIds="93136753">
+  <ObjectData>
+<obj na="CAkSound" ix="136">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="688288961"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="93136753" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="123936" vf="0x1E420"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18276" vf="0x4764"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="428521287"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="93136753" path="wems/428521287/93136753.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="137" id="758449517" parentId="428521287" sourceIds="430629880">
+  <ObjectData>
+<obj na="CAkSound" ix="137">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="758449517"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="430629880" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="154304" vf="0x25AC0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18786" vf="0x4962"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="428521287"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="430629880" path="wems/428521287/430629880.wem"/></MediaReferences>
+
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+<HierarchyNode type="CAkRanSeqCntr" index="143" id="678484099" parentId="908568032">
+  <ObjectData>
+<obj na="CAkRanSeqCntr" ix="143">
+				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="124" vf="0x7C"/>
+				<fld ty="sid" na="ulID" va="678484099"/>
+				<obj na="RanSeqCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="908568032"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u16" na="sLoopCount" va="1"/>
+					<fld ty="u16" na="sLoopModMin" va="0"/>
+					<fld ty="u16" na="sLoopModMax" va="0"/>
+					<fld ty="f32" na="fTransitionTime" va="1000.0"/>
+					<fld ty="f32" na="fTransitionTimeModMin" va="0.0"/>
+					<fld ty="f32" na="fTransitionTimeModMax" va="0.0"/>
+					<fld ty="u16" na="wAvoidRepeatCount" va="0"/>
+					<fld ty="u8" na="eTransitionMode" va="0" vf="0x00 [Disabled]"/>
+					<fld ty="u8" na="eRandomMode" va="1" vf="0x01 [Shuffle]"/>
+					<fld ty="u8" na="eMode" va="0" vf="0x00 [Random]"/>
+					<fld ty="u8" na="_bIsUsingWeight" va="0" vf="0x00"/>
+					<fld ty="u8" na="bResetPlayListAtEachPlay" va="1" vf="0x01"/>
+					<fld ty="u8" na="bIsRestartBackward" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsContinuous" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsGlobal" va="1" vf="0x01"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="37819496"/>
+						<fld ty="tid" na="ulChildID" va="105482080"/>
+						<fld ty="tid" na="ulChildID" va="659361263"/>
+						<fld ty="tid" na="ulChildID" va="1058916106"/>
+					</obj>
+					<obj na="CAkPlayList">
+						<fld ty="u16" na="ulPlayListItem" va="4"/>
+						<lst na="pItems" co="4">
+							<obj na="AkPlaylistItem" ix="0">
+								<fld ty="tid" na="ulPlayID" va="105482080"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="1">
+								<fld ty="tid" na="ulPlayID" va="37819496"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="2">
+								<fld ty="tid" na="ulPlayID" va="1058916106"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="3">
+								<fld ty="tid" na="ulPlayID" va="659361263"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+						</lst>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkSound" index="139" id="37819496" parentId="678484099" sourceIds="356315846">
+  <ObjectData>
+<obj na="CAkSound" ix="139">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="37819496"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="356315846" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="214224" vf="0x344D0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="12308" vf="0x3014"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="678484099"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="356315846" path="wems/678484099/356315846.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="140" id="105482080" parentId="678484099" sourceIds="684673882">
+  <ObjectData>
+<obj na="CAkSound" ix="140">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="105482080"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="684673882" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="201216" vf="0x31200"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="13003" vf="0x32CB"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="678484099"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="684673882" path="wems/678484099/684673882.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="141" id="659361263" parentId="678484099" sourceIds="1017736109">
+  <ObjectData>
+<obj na="CAkSound" ix="141">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="659361263"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="1017736109" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="239520" vf="0x3A7A0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="9314" vf="0x2462"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="678484099"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="1017736109" path="wems/678484099/1017736109.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="142" id="1058916106" parentId="678484099" sourceIds="1054137726">
+  <ObjectData>
+<obj na="CAkSound" ix="142">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="1058916106"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="1054137726" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="226544" vf="0x374F0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="12976" vf="0x32B0"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="678484099"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="1054137726" path="wems/678484099/1054137726.wem"/></MediaReferences>
+
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+<HierarchyNode type="CAkRanSeqCntr" index="148" id="1070872980" parentId="908568032">
+  <ObjectData>
+<obj na="CAkRanSeqCntr" ix="148">
+				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="124" vf="0x7C"/>
+				<fld ty="sid" na="ulID" va="1070872980"/>
+				<obj na="RanSeqCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="908568032"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u16" na="sLoopCount" va="1"/>
+					<fld ty="u16" na="sLoopModMin" va="0"/>
+					<fld ty="u16" na="sLoopModMax" va="0"/>
+					<fld ty="f32" na="fTransitionTime" va="1000.0"/>
+					<fld ty="f32" na="fTransitionTimeModMin" va="0.0"/>
+					<fld ty="f32" na="fTransitionTimeModMax" va="0.0"/>
+					<fld ty="u16" na="wAvoidRepeatCount" va="0"/>
+					<fld ty="u8" na="eTransitionMode" va="0" vf="0x00 [Disabled]"/>
+					<fld ty="u8" na="eRandomMode" va="1" vf="0x01 [Shuffle]"/>
+					<fld ty="u8" na="eMode" va="0" vf="0x00 [Random]"/>
+					<fld ty="u8" na="_bIsUsingWeight" va="0" vf="0x00"/>
+					<fld ty="u8" na="bResetPlayListAtEachPlay" va="1" vf="0x01"/>
+					<fld ty="u8" na="bIsRestartBackward" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsContinuous" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsGlobal" va="1" vf="0x01"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="201016559"/>
+						<fld ty="tid" na="ulChildID" va="819456527"/>
+						<fld ty="tid" na="ulChildID" va="965896662"/>
+						<fld ty="tid" na="ulChildID" va="1010269316"/>
+					</obj>
+					<obj na="CAkPlayList">
+						<fld ty="u16" na="ulPlayListItem" va="4"/>
+						<lst na="pItems" co="4">
+							<obj na="AkPlaylistItem" ix="0">
+								<fld ty="tid" na="ulPlayID" va="965896662"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="1">
+								<fld ty="tid" na="ulPlayID" va="201016559"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="2">
+								<fld ty="tid" na="ulPlayID" va="819456527"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="3">
+								<fld ty="tid" na="ulPlayID" va="1010269316"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+						</lst>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkSound" index="144" id="201016559" parentId="1070872980" sourceIds="774789221">
+  <ObjectData>
+<obj na="CAkSound" ix="144">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="201016559"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="774789221" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="264400" vf="0x408D0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="10560" vf="0x2940"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="1070872980"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="774789221" path="wems/1070872980/774789221.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="145" id="819456527" parentId="1070872980" sourceIds="805802863">
+  <ObjectData>
+<obj na="CAkSound" ix="145">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="819456527"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="805802863" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="274960" vf="0x43210"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="13715" vf="0x3593"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="1070872980"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="805802863" path="wems/1070872980/805802863.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="146" id="965896662" parentId="1070872980" sourceIds="446334907">
+  <ObjectData>
+<obj na="CAkSound" ix="146">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="965896662"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="446334907" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="248848" vf="0x3CC10"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="15550" vf="0x3CBE"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="1070872980"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="446334907" path="wems/1070872980/446334907.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="147" id="1010269316" parentId="1070872980" sourceIds="809692764">
+  <ObjectData>
+<obj na="CAkSound" ix="147">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="1010269316"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="809692764" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="288688" vf="0x467B0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="9018" vf="0x233A"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="1070872980"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="809692764" path="wems/1070872980/809692764.wem"/></MediaReferences>
+
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+<HierarchyNode type="CAkActorMixer" index="192" id="2528" parentId="982537671">
+  <ObjectData>
+<obj na="CAkActorMixer" ix="192">
+				<fld ty="u8" na="eHircType" va="7" vf="0x07 [Actor-Mixer]"/>
+				<fld ty="u32" na="dwSectionSize" va="54" vf="0x36"/>
+				<fld ty="sid" na="ulID" va="2528"/>
+				<obj na="ActorMixerInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="982537671"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="0"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="2"/>
+						<fld ty="tid" na="ulChildID" va="2529"/>
+						<fld ty="tid" na="ulChildID" va="2530"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <OtherChildReferences><ChildRef id="2529"/></OtherChildReferences>
+  <Children>
+<HierarchyNode type="CAkRanSeqCntr" index="191" id="2530" parentId="2528">
+  <ObjectData>
+<obj na="CAkRanSeqCntr" ix="191">
+				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
+				<fld ty="u32" na="dwSectionSize" va="129" vf="0x81"/>
+				<fld ty="sid" na="ulID" va="2530"/>
+				<obj na="RanSeqCntrInitialValues">
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2528"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="0" vf="0x00 [Volume]"/>
+										<fld ty="uni" na="pValue" va="-9.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="2"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="1" vf="0x01"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="0" vf="0x00 [ContinueToPlay]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="1" vf="0x01"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+					<fld ty="u16" na="sLoopCount" va="1"/>
+					<fld ty="u16" na="sLoopModMin" va="0"/>
+					<fld ty="u16" na="sLoopModMax" va="0"/>
+					<fld ty="f32" na="fTransitionTime" va="1000.0"/>
+					<fld ty="f32" na="fTransitionTimeModMin" va="0.0"/>
+					<fld ty="f32" na="fTransitionTimeModMax" va="0.0"/>
+					<fld ty="u16" na="wAvoidRepeatCount" va="0"/>
+					<fld ty="u8" na="eTransitionMode" va="0" vf="0x00 [Disabled]"/>
+					<fld ty="u8" na="eRandomMode" va="1" vf="0x01 [Shuffle]"/>
+					<fld ty="u8" na="eMode" va="0" vf="0x00 [Random]"/>
+					<fld ty="u8" na="_bIsUsingWeight" va="0" vf="0x00"/>
+					<fld ty="u8" na="bResetPlayListAtEachPlay" va="1" vf="0x01"/>
+					<fld ty="u8" na="bIsRestartBackward" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsContinuous" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsGlobal" va="1" vf="0x01"/>
+					<obj na="Children">
+						<fld ty="u32" na="ulNumChilds" va="4"/>
+						<fld ty="tid" na="ulChildID" va="7673973"/>
+						<fld ty="tid" na="ulChildID" va="843422754"/>
+						<fld ty="tid" na="ulChildID" va="917248334"/>
+						<fld ty="tid" na="ulChildID" va="977482754"/>
+					</obj>
+					<obj na="CAkPlayList">
+						<fld ty="u16" na="ulPlayListItem" va="4"/>
+						<lst na="pItems" co="4">
+							<obj na="AkPlaylistItem" ix="0">
+								<fld ty="tid" na="ulPlayID" va="7673973"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="1">
+								<fld ty="tid" na="ulPlayID" va="843422754"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="2">
+								<fld ty="tid" na="ulPlayID" va="977482754"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+							<obj na="AkPlaylistItem" ix="3">
+								<fld ty="tid" na="ulPlayID" va="917248334"/>
+								<fld ty="s32" na="weight" va="50000"/>
+							</obj>
+						</lst>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <Children>
+<HierarchyNode type="CAkSound" index="187" id="7673973" parentId="2530" sourceIds="377502607">
+  <ObjectData>
+<obj na="CAkSound" ix="187">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="7673973"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="377502607" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="109648" vf="0x1AC50"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="14286" vf="0x37CE"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2530"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="377502607" path="wems/428521287/377502607.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="188" id="843422754" parentId="2530" sourceIds="93136753">
+  <ObjectData>
+<obj na="CAkSound" ix="188">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="843422754"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="93136753" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="123936" vf="0x1E420"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18276" vf="0x4764"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2530"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="93136753" path="wems/428521287/93136753.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="189" id="917248334" parentId="2530" sourceIds="430629880">
+  <ObjectData>
+<obj na="CAkSound" ix="189">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="917248334"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="430629880" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="154304" vf="0x25AC0"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18786" vf="0x4962"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2530"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="430629880" path="wems/428521287/430629880.wem"/></MediaReferences>
+
+</HierarchyNode>
+<HierarchyNode type="CAkSound" index="190" id="977482754" parentId="2530" sourceIds="56325493">
+  <ObjectData>
+<obj na="CAkSound" ix="190">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="72" vf="0x48"/>
+				<fld ty="sid" na="ulID" va="977482754"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="56325493" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="u32" na="uFileOffset" va="142224" vf="0x22B90"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="12070" vf="0x2F26"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bHasSource" va="0"/>
+								<fld ty="bit2" na="bExternallySupplied" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="tid" na="OverrideBusId" va="0"/>
+						<fld ty="tid" na="DirectParentID" va="2530"/>
+						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
+						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="1"/>
+								<lst na="pProps" co="1">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="5" vf="0x05 [Priority]"/>
+										<fld ty="uni" na="pValue" va="56.0"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uByVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="0"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="bOverrideGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseGameAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideUserAuxSends" va="0" vf="0x00"/>
+							<fld ty="u8" na="bHasAux" va="0" vf="0x00"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u8" na="bKillNewest" va="0" vf="0x00"/>
+							<fld ty="u8" na="bUseVirtualBehavior" va="0" vf="0x00"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="bIsGlobalLimit" va="0" vf="0x00"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="bIsMaxNumInstOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bIsVVoicesOptOverrideParent" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideHdrEnvelope" va="0" vf="0x00"/>
+							<fld ty="u8" na="bOverrideAnalysis" va="0" vf="0x00"/>
+							<fld ty="u8" na="bNormalizeLoudness" va="0" vf="0x00"/>
+							<fld ty="u8" na="bEnableEnvelope" va="0" vf="0x00"/>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="u32" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="ulNumRTPC" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+  <MediaReferences><MediaRef id="56325493" path="wems/428521287/56325493.wem"/></MediaReferences>
+
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+  </Children>
+</HierarchyNode>
+    </ParentFirstHierarchy>
+    <EventTrigger>
+      <CAkEvent index="275" id="3944749384" name="Play_sfx_Rengar_RengarBasicAttack2_OnHit">
+  <ObjectData>
+<obj na="CAkEvent" ix="275">
+				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
+				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
+				<fld ty="sid" na="ulID" va="3944749384" hn="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<obj na="EventInitialValues">
+					<fld ty="u32" na="ulActionListSize" va="1"/>
+					<lst na="actions" co="1">
+						<obj na="Action" ix="0">
+							<fld ty="tid" na="ulActionID" va="611697117"/>
+						</obj>
+					</lst>
+				</obj>
+			</obj>
+  </ObjectData>
+</CAkEvent>
+      <Actions>
+<CAkActionPlay index="274" id="611697117" targetId="908568032">
+  <ObjectData>
+<obj na="CAkActionPlay" ix="274">
+				<fld ty="u8" na="eHircType" va="3" vf="0x03 [Action]"/>
+				<fld ty="u32" na="dwSectionSize" va="18" vf="0x12"/>
+				<fld ty="sid" na="ulID" va="611697117"/>
+				<fld ty="u16" na="ulActionType" va="1027" vf="0x0403 [Play]"/>
+				<obj na="ActionInitialValues">
+					<fld ty="tid" na="idExt" va="908568032"/>
+					<fld ty="u8" na="idExt_4" va="0" vf="0x00">
+						<fld ty="bit0" na="bIsBus" va="0"/>
+					</fld>
+					<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<fld ty="u8" na="cProps" va="0"/>
+						<lst na="pProps" co="0"/>
+					</obj>
+					<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<fld ty="u8" na="cProps" va="0"/>
+						<lst na="pProps" co="0"/>
+					</obj>
+					<obj na="PlayActionParams">
+						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
+							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
+						</fld>
+						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+</CAkActionPlay>
+      </Actions>
+    </EventTrigger>
+    <MediaSourceDefinitions>
+<MediaFile id="446334907" path="wems/1070872980/446334907.wem" soundObjectIds="965896662">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="19">
+				<fld ty="sid" na="id" va="446334907" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="247408" vf="0x3C670"/>
+				<fld ty="u32" na="uSize" va="15550" vf="0x3CBE"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="774789221" path="wems/1070872980/774789221.wem" soundObjectIds="201016559">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="20">
+				<fld ty="sid" na="id" va="774789221" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="262960" vf="0x40330"/>
+				<fld ty="u32" na="uSize" va="10560" vf="0x2940"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="805802863" path="wems/1070872980/805802863.wem" soundObjectIds="819456527">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="21">
+				<fld ty="sid" na="id" va="805802863" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="273520" vf="0x42C70"/>
+				<fld ty="u32" na="uSize" va="13715" vf="0x3593"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="809692764" path="wems/1070872980/809692764.wem" soundObjectIds="1010269316">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="22">
+				<fld ty="sid" na="id" va="809692764" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="287248" vf="0x46210"/>
+				<fld ty="u32" na="uSize" va="9018" vf="0x233A"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="389892028" path="wems/19378665/389892028.wem" soundObjectIds="655705066">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="13">
+				<fld ty="sid" na="id" va="389892028" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="185776" vf="0x2D5B0"/>
+				<fld ty="u32" na="uSize" va="6832" vf="0x1AB0"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="516565708" path="wems/19378665/516565708.wem" soundObjectIds="710695956">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="12">
+				<fld ty="sid" na="id" va="516565708" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="178576" vf="0x2B990"/>
+				<fld ty="u32" na="uSize" va="7190" vf="0x1C16"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="71313816" path="wems/19378665/71313816.wem" soundObjectIds="346011055">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="14">
+				<fld ty="sid" na="id" va="71313816" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="192608" vf="0x2F060"/>
+				<fld ty="u32" na="uSize" va="7167" vf="0x1BFF"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="931874155" path="wems/19378665/931874155.wem" soundObjectIds="635357592">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="11">
+				<fld ty="sid" na="id" va="931874155" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="171664" vf="0x29E90"/>
+				<fld ty="u32" na="uSize" va="6903" vf="0x1AF7"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="377502607" path="wems/428521287/377502607.wem" soundObjectIds="74113534,7673973">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="7">
+				<fld ty="sid" na="id" va="377502607" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="108208" vf="0x1A6B0"/>
+				<fld ty="u32" na="uSize" va="14286" vf="0x37CE"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="430629880" path="wems/428521287/430629880.wem" soundObjectIds="758449517,917248334">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="10">
+				<fld ty="sid" na="id" va="430629880" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="152864" vf="0x25520"/>
+				<fld ty="u32" na="uSize" va="18786" vf="0x4962"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="56325493" path="wems/428521287/56325493.wem" soundObjectIds="683812041,977482754">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="9">
+				<fld ty="sid" na="id" va="56325493" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="140784" vf="0x225F0"/>
+				<fld ty="u32" na="uSize" va="12070" vf="0x2F26"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="93136753" path="wems/428521287/93136753.wem" soundObjectIds="688288961,843422754">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="8">
+				<fld ty="sid" na="id" va="93136753" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="122496" vf="0x1DE80"/>
+				<fld ty="u32" na="uSize" va="18276" vf="0x4764"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="1017736109" path="wems/678484099/1017736109.wem" soundObjectIds="659361263">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="18">
+				<fld ty="sid" na="id" va="1017736109" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="238080" vf="0x3A200"/>
+				<fld ty="u32" na="uSize" va="9314" vf="0x2462"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="1054137726" path="wems/678484099/1054137726.wem" soundObjectIds="1058916106">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="17">
+				<fld ty="sid" na="id" va="1054137726" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="225104" vf="0x36F50"/>
+				<fld ty="u32" na="uSize" va="12976" vf="0x32B0"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="356315846" path="wems/678484099/356315846.wem" soundObjectIds="37819496">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="16">
+				<fld ty="sid" na="id" va="356315846" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="212784" vf="0x33F30"/>
+				<fld ty="u32" na="uSize" va="12308" vf="0x3014"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+<MediaFile id="684673882" path="wems/678484099/684673882.wem" soundObjectIds="105482080">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="15">
+				<fld ty="sid" na="id" va="684673882" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
+				<fld ty="u32" na="uOffset" va="199776" vf="0x30C60"/>
+				<fld ty="u32" na="uSize" va="13003" vf="0x32CB"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+    </MediaSourceDefinitions>
+    <AttenuationReferences>
+<CAkAttenuation index="0" id="134343538">
+  <ObjectData>
+<obj na="CAkAttenuation" ix="0">
+				<fld ty="u8" na="eHircType" va="14" vf="0x0E [Attenuation]"/>
+				<fld ty="u32" na="dwSectionSize" va="52" vf="0x34"/>
+				<fld ty="sid" na="ulID" va="134343538"/>
+				<obj na="AttenuationInitialValues">
+					<fld ty="u8" na="bIsConeEnabled" va="0" vf="0x00"/>
+					<fld ty="s8" na="curveToUse[0]" va="0"/>
+					<fld ty="s8" na="curveToUse[1]" va="0"/>
+					<fld ty="s8" na="curveToUse[2]" va="0"/>
+					<fld ty="s8" na="curveToUse[3]" va="-1"/>
+					<fld ty="s8" na="curveToUse[4]" va="-1"/>
+					<fld ty="u8" na="NumCurves" va="1" vf="0x01"/>
+					<lst na="curves" co="1">
+						<obj na="CAkConversionTable" ix="0">
+							<fld ty="u8" na="eScaling" va="2" vf="0x02 [dB]"/>
+							<fld ty="u16" na="ulSize" va="3"/>
+							<lst na="pRTPCMgr" co="3">
+								<obj na="AkRTPCGraphPoint" ix="0">
+									<fld ty="f32" na="From" va="0.0"/>
+									<fld ty="f32" na="To" va="0.0"/>
+									<fld ty="u32" na="Interp" va="9" vf="0x09 [Constant]"/>
+								</obj>
+								<obj na="AkRTPCGraphPoint" ix="1">
+									<fld ty="f32" na="From" va="1350.0"/>
+									<fld ty="f32" na="To" va="0.0"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
+								</obj>
+								<obj na="AkRTPCGraphPoint" ix="2">
+									<fld ty="f32" na="From" va="2412.0"/>
+									<fld ty="f32" na="To" va="-1.0"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
+								</obj>
+							</lst>
+						</obj>
+					</lst>
+					<obj na="InitialRTPC">
+						<fld ty="u16" na="ulNumRTPC" va="0"/>
+						<lst na="pRTPCMgr" co="0"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+</CAkAttenuation>
+    </AttenuationReferences>
+  </Wwise>
+  <HierarchyCoverage matchedWemSources="16" totalWemFiles="16" unmatchedWemSources="" />
+</SoundEvent>
