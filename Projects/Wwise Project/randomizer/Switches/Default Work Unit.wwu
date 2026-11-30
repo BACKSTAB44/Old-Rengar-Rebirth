@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}" SchemaVersion="110">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}">
+					<ChildrenList>
+						<Switch Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+						<Switch Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+						<Switch Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+						<Switch Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>
