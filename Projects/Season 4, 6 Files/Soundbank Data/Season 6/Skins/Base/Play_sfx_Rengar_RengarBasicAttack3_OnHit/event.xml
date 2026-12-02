@@ -2,10 +2,10 @@
 <SoundEvent skin="Base" name="Play_sfx_Rengar_RengarBasicAttack3_OnHit" eventIndex="0205" eventId="230848689">
   <Files>
     <TxtpFiles>
-      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [impact_material=Metal] {r}.txtp"/>
-      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [impact_material=Stone] {r}.txtp"/>
-      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [impact_material=Wood] {r}.txtp"/>
-      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [impact_material=flesh] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [Impact_Material=Metal] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [Impact_Material=Stone] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [Impact_Material=Wood] {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarBasicAttack3_OnHit-0205-event [Impact_Material=Flesh] {r}.txtp"/>
     </TxtpFiles>
     <WemFiles count="20">
       <Wem file="wems/189659914/316416970.wem" id="316416970"/>
@@ -260,7 +260,7 @@
 						</obj>
 					</obj>
 					<fld ty="u32" na="eGroupType" va="0" vf="0x00 [Switch]"/>
-					<fld ty="tid" na="ulGroupID" va="1559186049" hn="Impact_Material"/>
+					<fld ty="tid" na="ulGroupID" va="Impact_Material" hn="Impact_Material"/>
 					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="Flesh"/>
 					<fld ty="u8" na="bIsContinuousValidation" va="0" vf="0x00"/>
 					<obj na="Children">
