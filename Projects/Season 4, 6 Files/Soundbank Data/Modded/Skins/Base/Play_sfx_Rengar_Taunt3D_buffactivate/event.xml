@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SoundEvent skin="Base" name="Play_sfx_Rengar_Taunt3D_buffactivate" eventIndex="0183" eventId="1677855544">
+  <Files>
+    <TxtpFiles>
+      <Txtp file="Play_sfx_Rengar_Taunt3D_buffactivate-0183-event.txtp"/>
+    </TxtpFiles>
+    <WemFiles count="1">
+      <Wem file="wems/72205692.wem" id="72205692"/>
+    </WemFiles>
+  </Files>
+  <Wwise>
+    <ParentFirstHierarchy soundObjects="1" hierarchyObjects="1">
+<HierarchyNode type="CAkSound" index="152" id="383652335" parentId="0" sourceIds="72205692">
+  <ObjectData>
+<obj na="CAkSound" ix="152">
+				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
+				<fld ty="u32" na="dwSectionSize" va="66" vf="0x42"/>
+				<fld ty="sid" na="ulID" va="383652335"/>
+				<obj na="SoundInitialValues">
+					<obj na="AkBankSourceData">
+						<fld ty="u32" na="ulPluginID" va="262145" vf="0x00040001 [VORBIS]">
+							<fld ty="u16" na="type" va="1" vf="0x01 [Codec]"/>
+							<fld ty="u16" na="company" va="0" vf="0x00 [Audiokinetic]"/>
+						</fld>
+						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
+						<obj na="AkMediaInformation">
+							<fld ty="tid" na="sourceID" va="72205692"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="44705" vf="0xAEA1"/>
+							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
+								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
+								<fld ty="bit1" na="bPrefetch" va="0"/>
+								<fld ty="bit3" na="bNonCachable" va="0"/>
+								<fld ty="bit7" na="bHasSource" va="0"/>
+							</fld>
+						</obj>
+					</obj>
+					<obj na="NodeBaseParams">
+						<obj na="NodeInitialFxParams">
+							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
+							<fld ty="u8" na="uNumFx" va="0"/>
+						</obj>
+						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
+						<fld ty="u8" na="uNumFx" va="0"/>
+						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
+						<fld ty="tid" na="OverrideBusId" va="2232828494" hn="czz83t1"/>
+						<fld ty="tid" na="DirectParentID" va="0"/>
+						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
+							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
+							<fld ty="bit1" na="bPriorityApplyDistFactor" va="0"/>
+							<fld ty="bit2" na="bOverrideMidiEventsBehavior" va="0"/>
+							<fld ty="bit3" na="bOverrideMidiNoteTracking" va="0"/>
+							<fld ty="bit4" na="bEnableMidiNoteTracking" va="0"/>
+							<fld ty="bit5" na="bIsMidiBreakLoopOnNoteOff" va="0"/>
+						</fld>
+						<obj na="NodeInitialParams">
+							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<fld ty="u8" na="cProps" va="3"/>
+								<lst na="pProps" co="3">
+									<obj na="AkPropBundle" ix="0">
+										<fld ty="u8" na="pID" va="6" vf="0x06 [MakeUpGain]"/>
+										<fld ty="uni" na="pValue" va="-17.5"/>
+									</obj>
+									<obj na="AkPropBundle" ix="1">
+										<fld ty="u8" na="pID" va="7" vf="0x07 [Priority]"/>
+										<fld ty="uni" na="pValue" va="55.0"/>
+									</obj>
+									<obj na="AkPropBundle" ix="2">
+										<fld ty="u8" na="pID" va="70" vf="0x46 [AttenuationID]"/>
+										<fld ty="tid" na="pValue" va="133066238" hn="Short"/>
+									</obj>
+								</lst>
+							</obj>
+							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<fld ty="u8" na="cProps" va="0"/>
+								<lst na="pProps" co="0"/>
+							</obj>
+						</obj>
+						<obj na="PositioningParams">
+							<fld ty="u8" na="uBitsPositioning" va="3" vf="0x03">
+								<fld ty="bit0" na="bPositioningInfoOverrideParent" va="1"/>
+								<fld ty="bit1" na="bHasListenerRelativeRouting" va="1"/>
+								<fld ty="bit2" na="ePannerType" va="0" vf="0 [DirectSpeakerAssignment]"/>
+								<fld ty="bit5" na="e3DPositionType" va="0" vf="0 [Emitter]"/>
+							</fld>
+							<fld ty="u8" na="uBits3d" va="9" vf="0x09">
+								<fld ty="bit0" na="eSpatializationMode" va="1" vf="1 [PositionOnly]"/>
+								<fld ty="bit3" na="bEnableAttenuation" va="1"/>
+								<fld ty="bit4" na="bHoldEmitterPosAndOrient" va="0"/>
+								<fld ty="bit5" na="bHoldListenerOrient" va="0"/>
+								<fld ty="bit6" na="bEnableDiffraction" va="0"/>
+							</fld>
+						</obj>
+						<obj na="AuxParams">
+							<fld ty="u8" na="byBitVector" va="0" vf="0x00">
+								<fld ty="bit2" na="bOverrideUserAuxSends" va="0"/>
+								<fld ty="bit3" na="bHasAux" va="0"/>
+								<fld ty="bit4" na="bOverrideReflectionsAuxBus" va="0"/>
+							</fld>
+							<fld ty="tid" na="reflectionsAuxBus" va="0"/>
+						</obj>
+						<obj na="AdvSettingsParams">
+							<fld ty="u8" na="byBitVector" va="4" vf="0x04">
+								<fld ty="bit0" na="bKillNewest" va="0"/>
+								<fld ty="bit1" na="bUseVirtualBehavior" va="0"/>
+								<fld ty="bit3" na="bIgnoreParentMaxNumInst" va="0"/>
+								<fld ty="bit4" na="bIsVVoicesOptOverrideParent" va="0"/>
+							</fld>
+							<fld ty="u8" na="eVirtualQueueBehavior" va="1" vf="0x01 [FromElapsedTime]"/>
+							<fld ty="u16" na="u16MaxNumInstance" va="4"/>
+							<fld ty="u8" na="eBelowThresholdBehavior" va="2" vf="0x02 [SetAsVirtualVoice]"/>
+							<fld ty="u8" na="byBitVector" va="0" vf="0x00">
+								<fld ty="bit0" na="bOverrideHdrEnvelope" va="0"/>
+								<fld ty="bit1" na="bOverrideAnalysis" va="0"/>
+								<fld ty="bit2" na="bNormalizeLoudness" va="0"/>
+								<fld ty="bit3" na="bEnableEnvelope" va="0"/>
+							</fld>
+						</obj>
+						<obj na="StateChunk">
+							<fld ty="var" na="ulNumStateProps" va="0"/>
+							<lst na="stateProps" co="0"/>
+							<fld ty="var" na="ulNumStateGroups" va="0"/>
+							<lst na="pStateChunks" co="0"/>
+						</obj>
+						<obj na="InitialRTPC">
+							<fld ty="u16" na="uNumCurves" va="0"/>
+							<lst na="pRTPCMgr" co="0"/>
+						</obj>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+</HierarchyNode>
+    </ParentFirstHierarchy>
+    <EventTrigger>
+      <CAkEvent index="183" id="1677855544" name="Play_sfx_Rengar_Taunt3D_buffactivate">
+        <ObjectData>
+<obj na="CAkEvent" ix="183">
+				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
+				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
+				<fld ty="sid" na="ulID" va="1677855544"/>
+				<obj na="EventInitialValues">
+					<fld ty="var" na="ulActionListSize" va="1"/>
+					<lst na="actions" co="1">
+						<obj na="Action" ix="0">
+							<fld ty="tid" na="ulActionID" va="482187427"/>
+						</obj>
+					</lst>
+				</obj>
+			</obj>
+        </ObjectData>
+      </CAkEvent>
+      <Actions>
+<CAkActionPlay index="182" id="482187427" targetId="383652335">
+  <ObjectData>
+<obj na="CAkActionPlay" ix="182">
+				<fld ty="u8" na="eHircType" va="3" vf="0x03 [Action]"/>
+				<fld ty="u32" na="dwSectionSize" va="22" vf="0x16"/>
+				<fld ty="sid" na="ulID" va="482187427"/>
+				<fld ty="u16" na="ulActionType" va="1027" vf="0x0403 [Play]"/>
+				<obj na="ActionInitialValues">
+					<fld ty="tid" na="idExt" va="383652335"/>
+					<fld ty="u8" na="idExt_4" va="0" vf="0x00">
+						<fld ty="bit0" na="bIsBus" va="0"/>
+					</fld>
+					<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<fld ty="u8" na="cProps" va="0"/>
+						<lst na="pProps" co="0"/>
+					</obj>
+					<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<fld ty="u8" na="cProps" va="0"/>
+						<lst na="pProps" co="0"/>
+					</obj>
+					<obj na="PlayActionParams">
+						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
+							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
+						</fld>
+						<fld ty="tid" na="bankID" va="2389693464" hn="old_sfx_events"/>
+						<fld ty="u32" na="bankType" va="0" vf="0x00 [User]"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+</CAkActionPlay>
+      </Actions>
+    </EventTrigger>
+    <MediaSourceDefinitions>
+<MediaFile id="72205692" path="wems/72205692.wem" soundObjectIds="383652335">
+  <MediaHeaderData>
+<obj na="MediaHeader" ix="18">
+				<fld ty="sid" na="id" va="72205692" usedby="Play_sfx_Rengar_Taunt3D_buffactivate"/>
+				<fld ty="u32" na="uOffset" va="209872" vf="0x333D0"/>
+				<fld ty="u32" na="uSize" va="44705" vf="0xAEA1"/>
+			</obj>
+  </MediaHeaderData>
+</MediaFile>
+    </MediaSourceDefinitions>
+    <AttenuationReferences>
+<CAkAttenuation index="0" id="133066238">
+  <ObjectData>
+<obj na="CAkAttenuation" ix="0">
+				<fld ty="u8" na="eHircType" va="14" vf="0x0E [Attenuation]"/>
+				<fld ty="u32" na="dwSectionSize" va="67" vf="0x43"/>
+				<fld ty="sid" na="ulID" va="133066238" hn="Short"/>
+				<obj na="AttenuationInitialValues">
+					<fld ty="u8" na="bIsHeightSpreadEnabled" va="0" vf="0x00"/>
+					<fld ty="u8" na="bIsConeEnabled" va="0" vf="0x00"/>
+					<fld ty="s8" na="curveToUse[0]" va="0"/>
+					<fld ty="s8" na="curveToUse[1]" va="0"/>
+					<fld ty="s8" na="curveToUse[2]" va="0"/>
+					<fld ty="s8" na="curveToUse[3]" va="-1"/>
+					<fld ty="s8" na="curveToUse[4]" va="-1"/>
+					<fld ty="s8" na="curveToUse[5]" va="-1"/>
+					<fld ty="s8" na="curveToUse[6]" va="-1"/>
+					<fld ty="s8" na="curveToUse[7]" va="-2"/>
+					<fld ty="s8" na="curveToUse[8]" va="-2"/>
+					<fld ty="s8" na="curveToUse[9]" va="-2"/>
+					<fld ty="s8" na="curveToUse[10]" va="-2"/>
+					<fld ty="s8" na="curveToUse[11]" va="-2"/>
+					<fld ty="s8" na="curveToUse[12]" va="-2"/>
+					<fld ty="s8" na="curveToUse[13]" va="-2"/>
+					<fld ty="s8" na="curveToUse[14]" va="-2"/>
+					<fld ty="s8" na="curveToUse[15]" va="-2"/>
+					<fld ty="s8" na="curveToUse[16]" va="-2"/>
+					<fld ty="s8" na="curveToUse[17]" va="-2"/>
+					<fld ty="s8" na="curveToUse[18]" va="-2"/>
+					<fld ty="u8" na="NumCurves" va="1" vf="0x01"/>
+					<lst na="curves" co="1">
+						<obj na="CAkConversionTable" ix="0">
+							<fld ty="u8" na="eScaling" va="2" vf="0x02 [dB]"/>
+							<fld ty="u16" na="ulSize" va="3"/>
+							<lst na="pRTPCMgr" co="3">
+								<obj na="AkRTPCGraphPoint" ix="0">
+									<fld ty="f32" na="From" va="0.0"/>
+									<fld ty="f32" na="To" va="0.0"/>
+									<fld ty="u32" na="Interp" va="9" vf="0x09 [Constant]"/>
+								</obj>
+								<obj na="AkRTPCGraphPoint" ix="1">
+									<fld ty="f32" na="From" va="1350.0"/>
+									<fld ty="f32" na="To" va="0.0"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
+								</obj>
+								<obj na="AkRTPCGraphPoint" ix="2">
+									<fld ty="f32" na="From" va="2412.0"/>
+									<fld ty="f32" na="To" va="-1.0"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
+								</obj>
+							</lst>
+						</obj>
+					</lst>
+					<obj na="InitialRTPC">
+						<fld ty="u16" na="uNumCurves" va="0"/>
+						<lst na="pRTPCMgr" co="0"/>
+					</obj>
+				</obj>
+			</obj>
+  </ObjectData>
+</CAkAttenuation>
+    </AttenuationReferences>
+  </Wwise>
+  <HierarchyCoverage matchedWemSources="1" totalWemFiles="1" unmatchedWemSources="" />
+</SoundEvent>
