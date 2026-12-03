@@ -28,6 +28,9 @@ entries: map[hash,embed] = {
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_audio.bnk"
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_events.bnk"
                     }
+                    events: list[string] = {
+                        "Play_sfx_RengarSkin02_Recall3D_buffactivate"
+                    }
                 }
                 BankUnit {
                     name: string = "Rengar_Skin02_SFX"

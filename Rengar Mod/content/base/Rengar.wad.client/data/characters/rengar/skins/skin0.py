@@ -39,6 +39,14 @@ entries: map[hash,embed] = {
                         "Play_sfx_Old_RengarQEmp_Stab"
                         "Play_sfx_OldHH_RengarEEmp_OH"
                         "Play_sfx_OldHH_RengarEEmp_OML"
+                        "Play_sfx_Rengar_RengarBasicAttack2_OnCast"
+                        "Play_sfx_Rengar_RengarBasicAttack2_OnHit"
+                        "Play_sfx_Rengar_RengarBasicAttack3_OnCast"
+                        "Play_sfx_Rengar_RengarBasicAttack3_OnHit"
+                        "Play_sfx_Rengar_RengarBasicAttack_OnCast"
+                        "Play_sfx_Rengar_RengarBasicAttack_OnHit"
+                        "Play_sfx_Rengar_RengarCritAttack_OnCast"
+                        "Play_sfx_Rengar_RengarCritAttack_OnHit"
                         "Play_sfx_Rengar_RengarE_hit"
                         "Play_sfx_Rengar_RengarE_missilelaunch"
                         "Play_sfx_Rengar_RengarE_OnCast"
@@ -60,6 +68,7 @@ entries: map[hash,embed] = {
                         "Play_sfx_Rengar_RengarW_OnCast"
                         "Play_sfx_Rengar_RengarWBuff_buffactivate"
                         "Play_sfx_Rengar_RengarWEmp_OnCast"
+                        "Play_sfx_Rengar_Taunt3D_buffactivate"
                         "Stop_sfx_Rengar_RengarQ_buffactivate"
                     }
                 }
