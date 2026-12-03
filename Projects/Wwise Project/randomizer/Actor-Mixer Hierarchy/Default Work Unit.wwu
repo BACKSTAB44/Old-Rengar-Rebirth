@@ -566,6 +566,13 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="W_RoarNEW_2" ID="{4191FFF4-764D-4CA1-87ED-18D2765C7EEB}" ShortID="548455400">
+							<PropertyList>
+								<Property Name="InitialDelay" Type="Real64">
+									<ValueList>
+										<Value>0.1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -807,7 +814,7 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
-				<RandomSequenceContainer Name="Q_OnAttack" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" ShortID="421748013">
+				<RandomSequenceContainer Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" ShortID="421748013">
 					<PropertyList>
 						<Property Name="3DSpatialization" Type="int16" Value="1"/>
 						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
@@ -823,7 +830,6 @@
 							</ValueList>
 						</Property>
 						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
-						<Property Name="PlayMechanismResetPlaylistEachPlay" Type="bool" Value="False"/>
 						<Property Name="Priority" Type="int16">
 							<ValueList>
 								<Value>56</Value>
@@ -848,7 +854,7 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="Q_OnAttack_1" ID="{CC117BD2-ADCB-4027-B5A8-802D90A0A62E}" ShortID="229205266">
+						<Sound Name="Attack1_OnCast_1" ID="{B1B17E3D-291F-47F3-8155-363B344DD41F}" ShortID="1011833557">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -858,19 +864,19 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="Q_OnAttack_1" ID="{AF49F33A-FC24-4110-8B2B-0F7099EE2F1C}">
+								<AudioFileSource Name="Attack1_OnCast_1" ID="{0B64F459-215A-4AA1-9417-4B54E784DADE}">
 									<Language>SFX</Language>
-									<AudioFile>Q_OnAttack_1.wav</AudioFile>
+									<AudioFile>Attack1_OnCast_1.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="543465797"/>
+										<MediaID ID="36377120"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="Q_OnAttack_1" ID="{AF49F33A-FC24-4110-8B2B-0F7099EE2F1C}" Platform="Linked"/>
+								<ActiveSource Name="Attack1_OnCast_1" ID="{0B64F459-215A-4AA1-9417-4B54E784DADE}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="Q_OnAttack_2" ID="{CBDCDFD4-2FF5-4D7B-8241-1124803AAF0D}" ShortID="319471548">
+						<Sound Name="Attack1_OnCast_2" ID="{56835549-FC39-4DAB-B229-D733BA9C7EDA}" ShortID="408592590">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -880,19 +886,19 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="Q_OnAttack_2" ID="{DCE0B40B-D074-4DAF-BC91-6A11AA9D7300}">
+								<AudioFileSource Name="Attack1_OnCast_2" ID="{DBE1E469-5FD9-4D20-AAF3-671846C1C71D}">
 									<Language>SFX</Language>
-									<AudioFile>Q_OnAttack_2.wav</AudioFile>
+									<AudioFile>Attack1_OnCast_2.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="918892998"/>
+										<MediaID ID="1034661122"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="Q_OnAttack_2" ID="{DCE0B40B-D074-4DAF-BC91-6A11AA9D7300}" Platform="Linked"/>
+								<ActiveSource Name="Attack1_OnCast_2" ID="{DBE1E469-5FD9-4D20-AAF3-671846C1C71D}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="Q_OnAttack_3" ID="{41312C08-1A67-4AF1-B4DE-75FF71C87A64}" ShortID="1050140701">
+						<Sound Name="Attack1_OnCast_3" ID="{6D9C788C-FF95-426C-BCCA-3E95D12A3C91}" ShortID="1047531872">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -902,19 +908,19 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="Q_OnAttack_3" ID="{5B6A9505-5F69-403B-B7DD-27FC46624F7F}">
+								<AudioFileSource Name="Attack1_OnCast_3" ID="{1069D313-33C5-4B17-BF16-89786AE0F964}">
 									<Language>SFX</Language>
-									<AudioFile>Q_OnAttack_3.wav</AudioFile>
+									<AudioFile>Attack1_OnCast_3.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="860177697"/>
+										<MediaID ID="713390822"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="Q_OnAttack_3" ID="{5B6A9505-5F69-403B-B7DD-27FC46624F7F}" Platform="Linked"/>
+								<ActiveSource Name="Attack1_OnCast_3" ID="{1069D313-33C5-4B17-BF16-89786AE0F964}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="Q_OnAttack_4" ID="{76099219-9B87-4911-80D0-A88BD7538185}" ShortID="829122941">
+						<Sound Name="Attack1_OnCast_4" ID="{BFB6E276-C776-4A6C-8443-C92FB2C32E33}" ShortID="943843386">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -924,16 +930,16 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="Q_OnAttack_4" ID="{957F34CE-7D2F-4049-8F81-EFBD69A015A9}">
+								<AudioFileSource Name="Attack1_OnCast_4" ID="{606B1757-7681-4060-84E6-5EEDA8AB7884}">
 									<Language>SFX</Language>
-									<AudioFile>Q_OnAttack_4.wav</AudioFile>
+									<AudioFile>Attack1_OnCast_4.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="495910910"/>
+										<MediaID ID="578329204"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="Q_OnAttack_4" ID="{957F34CE-7D2F-4049-8F81-EFBD69A015A9}" Platform="Linked"/>
+								<ActiveSource Name="Attack1_OnCast_4" ID="{606B1757-7681-4060-84E6-5EEDA8AB7884}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 					</ChildrenList>
@@ -1263,7 +1269,7 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
-				<RandomSequenceContainer Name="(HH( EEmp_MissileLaunch" ID="{A410B6D6-2346-4104-8669-BF12EE3CDAEC}" ShortID="807425802">
+				<RandomSequenceContainer Name="Headhunter_EEmp_MissileLaunch" ID="{A410B6D6-2346-4104-8669-BF12EE3CDAEC}" ShortID="807425802">
 					<PropertyList>
 						<Property Name="3DSpatialization" Type="int16" Value="1"/>
 						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
@@ -1393,7 +1399,7 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
-				<RandomSequenceContainer Name="(HH) EEmp_OnHit" ID="{E78827ED-E035-47F4-9E15-E79215D09FE2}" ShortID="802507544">
+				<RandomSequenceContainer Name="Headhunter_EEmp_OnHit" ID="{E78827ED-E035-47F4-9E15-E79215D09FE2}" ShortID="802507544">
 					<PropertyList>
 						<Property Name="3DSpatialization" Type="int16" Value="1"/>
 						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
@@ -1918,6 +1924,2364 @@
 						</Sound>
 					</ChildrenList>
 				</RandomSequenceContainer>
+				<SwitchContainer Name="Attack1_OnHit" ID="{B7BE9073-D983-4945-9DD4-0D602E38B5C9}" ShortID="624154792">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="Color" Type="int16" Value="13"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-11</Value>
+							</ValueList>
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{5D346128-3F65-4F8E-878E-62D916AF7525}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Min" Type="Real64" Value="-3"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Attack1_Metal" ID="{D0432C5E-CAA3-4873-BB04-035DE5363136}" ShortID="189459063">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack1_OH_Metal_1" ID="{F9B67622-3741-47AB-B7F5-81CB8F2B298D}" ShortID="435478457">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Metal_1" ID="{D94A487A-8A9E-439C-BEE6-A5EB0ABB6958}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Metal_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="124984410"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Metal_1" ID="{D94A487A-8A9E-439C-BEE6-A5EB0ABB6958}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Metal_2" ID="{F232B739-11C9-4C3A-812A-18EBCD11FDE5}" ShortID="299086506">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Metal_2" ID="{A478E846-0AA9-4CD6-B332-9070C57CC8A2}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Metal_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="638228475"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Metal_2" ID="{A478E846-0AA9-4CD6-B332-9070C57CC8A2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Metal_3" ID="{94FDA269-AFC7-426A-9688-707BA10AB92A}" ShortID="234140054">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Metal_3" ID="{78A49D8A-6673-442B-A2E0-D8431FE2639B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Metal_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="697573119"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Metal_3" ID="{78A49D8A-6673-442B-A2E0-D8431FE2639B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Metal_4" ID="{16D913F0-DEEB-40ED-90A8-6025D340A45A}" ShortID="831417500">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Metal_4" ID="{53A980C2-B729-448D-A13A-312A655A6665}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Metal_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="123228833"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Metal_4" ID="{53A980C2-B729-448D-A13A-312A655A6665}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack1_Flesh" ID="{83E6BE2E-0268-47B2-BA5A-1EBE103D8A15}" ShortID="196834084">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="22"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack1_OH_Flesh_1" ID="{3F71CDE7-DAA6-43E6-B6D1-6F9FAB56CAF0}" ShortID="980624688">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Flesh_1" ID="{96AD5D99-C515-4D46-A587-FED2A0F002AF}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Flesh_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="888291022"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Flesh_1" ID="{96AD5D99-C515-4D46-A587-FED2A0F002AF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Flesh_2" ID="{BF6EA655-E937-4B7F-A988-CEE35B5F3677}" ShortID="777007809">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Flesh_2" ID="{612AB287-AC1E-41AA-95C4-9F20FB5A11BC}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Flesh_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="261285459"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Flesh_2" ID="{612AB287-AC1E-41AA-95C4-9F20FB5A11BC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Flesh_3" ID="{F9F70FBA-DAD4-460A-BF9A-64AB921FD188}" ShortID="335817902">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Flesh_3" ID="{6BCA59BE-792C-4722-B641-9D52CB8B2C64}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Flesh_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="919344251"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Flesh_3" ID="{6BCA59BE-792C-4722-B641-9D52CB8B2C64}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Flesh_4" ID="{861C5E86-3138-4074-BE78-D87884652131}" ShortID="463315734">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Flesh_4" ID="{7BF858CB-EA91-4303-A0C3-B3A651089447}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Flesh_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="925650608"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Flesh_4" ID="{7BF858CB-EA91-4303-A0C3-B3A651089447}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack1_Stone" ID="{C37280CD-1FB2-4245-AF94-D3028E7F4EA7}" ShortID="584108032">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="27"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack1_OH_Stone_1" ID="{E46A8EE3-8159-4025-AA3C-8B5E21EED6FD}" ShortID="899578016">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Stone_1" ID="{E9DE9318-4480-422B-AB61-B5FABF17FC48}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Stone_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="946525501"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Stone_1" ID="{E9DE9318-4480-422B-AB61-B5FABF17FC48}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Stone_2" ID="{61889EF0-F68B-4C45-A5A6-6A2ACA181078}" ShortID="102495226">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Stone_2" ID="{97A696A6-7032-4778-849E-387F998ADEA2}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Stone_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="270058935"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Stone_2" ID="{97A696A6-7032-4778-849E-387F998ADEA2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Stone_3" ID="{4E699619-1ECE-44C0-BC16-27FF5AC7DE42}" ShortID="359562511">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Stone_3" ID="{89788DC2-0369-4AF9-A5E7-63AF51FF753B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Stone_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="672994989"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Stone_3" ID="{89788DC2-0369-4AF9-A5E7-63AF51FF753B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Stone_4" ID="{80BFF5A2-4BE5-4873-AF29-2CCFEC607D70}" ShortID="100321940">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Stone_4" ID="{22165867-6DBD-45E1-8777-6A71B775FB32}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Stone_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="611558316"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Stone_4" ID="{22165867-6DBD-45E1-8777-6A71B775FB32}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack1_Wood" ID="{6D91A046-933C-474B-80F8-7EE3DCB5EDD3}" ShortID="1035740319">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="21"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack1_OH_Wood_1" ID="{EDEFE175-F6A8-4011-A3AC-D40E4A17EC91}" ShortID="465115808">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Wood_1" ID="{5435F65E-11E2-4700-A252-32045B5AA04B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Wood_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="149960143"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Wood_1" ID="{5435F65E-11E2-4700-A252-32045B5AA04B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Wood_2" ID="{B9C72B27-A3A0-4F0A-8531-44CCE0E38A2B}" ShortID="336016671">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Wood_2" ID="{53B4FE68-38E9-4EA6-885F-1D80BE8EB7BE}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Wood_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="396724753"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Wood_2" ID="{53B4FE68-38E9-4EA6-885F-1D80BE8EB7BE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Wood_3" ID="{09DC942D-C19B-434E-8CE6-7D70CEA48472}" ShortID="808693414">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Wood_3" ID="{5A17CCA6-A3FD-4D60-8E84-04590C27AAE2}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Wood_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="783221834"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Wood_3" ID="{5A17CCA6-A3FD-4D60-8E84-04590C27AAE2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack1_OH_Wood_4" ID="{0DD0CD92-DC6F-4572-B1CB-37F489908F27}" ShortID="450234584">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack1_OH_Wood_4" ID="{B2EE7A84-9463-4DBE-9ED8-6EBE9DC5FA48}">
+											<Language>SFX</Language>
+											<AudioFile>Attack1_OH_Wood_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="236218845"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack1_OH_Wood_4" ID="{B2EE7A84-9463-4DBE-9ED8-6EBE9DC5FA48}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Attack1_Flesh" ID="{83E6BE2E-0268-47B2-BA5A-1EBE103D8A15}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack1_Wood" ID="{6D91A046-933C-474B-80F8-7EE3DCB5EDD3}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack1_Metal" ID="{D0432C5E-CAA3-4873-BB04-035DE5363136}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack1_Stone" ID="{C37280CD-1FB2-4245-AF94-D3028E7F4EA7}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+								<ItemList>
+									<ItemRef Name="Attack1_Metal" ID="{D0432C5E-CAA3-4873-BB04-035DE5363136}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+								<ItemList>
+									<ItemRef Name="Attack1_Stone" ID="{C37280CD-1FB2-4245-AF94-D3028E7F4EA7}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+								<ItemList>
+									<ItemRef Name="Attack1_Flesh" ID="{83E6BE2E-0268-47B2-BA5A-1EBE103D8A15}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+								<ItemList>
+									<ItemRef Name="Attack1_Wood" ID="{6D91A046-933C-474B-80F8-7EE3DCB5EDD3}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<RandomSequenceContainer Name="Attack2_OnCast" ID="{2777369F-4F51-4339-A277-C57D46157A3F}" ShortID="332504538">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-9</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSoundPerInstance" Type="int16">
+							<ValueList>
+								<Value>2</Value>
+							</ValueList>
+						</Property>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+						<Property Name="UseMaxSoundPerInstance" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Attack2_OnCast_1" ID="{0942E1C7-2728-40B2-835F-99DD3FFA58D7}" ShortID="355740672">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OnCast_1" ID="{377A8086-0193-4E71-A335-0814847B30FB}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OnCast_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="836881121"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OnCast_1" ID="{377A8086-0193-4E71-A335-0814847B30FB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OnCast_2" ID="{7D22F916-8D80-41BA-BDE8-C6267020856E}" ShortID="750594281">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OnCast_2" ID="{8510906E-F051-4A92-A06A-FFDDEA15DB5F}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OnCast_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="54016471"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OnCast_2" ID="{8510906E-F051-4A92-A06A-FFDDEA15DB5F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OnCast_3" ID="{211C06E2-D8DB-444E-9AFB-37DA68B10969}" ShortID="831380423">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OnCast_3" ID="{336459DC-D5C6-4843-BE19-7F87FB2E9015}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OnCast_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="250807094"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OnCast_3" ID="{336459DC-D5C6-4843-BE19-7F87FB2E9015}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OnCast_4" ID="{05D7FD8E-4B80-4007-9B8B-C39F7D7FB6A0}" ShortID="780411750">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OnCast_4" ID="{9335C4AD-E65F-4B8A-BF7E-A50C1A010C74}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OnCast_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="236998464"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OnCast_4" ID="{9335C4AD-E65F-4B8A-BF7E-A50C1A010C74}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Attack3_OnCast" ID="{71F146E3-04E9-4DC1-972C-9D2535C01DD4}" ShortID="893278730">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-9</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSoundPerInstance" Type="int16">
+							<ValueList>
+								<Value>2</Value>
+							</ValueList>
+						</Property>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+						<Property Name="UseMaxSoundPerInstance" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Attack3_OnCast_1" ID="{889BA35B-A894-400D-B697-BC422F9584F1}" ShortID="415054746">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack3_OnCast_1" ID="{C6519C28-6FDD-470F-9105-9DC0067F1A05}">
+									<Language>SFX</Language>
+									<AudioFile>Attack3_OnCast_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="896229"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack3_OnCast_1" ID="{C6519C28-6FDD-470F-9105-9DC0067F1A05}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack3_OnCast_2" ID="{B823EABD-C949-4D83-86B2-EC477EEF6419}" ShortID="147309510">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack3_OnCast_2" ID="{8A4F300B-F553-48AB-8970-FA9B8B470177}">
+									<Language>SFX</Language>
+									<AudioFile>Attack3_OnCast_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="325630662"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack3_OnCast_2" ID="{8A4F300B-F553-48AB-8970-FA9B8B470177}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack3_OnCast_3" ID="{685191A1-E7F3-4344-BEEA-576B595EDB97}" ShortID="487548318">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack3_OnCast_3" ID="{7B5D16E7-CA04-4B64-8551-FB71481F48F7}">
+									<Language>SFX</Language>
+									<AudioFile>Attack3_OnCast_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="10401721"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack3_OnCast_3" ID="{7B5D16E7-CA04-4B64-8551-FB71481F48F7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack3_OnCast_4" ID="{F2CEF36B-2DC9-4439-8563-EC575B40A46A}" ShortID="561207779">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack3_OnCast_4" ID="{1E251B53-301B-420C-A56F-D512377CE151}">
+									<Language>SFX</Language>
+									<AudioFile>Attack3_OnCast_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="709087167"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack3_OnCast_4" ID="{1E251B53-301B-420C-A56F-D512377CE151}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<SwitchContainer Name="Attack2_OnHit" ID="{70F13497-A516-435A-A94D-16AB599A18C9}" ShortID="255450291">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="Color" Type="int16" Value="13"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-11</Value>
+							</ValueList>
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{70DA12C2-955D-4073-A54A-34BB2362734E}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Min" Type="Real64" Value="-2"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Attack2_Metal" ID="{8C8F260C-F331-4498-ACFC-31DD802E45DF}" ShortID="160896808">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack2_OH_Metal_1" ID="{B6F15E7F-7987-4A1B-A6B4-32AEBA6A9037}" ShortID="843595620">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Metal_1" ID="{4A54126B-27C0-45F2-AC1D-5177B067F9DE}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Metal_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="886679151"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Metal_1" ID="{4A54126B-27C0-45F2-AC1D-5177B067F9DE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Metal_2" ID="{9078BB11-73B3-43A1-AD41-1DDFC170A5F7}" ShortID="479433451">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Metal_2" ID="{9A6CBFC3-573D-4F44-92BA-D52AA4F9E5BB}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Metal_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="648989410"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Metal_2" ID="{9A6CBFC3-573D-4F44-92BA-D52AA4F9E5BB}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Metal_3" ID="{72453156-9F81-4D0C-BC85-DBBDC50EE8E3}" ShortID="792412799">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Metal_3" ID="{FD0AA01A-8DE2-40CA-9A07-1F5FCE61D633}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Metal_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1049788393"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Metal_3" ID="{FD0AA01A-8DE2-40CA-9A07-1F5FCE61D633}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Metal_4" ID="{A6D2D9DC-4CA5-4D59-9E71-54A4E5867F11}" ShortID="680209983">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Metal_4" ID="{E5681686-25AF-4BDC-BCD0-AFDE14B4CE1D}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Metal_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="18294600"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Metal_4" ID="{E5681686-25AF-4BDC-BCD0-AFDE14B4CE1D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack2_Flesh" ID="{EFAD126F-C777-4686-82A7-DF6086B7AB8C}" ShortID="331217258">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="22"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack2_OH_Flesh_1" ID="{F69366AF-C092-45EE-90CB-4EC029C28A74}" ShortID="523177572">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Flesh_1" ID="{5CE73C1B-3068-4F67-A7CE-8D9DDBC044B0}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Flesh_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="550693423"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Flesh_1" ID="{5CE73C1B-3068-4F67-A7CE-8D9DDBC044B0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Flesh_2" ID="{7D785BB0-2D66-40BE-AF98-989315FAF0FE}" ShortID="29328425">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Flesh_2" ID="{23708E72-958B-431C-9E3C-691C6F6413F3}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Flesh_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="8084595"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Flesh_2" ID="{23708E72-958B-431C-9E3C-691C6F6413F3}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Flesh_3" ID="{039DA9C3-EBFC-4FD2-9606-D0481DCD755F}" ShortID="486693567">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Flesh_3" ID="{99733BC6-7F98-43B3-B4D0-972C483B5504}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Flesh_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="452366629"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Flesh_3" ID="{99733BC6-7F98-43B3-B4D0-972C483B5504}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Flesh_4" ID="{FAB16D7A-2C42-4924-8BC8-5B036AD09985}" ShortID="551628100">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Flesh_4" ID="{ECF3D7F6-28D1-4E43-8989-45E48315DD82}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Flesh_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="761881721"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Flesh_4" ID="{ECF3D7F6-28D1-4E43-8989-45E48315DD82}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack2_Stone" ID="{8F299DF4-B2B1-40C8-9C7F-48B55CCBC19A}" ShortID="991533944">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="27"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack2_OH_Stone_1" ID="{704061A0-6BAA-4C62-A5D9-B97ACCBC20D6}" ShortID="274301929">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Stone_1" ID="{BAF0C25C-084F-46DF-ACC2-996A1F2F5EB9}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Stone_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="11832287"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Stone_1" ID="{BAF0C25C-084F-46DF-ACC2-996A1F2F5EB9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Stone_2" ID="{A826C2EE-2824-42BB-A41A-FCD5B3DD4900}" ShortID="215945744">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Stone_2" ID="{F31F22E2-7FFB-4BC0-969E-09EC02E63329}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Stone_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="600648560"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Stone_2" ID="{F31F22E2-7FFB-4BC0-969E-09EC02E63329}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Stone_3" ID="{04CBA687-A433-4F33-A727-691043FC4552}" ShortID="364283082">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Stone_3" ID="{638292DF-DC71-4D06-BEA2-503BAF7820E4}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Stone_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1014709290"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Stone_3" ID="{638292DF-DC71-4D06-BEA2-503BAF7820E4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Stone_4" ID="{1D3CDECA-FEC9-4987-B872-9038F5F277A3}" ShortID="377363423">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Stone_4" ID="{2740C377-8806-4A62-986A-B4CE1B3E0F81}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Stone_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="850367062"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Stone_4" ID="{2740C377-8806-4A62-986A-B4CE1B3E0F81}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack2_Wood" ID="{36D49641-8664-4145-9D1A-7E0A8EED0013}" ShortID="1026051765">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="21"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack2_OH_Wood_1" ID="{C22797E6-168F-427D-A079-C37201F6B855}" ShortID="632740322">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Wood_1" ID="{A24FE714-7F05-4524-878E-9FAB41F55458}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Wood_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="336719774"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Wood_1" ID="{A24FE714-7F05-4524-878E-9FAB41F55458}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Wood_2" ID="{11FB9997-8625-45CA-B064-C52B574BF0B0}" ShortID="849259967">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Wood_2" ID="{0C817F84-1B7E-42AA-B454-A7EC326E7B65}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Wood_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="41922461"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Wood_2" ID="{0C817F84-1B7E-42AA-B454-A7EC326E7B65}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Wood_3" ID="{45062C03-B4A7-4E1C-8251-076DB65C5148}" ShortID="5765933">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Wood_3" ID="{6BA78B9B-41B9-49BF-9377-9EBB43452F9B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Wood_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="87948108"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Wood_3" ID="{6BA78B9B-41B9-49BF-9377-9EBB43452F9B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack2_OH_Wood_4" ID="{84848C7E-EF02-415E-9243-C39D9859D181}" ShortID="104490512">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack2_OH_Wood_4" ID="{AC809C0A-CFF1-4F22-8743-825E0E42B605}">
+											<Language>SFX</Language>
+											<AudioFile>Attack2_OH_Wood_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="103074490"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack2_OH_Wood_4" ID="{AC809C0A-CFF1-4F22-8743-825E0E42B605}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Attack2_Metal" ID="{8C8F260C-F331-4498-ACFC-31DD802E45DF}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack2_Wood" ID="{36D49641-8664-4145-9D1A-7E0A8EED0013}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack2_Flesh" ID="{EFAD126F-C777-4686-82A7-DF6086B7AB8C}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack2_Stone" ID="{8F299DF4-B2B1-40C8-9C7F-48B55CCBC19A}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+								<ItemList>
+									<ItemRef Name="Attack2_Metal" ID="{8C8F260C-F331-4498-ACFC-31DD802E45DF}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+								<ItemList>
+									<ItemRef Name="Attack2_Stone" ID="{8F299DF4-B2B1-40C8-9C7F-48B55CCBC19A}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+								<ItemList>
+									<ItemRef Name="Attack2_Flesh" ID="{EFAD126F-C777-4686-82A7-DF6086B7AB8C}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+								<ItemList>
+									<ItemRef Name="Attack2_Wood" ID="{36D49641-8664-4145-9D1A-7E0A8EED0013}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<RandomSequenceContainer Name="Crit_OnHit" ID="{159BCC20-82F3-4ED2-9501-4E1CA5967041}" ShortID="684366413">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="Color" Type="int16" Value="22"/>
+						<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-9</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSoundPerInstance" Type="int16">
+							<ValueList>
+								<Value>2</Value>
+							</ValueList>
+						</Property>
+						<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+						<Property Name="UseMaxSoundPerInstance" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Attack2_OH_Flesh_1" ID="{B0434140-D123-4CE0-B764-2E4603980BBF}" ShortID="482479635">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OH_Flesh_1" ID="{18FC7BDF-51C0-407D-AACC-AF0771EBFA25}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OH_Flesh_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="550693423"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OH_Flesh_1" ID="{18FC7BDF-51C0-407D-AACC-AF0771EBFA25}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OH_Flesh_2" ID="{659249F2-17AF-4578-8F11-14B10FBB601C}" ShortID="187757489">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OH_Flesh_2" ID="{B3DFC3DE-6B3D-49BF-966C-ABF872EB5C38}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OH_Flesh_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="8084595"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OH_Flesh_2" ID="{B3DFC3DE-6B3D-49BF-966C-ABF872EB5C38}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OH_Flesh_3" ID="{1A7B0AB5-D1B0-4F05-89E7-E477AD59F7C3}" ShortID="45566792">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OH_Flesh_3" ID="{19150709-14CD-417F-9417-69726394C7B6}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OH_Flesh_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="452366629"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OH_Flesh_3" ID="{19150709-14CD-417F-9417-69726394C7B6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Attack2_OH_Flesh_4" ID="{A17C8969-0489-454C-8CEE-E12DC1394C75}" ShortID="281742215">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Attack2_OH_Flesh_4" ID="{9F2D5811-49D3-4847-BD2B-5A7C6BEE38BE}">
+									<Language>SFX</Language>
+									<AudioFile>Attack2_OH_Flesh_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="761881721"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Attack2_OH_Flesh_4" ID="{9F2D5811-49D3-4847-BD2B-5A7C6BEE38BE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<SwitchContainer Name="Attack3_OnHit" ID="{62FAEFA6-A0C2-46A9-A372-432682EE7440}" ShortID="911412788">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="Color" Type="int16" Value="13"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-11</Value>
+							</ValueList>
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{024E20DB-D14B-4C87-ABC9-650FAB7CEAE9}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Min" Type="Real64" Value="-2"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>56</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Attack3_Metal" ID="{2603619B-84A3-45B9-AD54-174081E13869}" ShortID="787223856">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack3_OH_Metal_1" ID="{DC4069EC-7428-4024-B24D-414E3906B984}" ShortID="713237044">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Metal_1" ID="{E40F13E8-43B8-4229-916F-5706F73302C5}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Metal_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="6241481"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Metal_1" ID="{E40F13E8-43B8-4229-916F-5706F73302C5}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Metal_2" ID="{4957CBEA-CD7C-4391-BFAE-56B6E863EBA7}" ShortID="472794756">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Metal_2" ID="{E9D3CF1C-F172-456E-8728-E4A28A7FA223}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Metal_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="190207627"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Metal_2" ID="{E9D3CF1C-F172-456E-8728-E4A28A7FA223}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Metal_3" ID="{8AEF6C7E-2380-4DCD-9A22-2C40EC2454AD}" ShortID="886318282">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Metal_3" ID="{6899BE94-D76D-4688-B517-4458F3DEFE70}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Metal_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="968529999"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Metal_3" ID="{6899BE94-D76D-4688-B517-4458F3DEFE70}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Metal_4" ID="{FC009419-A407-4F4F-B524-97F9428B5862}" ShortID="1028471329">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Metal_4" ID="{9088E9F9-FAB1-416E-ACE3-7B909426CE04}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Metal_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1050609936"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Metal_4" ID="{9088E9F9-FAB1-416E-ACE3-7B909426CE04}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Metal_5" ID="{BEAC0C02-8E91-4CC5-B7B5-7CF07AE70A93}" ShortID="307931440">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Metal_5" ID="{00CD75D1-40BF-48E3-81C9-E43975B2F10B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Metal_5.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="979815090"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Metal_5" ID="{00CD75D1-40BF-48E3-81C9-E43975B2F10B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack3_Flesh" ID="{1A0DD062-9C5B-46E3-9BE0-BBB1B663C74E}" ShortID="1069863598">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="22"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack3_OH_Flesh_1" ID="{45E257B3-4DB4-484D-9D29-228A404AF8E3}" ShortID="962071931">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Flesh_1" ID="{72DCCD38-AFB0-4D5B-97FB-61B13F201F44}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Flesh_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="422087844"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Flesh_1" ID="{72DCCD38-AFB0-4D5B-97FB-61B13F201F44}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Flesh_2" ID="{6B9682DE-FEF5-4081-8868-466D0C98BD47}" ShortID="187668910">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Flesh_2" ID="{06C8A59E-A270-427F-9E22-70C9D6E08E1B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Flesh_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="223581476"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Flesh_2" ID="{06C8A59E-A270-427F-9E22-70C9D6E08E1B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Flesh_3" ID="{5652AB4A-6E34-45A7-BB97-DB3A582C26E2}" ShortID="602180153">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Flesh_3" ID="{120D5423-3886-4AE8-A50F-B96B14873615}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Flesh_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="853450143"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Flesh_3" ID="{120D5423-3886-4AE8-A50F-B96B14873615}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Flesh_4" ID="{02BB179F-D999-4BC5-88B6-ECD656759A0E}" ShortID="113503294">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Flesh_4" ID="{B10CD25E-0495-4DAC-BD87-8A5F1943129E}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Flesh_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="93305325"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Flesh_4" ID="{B10CD25E-0495-4DAC-BD87-8A5F1943129E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Flesh_5" ID="{4D2916A1-45FA-47C5-A499-538635F2B4BB}" ShortID="756693924">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Flesh_5" ID="{B45E6254-9340-4A12-8FC8-31E95AF429C2}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Flesh_5.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="942946074"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Flesh_5" ID="{B45E6254-9340-4A12-8FC8-31E95AF429C2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack3_Stone" ID="{82E45AD3-8C35-4FFF-B2BC-048C463C7EA9}" ShortID="194370860">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="27"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack3_OH_Stone_1" ID="{3C53BFB5-8BFA-4482-BD34-DB760AB37666}" ShortID="1034626086">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Stone_1" ID="{EECA7295-18EE-45AD-B0E6-731559EA7D38}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Stone_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="34277839"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Stone_1" ID="{EECA7295-18EE-45AD-B0E6-731559EA7D38}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Stone_2" ID="{8C517B52-FB1D-42D1-ABFE-F08D70B52F0F}" ShortID="759212485">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Stone_2" ID="{42E911EE-EEBA-4F97-9389-74CCF4BA3CBF}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Stone_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="298708642"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Stone_2" ID="{42E911EE-EEBA-4F97-9389-74CCF4BA3CBF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Stone_3" ID="{92F17BF2-F0DC-4AE7-BB6A-7671038E225A}" ShortID="350038334">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Stone_3" ID="{CF20838A-37A3-4746-8343-9542AE4CF5C3}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Stone_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="835107816"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Stone_3" ID="{CF20838A-37A3-4746-8343-9542AE4CF5C3}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Stone_4" ID="{1B2EFCB9-0F84-4C79-8173-0121E17BDF08}" ShortID="790917961">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Stone_4" ID="{2C53F3C2-B6F1-4253-A4AE-8DFD4938C9E5}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Stone_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="44449"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Stone_4" ID="{2C53F3C2-B6F1-4253-A4AE-8DFD4938C9E5}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Stone_5" ID="{60C297AE-8423-4F7C-AB62-273E78CCD802}" ShortID="1051159816">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Stone_5" ID="{45A5B35B-A595-4F82-8AEF-C8B6D17B11D9}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Stone_5.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1027387234"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Stone_5" ID="{45A5B35B-A595-4F82-8AEF-C8B6D17B11D9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Attack3_Wood" ID="{802FAD46-71B8-469D-9454-CD7DC2E16A75}" ShortID="418845688">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="21"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Attack3_OH_Wood_1" ID="{0A8BF013-0433-407F-AB46-12A10A0D032A}" ShortID="791614412">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Wood_1" ID="{B3A15C8F-48DF-406B-8751-59A9F53F46EA}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Wood_1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="342710369"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Wood_1" ID="{B3A15C8F-48DF-406B-8751-59A9F53F46EA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Wood_2" ID="{7DC9915B-6BD9-40B7-850B-4E0727B8C3F1}" ShortID="757013758">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Wood_2" ID="{86F994EF-6F18-4E96-B1C8-AAB237FA215B}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Wood_2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="86258975"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Wood_2" ID="{86F994EF-6F18-4E96-B1C8-AAB237FA215B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Wood_3" ID="{C3B42C16-B2D6-4660-B2D6-71F360509C8F}" ShortID="693487816">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Wood_3" ID="{B19CF5B4-F4C5-4DB5-8241-1592E8B4AF29}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Wood_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="996088207"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Wood_3" ID="{B19CF5B4-F4C5-4DB5-8241-1592E8B4AF29}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Wood_4" ID="{1F6F5E12-4802-4F8E-A968-01F4BDA6C592}" ShortID="346645156">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Wood_4" ID="{33ED7183-7C24-47FB-AC51-732A3F703B19}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Wood_4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="23496172"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Wood_4" ID="{33ED7183-7C24-47FB-AC51-732A3F703B19}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Attack3_OH_Wood_5" ID="{D756E78A-8E9B-4D10-BD82-FF48C0326D51}" ShortID="1047247256">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Attack3_OH_Wood_5" ID="{D13AF2D8-FC5D-4CAE-9FA3-E5F80753A208}">
+											<Language>SFX</Language>
+											<AudioFile>Attack3_OH_Wood_5.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="358347940"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Attack3_OH_Wood_5" ID="{D13AF2D8-FC5D-4CAE-9FA3-E5F80753A208}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Attack3_Wood" ID="{802FAD46-71B8-469D-9454-CD7DC2E16A75}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack3_Flesh" ID="{1A0DD062-9C5B-46E3-9BE0-BBB1B663C74E}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack3_Metal" ID="{2603619B-84A3-45B9-AD54-174081E13869}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Attack3_Stone" ID="{82E45AD3-8C35-4FFF-B2BC-048C463C7EA9}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+								<ItemList>
+									<ItemRef Name="Attack3_Metal" ID="{2603619B-84A3-45B9-AD54-174081E13869}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+								<ItemList>
+									<ItemRef Name="Attack3_Stone" ID="{82E45AD3-8C35-4FFF-B2BC-048C463C7EA9}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+								<ItemList>
+									<ItemRef Name="Attack3_Flesh" ID="{1A0DD062-9C5B-46E3-9BE0-BBB1B663C74E}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+								<ItemList>
+									<ItemRef Name="Attack3_Wood" ID="{802FAD46-71B8-469D-9454-CD7DC2E16A75}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<Sound Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" ShortID="823669494">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-10</Value>
+							</ValueList>
+						</Property>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>55</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}">
+							<Language>SFX</Language>
+							<AudioFile>Nighthunter_Recall.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="601374783"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" ShortID="383652335">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+						<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+						<Property Name="MakeUpGain" Type="Real64">
+							<ValueList>
+								<Value>-17.5</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSoundPerInstance" Type="int16">
+							<ValueList>
+								<Value>4</Value>
+							</ValueList>
+						</Property>
+						<Property Name="Priority" Type="int16">
+							<ValueList>
+								<Value>55</Value>
+							</ValueList>
+						</Property>
+						<Property Name="UseMaxSoundPerInstance" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}">
+							<Language>SFX</Language>
+							<AudioFile>Taunt.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="72205692"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>
