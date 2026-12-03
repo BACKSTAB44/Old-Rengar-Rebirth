@@ -54,6 +54,11 @@
 **- SOUNDS -**
 
 >**-** Dance SFX now correctly loops along with the animation.  
+**-** Emote SFX volume adjusted to match Season 6.  
+**-** Death SFX volume adjusted to match Season 6.  
+**-** Night Hunter's Recall SFX volume adjusted to match Season 6.  
+**-** Attack SFX adjusted to match Season 6.  
+**-** Restored Attack SFX variations.  
 **-** MAX Ferocity SFX now matches the old one, with improved quality.  
 **- Leap** SFX more variations and its functionality reverted back to the old one.  
 **- Q** Stab sounds significantly improved, matching the old one, with all 4 SFX variations.  
@@ -67,6 +72,7 @@
 **- Emp Q** Attack Speed SFX no longer incorrectly plays on the Night Hunter skin.  
 **- W** SFX improved, matching the S6 one and it no longer fires twice each cast.  
 **- E** SFX reverted back to the old ones.  
+**- E** SFX variations restored.  
 **- R** Ambient SFX reverted back to the old one on all skins (Base, HH, NH, SSW).  
 **- R** Activation SFX reverted back to the old one on Base/NH/SSW skins.  
 **- R** Heartbeats SFX no longer stops after casting Q on Base/NH/SSW skins.  
