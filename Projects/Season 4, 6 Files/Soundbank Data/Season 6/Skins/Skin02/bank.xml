@@ -328,7 +328,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="28" vf="0x1C"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="3485079151" hn="Rengar_Skin02_SFX_audio" gn="Rengar_Skin02_SFX_audio"/>
+			<fld ty="sid" na="dwSoundBankID" va="3485079151" hn="rengar_skin02_sfx_audio" gn="Rengar_Skin02_SFX_audio"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -358,7 +358,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="24" vf="0x18"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="2776528080" hn="Rengar_Skin02_SFX_events" gn="Rengar_Skin02_SFX_events"/>
+			<fld ty="sid" na="dwSoundBankID" va="2776528080" hn="rengar_skin02_sfx_events" gn="Rengar_Skin02_SFX_events"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -424,7 +424,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="575901962" usedby="Play_rengar_skin02_recall_leadin"/>
-							<fld ty="tid" na="uFileID" va="3485079151" hn="Rengar_Skin02_SFX_audio" gn="Rengar_Skin02_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="3485079151" hn="rengar_skin02_sfx_audio" gn="Rengar_Skin02_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="64" vf="0x40"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="50725" vf="0xC625"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -593,7 +593,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="2776528080" hn="Rengar_Skin02_SFX_events" gn="Rengar_Skin02_SFX_events"/>
+						<fld ty="tid" na="fileID" va="2776528080" hn="rengar_skin02_sfx_events" gn="Rengar_Skin02_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -619,12 +619,12 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="uiSize" va="2" vf="0x02"/>
 		<lst na="BankIDToFileName" co="2">
 			<obj na="AKBKHashHeader" ix="0">
-				<fld ty="tid" na="bankID" va="3485079151" hn="Rengar_Skin02_SFX_audio" gn="Rengar_Skin02_SFX_audio"/>
+				<fld ty="tid" na="bankID" va="3485079151" hn="rengar_skin02_sfx_audio" gn="Rengar_Skin02_SFX_audio"/>
 				<fld ty="u8" na="stringsize" va="23"/>
 				<fld ty="str" na="FileName" va="Rengar_Skin02_SFX_audio"/>
 			</obj>
 			<obj na="AKBKHashHeader" ix="1">
-				<fld ty="tid" na="bankID" va="2776528080" hn="Rengar_Skin02_SFX_events" gn="Rengar_Skin02_SFX_events"/>
+				<fld ty="tid" na="bankID" va="2776528080" hn="rengar_skin02_sfx_events" gn="Rengar_Skin02_SFX_events"/>
 				<fld ty="u8" na="stringsize" va="24"/>
 				<fld ty="str" na="FileName" va="Rengar_Skin02_SFX_events"/>
 			</obj>

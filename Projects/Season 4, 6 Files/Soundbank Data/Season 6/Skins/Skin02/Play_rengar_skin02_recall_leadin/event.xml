@@ -105,7 +105,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="575901962" usedby="Play_rengar_skin02_recall_leadin"/>
-							<fld ty="tid" na="uFileID" va="3485079151" hn="Rengar_Skin02_SFX_audio" gn="Rengar_Skin02_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="3485079151" gn="Rengar_Skin02_SFX_audio" hn="rengar_skin02_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="64" vf="0x40"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="50725" vf="0xC625"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -226,7 +226,7 @@
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="2776528080" hn="Rengar_Skin02_SFX_events" gn="Rengar_Skin02_SFX_events"/>
+						<fld ty="tid" na="fileID" va="2776528080" gn="Rengar_Skin02_SFX_events" hn="rengar_skin02_sfx_events"/>
 					</obj>
 				</obj>
 			</obj>

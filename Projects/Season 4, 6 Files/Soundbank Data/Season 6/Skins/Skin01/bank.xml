@@ -328,7 +328,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="20" vf="0x14"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="1451466144" hn="Rengar_Skin01_SFX_audio"/>
+			<fld ty="sid" na="dwSoundBankID" va="1451466144" hn="rengar_skin01_sfx_audio" gn="Rengar_Skin01_SFX_audio"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -447,7 +447,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="24" vf="0x18"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+			<fld ty="sid" na="dwSoundBankID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -3222,7 +3222,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3261,7 +3261,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3305,7 +3305,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3344,7 +3344,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3388,7 +3388,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3427,7 +3427,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3466,7 +3466,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3552,7 +3552,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -3677,7 +3677,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="str" na="FileName" va="Rengar_FUTURE_Skin01_SFX_audio"/>
 			</obj>
 			<obj na="AKBKHashHeader" ix="1">
-				<fld ty="tid" na="bankID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+				<fld ty="tid" na="bankID" va="3484525409" hn="rengar_skin01_sfx_events" gn="Rengar_Skin01_SFX_events"/>
 				<fld ty="u8" na="stringsize" va="24"/>
 				<fld ty="str" na="FileName" va="Rengar_Skin01_SFX_events"/>
 			</obj>

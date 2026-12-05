@@ -329,7 +329,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="145"/>
 			<fld ty="sid" na="dwSoundBankID" va="1451466144" hn="rengar_skin01_sfx_audio" gn="rengar_skin01_sfx_audio"/>
-			<fld ty="sid" na="dwLanguageID" va="393239870" hn="sfx" gn="sfx"/>
+			<fld ty="sid" na="dwLanguageID" va="393239870" hn="SFX" gn="sfx"/>
 			<fld ty="u32" na="uAltValues" va="16" vf="0x10">
 				<fld ty="bit0" na="uAlignment" va="16" vf="16"/>
 				<fld ty="bit16" na="bDeviceAllocated" va="0" vf="0"/>
@@ -489,7 +489,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="145"/>
 			<fld ty="sid" na="dwSoundBankID" va="3484525409" hn="rengar_skin01_sfx_events" gn="rengar_skin01_sfx_events"/>
-			<fld ty="sid" na="dwLanguageID" va="393239870" hn="sfx" gn="sfx"/>
+			<fld ty="sid" na="dwLanguageID" va="393239870" hn="SFX" gn="sfx"/>
 			<fld ty="u32" na="uAltValues" va="16" vf="0x10">
 				<fld ty="bit0" na="uAlignment" va="16" vf="16"/>
 				<fld ty="bit16" na="bDeviceAllocated" va="0" vf="0"/>
@@ -5591,7 +5591,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="53">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="392839133"/>
+				<fld ty="sid" na="ulID" va="392839133" hn="Stop_sfx_RengarSkin01_RengarR_OnBuffActivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -5644,7 +5644,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="55">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="599716556"/>
+				<fld ty="sid" na="ulID" va="599716556" hn="Stop_sfx_RengarSkin01_RengarR_OnBuffDeactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -5742,7 +5742,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="59">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1114995379"/>
+				<fld ty="sid" na="ulID" va="1114995379" hn="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -5950,7 +5950,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="359521653"/>
 				<fld ty="u16" na="ulActionType" va="3330" vf="0x0D02 [ResetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -6165,7 +6165,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="171090339"/>
 				<fld ty="u16" na="ulActionType" va="3074" vf="0x0C02 [SetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -6341,7 +6341,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="664689497"/>
 				<fld ty="u16" na="ulActionType" va="3074" vf="0x0C02 [SetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -6644,7 +6644,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="91">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3542932234"/>
+				<fld ty="sid" na="ulID" va="3542932234" hn="Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -6700,7 +6700,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="195590634"/>
 				<fld ty="u16" na="ulActionType" va="3330" vf="0x0D02 [ResetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -6739,7 +6739,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="94">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="13" vf="0x0D"/>
-				<fld ty="sid" na="ulID" va="4192120776"/>
+				<fld ty="sid" na="ulID" va="4192120776" hn="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="2"/>
 					<lst na="actions" co="2">

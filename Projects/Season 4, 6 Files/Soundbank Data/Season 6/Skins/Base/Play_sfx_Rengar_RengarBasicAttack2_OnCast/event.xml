@@ -296,7 +296,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="671595743" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="87328" vf="0x15520"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7874" vf="0x1EC2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -386,7 +386,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="892738893" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="79552" vf="0x136C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7764" vf="0x1E54"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -476,7 +476,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="248548646" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="95216" vf="0x173F0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7218" vf="0x1C32"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -566,7 +566,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="347378146" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="102448" vf="0x19030"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7197" vf="0x1C1D"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -844,7 +844,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="347378146" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="102448" vf="0x19030"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7197" vf="0x1C1D"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -934,7 +934,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="671595743" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="87328" vf="0x15520"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7874" vf="0x1EC2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1024,7 +1024,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="892738893" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="79552" vf="0x136C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7764" vf="0x1E54"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1114,7 +1114,7 @@
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="248548646" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" gn="Rengar_Base_SFX_audio" hn="rengar_base_sfx_audio"/>
 							<fld ty="u32" na="uFileOffset" va="95216" vf="0x173F0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7218" vf="0x1C32"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1244,7 +1244,7 @@
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" gn="Rengar_Base_SFX_events" hn="rengar_base_sfx_events"/>
 					</obj>
 				</obj>
 			</obj>

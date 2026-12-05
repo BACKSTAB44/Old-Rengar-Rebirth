@@ -409,7 +409,7 @@
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="3484525409" hn="Rengar_Skin01_SFX_events" gn="Rengar_Skin01_SFX_events"/>
+						<fld ty="tid" na="fileID" va="3484525409" gn="Rengar_Skin01_SFX_events" hn="rengar_skin01_sfx_events"/>
 					</obj>
 				</obj>
 			</obj>

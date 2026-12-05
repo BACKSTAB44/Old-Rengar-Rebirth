@@ -328,7 +328,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="24" vf="0x18"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+			<fld ty="sid" na="dwSoundBankID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -933,7 +933,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="dwChunkSize" va="24" vf="0x18"/>
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="88"/>
-			<fld ty="sid" na="dwSoundBankID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+			<fld ty="sid" na="dwSoundBankID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 			<fld ty="u32" na="dwLanguageID" va="0" vf="0x00 [SFX]"/>
 			<fld ty="u32" na="bFeedbackInBank" va="0" vf="0x00"/>
 			<fld ty="u32" na="dwProjectID" va="250"/>
@@ -1277,7 +1277,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="650309366" usedby="Play_sfx_Rengar_Taunt3D_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1398352" vf="0x155650"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="55188" vf="0xD794"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1361,7 +1361,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="412489507" usedby="Play_sfx_Rengar_Laugh3D_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1351568" vf="0x149F90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="46773" vf="0xB6B5"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1445,7 +1445,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="192159075" usedby="Play_sfx_Rengar_Death3D_cast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1278256" vf="0x138130"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="23545" vf="0x5BF9"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1529,7 +1529,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="442541563" usedby="Play_sfx_Rengar_Dance3D_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1159040" vf="0x11AF80"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="119215" vf="0x1D1AF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1613,7 +1613,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="27896987" usedby="Play_sfx_Rengar_Joke3D_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1301808" vf="0x13DD30"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="49760" vf="0xC260"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1777,7 +1777,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="565659565" usedby="Play_sfx_Rengar_RengarE_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1042320" vf="0xFE790"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14467" vf="0x3883"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1856,7 +1856,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="55976121" usedby="Play_sfx_Rengar_RengarE_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1080752" vf="0x107DB0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11593" vf="0x2D49"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -1935,7 +1935,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="200401014" usedby="Play_sfx_Rengar_RengarE_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1067920" vf="0x104B90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12817" vf="0x3211"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2014,7 +2014,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="99861167" usedby="Play_sfx_Rengar_RengarE_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1056800" vf="0x102020"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11118" vf="0x2B6E"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2202,7 +2202,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="759911821" usedby="Play_sfx_Rengar_RengarE_missilelaunch"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1145840" vf="0x117BF0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13187" vf="0x3383"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2375,7 +2375,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1065030909" usedby="Play_sfx_Rengar_RengarE_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1132624" vf="0x114850"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13204" vf="0x3394"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2454,7 +2454,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="177149515" usedby="Play_sfx_Rengar_RengarE_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1092352" vf="0x10AB00"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14148" vf="0x3744"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2533,7 +2533,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="411900433" usedby="Play_sfx_Rengar_RengarE_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1120160" vf="0x1117A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12457" vf="0x30A9"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2612,7 +2612,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="522691848" usedby="Play_sfx_Rengar_RengarE_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1106512" vf="0x10E250"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13634" vf="0x3542"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2867,7 +2867,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="445266329" usedby="Play_sfx_Rengar_RengarEFinalMAX_missilelaunch"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1012160" vf="0xF71C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="10584" vf="0x2958"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -2946,7 +2946,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="430628958" usedby="Play_sfx_Rengar_RengarEFinalMAX_missilelaunch"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1022752" vf="0xF9B20"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9999" vf="0x270F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3025,7 +3025,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1060086743" usedby="Play_sfx_Rengar_RengarEFinalMAX_missilelaunch"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1032752" vf="0xFC230"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9567" vf="0x255F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3104,7 +3104,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="595935671" usedby="Play_sfx_Rengar_RengarEFinalMAX_missilelaunch"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1002512" vf="0xF4C10"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9633" vf="0x25A1"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3292,7 +3292,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="471625114" usedby="Play_sfx_Rengar_RengarEFinalMAX_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="989760" vf="0xF1A40"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12745" vf="0x31C9"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3371,7 +3371,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="752195807" usedby="Play_sfx_Rengar_RengarEFinalMAX_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="960464" vf="0xEA7D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13053" vf="0x32FD"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3450,7 +3450,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1061595044" usedby="Play_sfx_Rengar_RengarEFinalMAX_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="973520" vf="0xEDAD0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="16232" vf="0x3F68"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3529,7 +3529,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="927706909" usedby="Play_sfx_Rengar_RengarEFinalMAX_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="950464" vf="0xE80C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9993" vf="0x2709"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -3783,7 +3783,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="890137822" usedby="Play_sfx_Rengar_RengarManager_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1440" vf="0x5A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="26084" vf="0x65E4"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4021,7 +4021,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="601987133" usedby="Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1511584" vf="0x1710A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="26390" vf="0x6716"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4100,7 +4100,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="963405188" usedby="Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1483664" vf="0x16A390"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="27906" vf="0x6D02"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4343,7 +4343,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1008383409" usedby="Play_sfx_Rengar_RengarQ_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1864416" vf="0x1C72E0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="20609" vf="0x5081"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4422,7 +4422,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="559873574" usedby="Play_sfx_Rengar_RengarQ_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1885040" vf="0x1CC370"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="22799" vf="0x590F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4501,7 +4501,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="876427373" usedby="Play_sfx_Rengar_RengarQ_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1907840" vf="0x1D1C80"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="25821" vf="0x64DD"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4684,7 +4684,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="908738864" usedby="Play_sfx_Rengar_RengarQ_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2027328" vf="0x1EEF40"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="74067" vf="0x12153"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4862,7 +4862,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="400091138" usedby="Play_sfx_Rengar_RengarQ_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1565568" vf="0x17E380"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="28484" vf="0x6F44"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -4941,7 +4941,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="695910625" usedby="Play_sfx_Rengar_RengarQ_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1594064" vf="0x1852D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="28114" vf="0x6DD2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5020,7 +5020,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="866395525" usedby="Play_sfx_Rengar_RengarQ_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1622192" vf="0x18C0B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="23562" vf="0x5C0A"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5099,7 +5099,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="200486202" usedby="Play_sfx_Rengar_RengarQ_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1537984" vf="0x1777C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="27576" vf="0x6BB8"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5354,7 +5354,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="439295111" usedby="Play_sfx_Rengar_RengarQAttack_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1963568" vf="0x1DF630"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="22442" vf="0x57AA"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5433,7 +5433,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="398205505" usedby="Play_sfx_Rengar_RengarQAttack_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1933664" vf="0x1D8160"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="29902" vf="0x74CE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5512,7 +5512,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="434970425" usedby="Play_sfx_Rengar_RengarQAttack_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2008416" vf="0x1EA560"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18910" vf="0x49DE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5591,7 +5591,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="530643659" usedby="Play_sfx_Rengar_RengarQAttack_hit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1986016" vf="0x1E4DE0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="22393" vf="0x5779"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5844,7 +5844,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="569787994" usedby="Play_sfx_Rengar_RengarQbuff_OnBuffActivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1645760" vf="0x191CC0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="100192" vf="0x18760"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -5928,7 +5928,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="74026050" usedby="Play_sfx_Rengar_RengarQbuff_OnBuffActivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1745952" vf="0x1AA420"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="100311" vf="0x187D7"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -6111,7 +6111,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="830371144" usedby="Play_sfx_Rengar_RengarQbuff_OnBuffDeactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1846272" vf="0x1C2C00"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18135" vf="0x46D7"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -6350,7 +6350,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="779971002" usedby="Play_sfx_Rengar_RengarR_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2382240" vf="0x2459A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="78949" vf="0x13465"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -6523,7 +6523,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="351800799" usedby="Play_sfx_Rengar_RengarRTeamIndicator_buffactivate; Play_sfx_Rengar_RengarR_OnBuffActivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2169440" vf="0x211A60"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="151199" vf="0x24E9F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -6696,7 +6696,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="362242335" usedby="Play_sfx_Rengar_RengarR_OnBuffDeactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2320640" vf="0x236900"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="61592" vf="0xF098"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -6869,7 +6869,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="821636611" usedby="Play_sfx_Rengar_RengarR_buffactivateheartbeat"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2101408" vf="0x2010A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="68021" vf="0x109B5"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7042,7 +7042,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="668200529" usedby="Play_sfx_Rengar_RengarR_buffactivate2"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="53312" vf="0xD040"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="26231" vf="0x6677"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7121,7 +7121,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="763834488" usedby="Play_sfx_Rengar_RengarR_buffactivate2"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="27536" vf="0x6B90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="25770" vf="0x64AA"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7368,7 +7368,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="116985752" usedby="Play_sfx_Rengar_RengarW_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="911904" vf="0xDEA20"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="38551" vf="0x9697"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7447,7 +7447,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1617901" usedby="Play_sfx_Rengar_RengarW_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="831808" vf="0xCB140"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="39692" vf="0x9B0C"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7531,7 +7531,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="209132650" usedby="Play_sfx_Rengar_RengarW_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="871504" vf="0xD4C50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="40398" vf="0x9DCE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7779,7 +7779,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="461057499" usedby="Play_sfx_Rengar_RengarWArmorMR_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="804960" vf="0xC4860"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="26833" vf="0x68D1"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -7858,7 +7858,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="758555375" usedby="Play_sfx_Rengar_RengarWArmorMR_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="783104" vf="0xBF300"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="21854" vf="0x555E"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8101,7 +8101,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="555870626" usedby="Play_sfx_Rengar_RengarWBuff_buffactivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="1453552" vf="0x162DF0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="30112" vf="0x75A0"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8339,7 +8339,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="351800799" usedby="Play_sfx_Rengar_RengarRTeamIndicator_buffactivate; Play_sfx_Rengar_RengarR_OnBuffActivate"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="2169440" vf="0x211A60"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="151199" vf="0x24E9F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8670,7 +8670,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="140077313" usedby="Play_sfx_Rengar_RengarBasicAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="616016" vf="0x96650"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="8407" vf="0x20D7"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8754,7 +8754,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1036775352" usedby="Play_sfx_Rengar_RengarBasicAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="602016" vf="0x92FA0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6697" vf="0x1A29"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8838,7 +8838,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="974505844" usedby="Play_sfx_Rengar_RengarBasicAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="594464" vf="0x91220"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7552" vf="0x1D80"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -8922,7 +8922,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="102182688" usedby="Play_sfx_Rengar_RengarBasicAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="608720" vf="0x949D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7285" vf="0x1C75"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9115,7 +9115,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="175421007" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="635920" vf="0x9B410"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12209" vf="0x2FB1"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9199,7 +9199,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="876769892" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="648144" vf="0x9E3D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="8038" vf="0x1F66"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9283,7 +9283,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="537853689" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="656192" vf="0xA0340"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9424" vf="0x24D0"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9367,7 +9367,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1016783613" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="624432" vf="0x98730"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11477" vf="0x2CD5"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9555,7 +9555,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="719225180" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="704960" vf="0xAC1C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7993" vf="0x1F39"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9639,7 +9639,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="118432022" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="725296" vf="0xB1130"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11040" vf="0x2B20"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9723,7 +9723,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="411975550" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="712960" vf="0xAE100"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12336" vf="0x3030"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9807,7 +9807,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="359242674" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="693424" vf="0xA94B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11525" vf="0x2D05"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -9995,7 +9995,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="389698136" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="736336" vf="0xB3C50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="8982" vf="0x2316"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10079,7 +10079,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="71370525" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="745328" vf="0xB5F70"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="15323" vf="0x3BDB"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10163,7 +10163,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="810573544" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="773616" vf="0xBCDF0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9479" vf="0x2507"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10247,7 +10247,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="742014747" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="760656" vf="0xB9B50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12946" vf="0x3292"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10435,7 +10435,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="621292487" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="665616" vf="0xA2810"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7052" vf="0x1B8C"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10519,7 +10519,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="664602241" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="672672" vf="0xA43A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6159" vf="0x180F"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10603,7 +10603,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="608354326" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="678832" vf="0xA5BB0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7832" vf="0x1E98"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -10687,7 +10687,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="473861247" usedby="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="686672" vf="0xA7A50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6747" vf="0x1A5B"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11095,7 +11095,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="671595743" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="87328" vf="0x15520"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7874" vf="0x1EC2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11179,7 +11179,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="892738893" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="79552" vf="0x136C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7764" vf="0x1E54"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11263,7 +11263,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="248548646" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="95216" vf="0x173F0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7218" vf="0x1C32"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11347,7 +11347,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="347378146" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="102448" vf="0x19030"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7197" vf="0x1C1D"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11540,7 +11540,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="71313816" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="194048" vf="0x2F600"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7167" vf="0x1BFF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11624,7 +11624,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="931874155" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="173104" vf="0x2A430"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6903" vf="0x1AF7"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11708,7 +11708,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="389892028" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="187216" vf="0x2DB50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6832" vf="0x1AB0"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11792,7 +11792,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="516565708" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="180016" vf="0x2BF30"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7190" vf="0x1C16"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -11985,7 +11985,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="377502607" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="109648" vf="0x1AC50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14286" vf="0x37CE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12069,7 +12069,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="56325493" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="142224" vf="0x22B90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12070" vf="0x2F26"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12153,7 +12153,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="93136753" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="123936" vf="0x1E420"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18276" vf="0x4764"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12237,7 +12237,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="430629880" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="154304" vf="0x25AC0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18786" vf="0x4962"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12425,7 +12425,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="356315846" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="214224" vf="0x344D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12308" vf="0x3014"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12509,7 +12509,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="684673882" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="201216" vf="0x31200"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13003" vf="0x32CB"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12593,7 +12593,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1017736109" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="239520" vf="0x3A7A0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9314" vf="0x2462"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12677,7 +12677,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1054137726" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="226544" vf="0x374F0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12976" vf="0x32B0"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12865,7 +12865,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="774789221" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="264400" vf="0x408D0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="10560" vf="0x2940"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -12949,7 +12949,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="805802863" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="274960" vf="0x43210"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13715" vf="0x3593"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13033,7 +13033,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="446334907" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="248848" vf="0x3CC10"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="15550" vf="0x3CBE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13117,7 +13117,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="809692764" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="288688" vf="0x467B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9018" vf="0x233A"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13520,7 +13520,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="239128803" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="313744" vf="0x4C990"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="5871" vf="0x16EF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13604,7 +13604,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="684318955" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="297712" vf="0x48AF0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="6158" vf="0x180E"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13688,7 +13688,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="147583964" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="309040" vf="0x4B730"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="4694" vf="0x1256"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13772,7 +13772,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="333751624" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="303872" vf="0x4A300"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="5161" vf="0x1429"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -13965,7 +13965,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="636802931" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="503472" vf="0x7AEB0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12498" vf="0x30D2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14049,7 +14049,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="732938742" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="488256" vf="0x77340"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="15208" vf="0x3B68"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14133,7 +14133,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="45165889" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="515984" vf="0x7DF90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="16578" vf="0x40C2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14217,7 +14217,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="316416970" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="474144" vf="0x73C20"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14105" vf="0x3719"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14301,7 +14301,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="756360503" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="460720" vf="0x707B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13415" vf="0x3467"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14494,7 +14494,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="345941250" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="555696" vf="0x87AB0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11007" vf="0x2AFF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14578,7 +14578,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="449825690" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="532576" vf="0x82060"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12100" vf="0x2F44"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14662,7 +14662,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="139539708" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="582832" vf="0x8E4B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11622" vf="0x2D66"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14746,7 +14746,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="211380692" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="566704" vf="0x8A5B0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="16114" vf="0x3EF2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -14830,7 +14830,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="413106004" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="544688" vf="0x84FB0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="11007" vf="0x2AFF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15023,7 +15023,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="962511648" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="397152" vf="0x60F60"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="9482" vf="0x250A"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15107,7 +15107,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="171790047" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="445936" vf="0x6CDF0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14779" vf="0x39BB"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15191,7 +15191,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1033106448" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="419648" vf="0x66740"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="10162" vf="0x27B2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15275,7 +15275,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="748456605" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="429824" vf="0x68F00"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="16109" vf="0x3EED"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15359,7 +15359,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="796925831" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="406640" vf="0x63470"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13007" vf="0x32CF"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15557,7 +15557,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="1019329146" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="349120" vf="0x553C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="17152" vf="0x4300"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15641,7 +15641,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="974788904" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="383696" vf="0x5DAD0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="13444" vf="0x3484"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15725,7 +15725,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="524253888" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="366272" vf="0x596C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="17419" vf="0x440B"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15809,7 +15809,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="551365750" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="319616" vf="0x4E080"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="15219" vf="0x3B73"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -15893,7 +15893,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="558348584" usedby="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="334848" vf="0x51C00"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14270" vf="0x37BE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16301,7 +16301,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="347378146" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="102448" vf="0x19030"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7197" vf="0x1C1D"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16385,7 +16385,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="671595743" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="87328" vf="0x15520"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7874" vf="0x1EC2"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16469,7 +16469,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="892738893" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="79552" vf="0x136C0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7764" vf="0x1E54"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16553,7 +16553,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="248548646" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnCast; Play_sfx_Rengar_RengarCritAttack_OnCast"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="95216" vf="0x173F0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="7218" vf="0x1C32"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16746,7 +16746,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="377502607" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="109648" vf="0x1AC50"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="14286" vf="0x37CE"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16830,7 +16830,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="93136753" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="123936" vf="0x1E420"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18276" vf="0x4764"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16914,7 +16914,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="430629880" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="154304" vf="0x25AC0"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="18786" vf="0x4962"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -16998,7 +16998,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u32" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="56325493" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-							<fld ty="tid" na="uFileID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+							<fld ty="tid" na="uFileID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 							<fld ty="u32" na="uFileOffset" va="142224" vf="0x22B90"/>
 							<fld ty="u32" na="uInMemoryMediaSize" va="12070" vf="0x2F26"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
@@ -17345,7 +17345,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17384,7 +17384,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17423,7 +17423,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17462,7 +17462,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17548,7 +17548,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17587,7 +17587,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17626,7 +17626,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17665,7 +17665,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17704,7 +17704,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17790,7 +17790,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17829,7 +17829,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17883,7 +17883,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="221">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="1111803701"/>
+				<fld ty="sid" na="ulID" va="1111803701" hn="Stop_sfx_Rengar_RengarQ_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17915,7 +17915,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17954,7 +17954,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -17998,7 +17998,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18037,7 +18037,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18081,7 +18081,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18120,7 +18120,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18164,7 +18164,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18203,7 +18203,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18242,7 +18242,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18286,7 +18286,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18377,7 +18377,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18416,7 +18416,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18455,7 +18455,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18499,7 +18499,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18543,7 +18543,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18582,7 +18582,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18621,7 +18621,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18665,7 +18665,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18756,7 +18756,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18800,7 +18800,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18839,7 +18839,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18930,7 +18930,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -18969,7 +18969,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -19008,7 +19008,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="fileID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+						<fld ty="tid" na="fileID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 					</obj>
 				</obj>
 			</obj>
@@ -19034,12 +19034,12 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<fld ty="u32" na="uiSize" va="2" vf="0x02"/>
 		<lst na="BankIDToFileName" co="2">
 			<obj na="AKBKHashHeader" ix="0">
-				<fld ty="tid" na="bankID" va="1287060953" hn="Rengar_Base_SFX_audio" gn="Rengar_Base_SFX_audio"/>
+				<fld ty="tid" na="bankID" va="1287060953" hn="rengar_base_sfx_audio" gn="Rengar_Base_SFX_audio"/>
 				<fld ty="u8" na="stringsize" va="21"/>
 				<fld ty="str" na="FileName" va="Rengar_Base_SFX_audio"/>
 			</obj>
 			<obj na="AKBKHashHeader" ix="1">
-				<fld ty="tid" na="bankID" va="885894030" hn="Rengar_Base_SFX_events" gn="Rengar_Base_SFX_events"/>
+				<fld ty="tid" na="bankID" va="885894030" hn="rengar_base_sfx_events" gn="Rengar_Base_SFX_events"/>
 				<fld ty="u8" na="stringsize" va="22"/>
 				<fld ty="str" na="FileName" va="Rengar_Base_SFX_events"/>
 			</obj>

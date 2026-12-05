@@ -929,7 +929,7 @@
 				<fld ty="sid" na="ulID" va="872676948"/>
 				<fld ty="u16" na="ulActionType" va="3074" vf="0x0C02 [SetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>

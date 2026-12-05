@@ -329,7 +329,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="145"/>
 			<fld ty="sid" na="dwSoundBankID" va="3485079151" hn="rengar_skin02_sfx_audio"/>
-			<fld ty="sid" na="dwLanguageID" va="393239870" hn="sfx" gn="sfx"/>
+			<fld ty="sid" na="dwLanguageID" va="393239870" hn="SFX" gn="sfx"/>
 			<fld ty="u32" na="uAltValues" va="16" vf="0x10">
 				<fld ty="bit0" na="uAlignment" va="16" vf="16"/>
 				<fld ty="bit16" na="bDeviceAllocated" va="0" vf="0"/>
@@ -364,7 +364,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 		<obj na="AkBankHeader">
 			<fld ty="u32" na="dwBankGeneratorVersion" va="145"/>
 			<fld ty="sid" na="dwSoundBankID" va="2776528080" hn="rengar_skin02_sfx_events"/>
-			<fld ty="sid" na="dwLanguageID" va="393239870" hn="sfx" gn="sfx"/>
+			<fld ty="sid" na="dwLanguageID" va="393239870" hn="SFX" gn="sfx"/>
 			<fld ty="u32" na="uAltValues" va="16" vf="0x10">
 				<fld ty="bit0" na="uAlignment" va="16" vf="16"/>
 				<fld ty="bit16" na="bDeviceAllocated" va="0" vf="0"/>
