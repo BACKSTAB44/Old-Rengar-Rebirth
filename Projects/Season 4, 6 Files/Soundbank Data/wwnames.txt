@@ -153,4 +153,5 @@ Stop_sfx_Rengar_RengarR_OnBuffDeactivate
 Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat
 Stop_sfx_RengarSkin01_RengarR_OnBuffActivate
 Stop_sfx_RengarSkin01_RengarR_OnBuffDeactivate
+VO_Champions
 Wood

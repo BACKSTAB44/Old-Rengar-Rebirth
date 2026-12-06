@@ -1,0 +1,1 @@
+Attenuation[0] ID 60099140 Volume: 0->0 (Constant) | 1350->0 (Linear) | 2412->-1 (Linear)
