@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{60DA13C1-5FFB-DD53-3D39-5A74B7369211}">
+		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{30AA53FB-5CCB-E9BB-EC85-C9047873FBAD}">
 			<ShortName>old_sfx_audio</ShortName>
 			<Path>old_sfx_audio.bnk</Path>
 			<Media>
@@ -24,6 +24,10 @@
 				<File Id="896229" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack3_OnCast_1.wav</ShortName>
 					<CachePath>SFX/Attack3_OnCast_1_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="1304964" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Heartbeats13.wav</ShortName>
+					<CachePath>SFX/Heartbeats13_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="6241481" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack3_OH_Metal_1.wav</ShortName>
@@ -253,6 +257,10 @@
 					<ShortName>Attack2_OH_Flesh_3.wav</ShortName>
 					<CachePath>SFX/Attack2_OH_Flesh_3_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="469023129" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>R_Ambient0.wav</ShortName>
+					<CachePath>SFX/R_Ambient0_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="475043371" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>HeadhunterEEmp_OH_3.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OH_3_3F75BDB9.wem</CachePath>
@@ -329,6 +337,10 @@
 					<ShortName>Attack1_OnCast_3.wav</ShortName>
 					<CachePath>SFX/Attack1_OnCast_3_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="753446697" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>R_Deactivate0.wav</ShortName>
+					<CachePath>SFX/R_Deactivate0_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="757986132" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>HeadhunterEEmp_OML_3.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OML_3_3F75BDB9.wem</CachePath>
@@ -389,6 +401,10 @@
 					<ShortName>HeadhunterEEmp_OH_4.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OH_4_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="883472462" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>HH_Heartbeats.wav</ShortName>
+					<CachePath>SFX/HH_Heartbeats_9EDFC787.wem</CachePath>
+				</File>
 				<File Id="886679151" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack2_OH_Metal_1.wav</ShortName>
 					<CachePath>SFX/Attack2_OH_Metal_1_3F75BDB9.wem</CachePath>
@@ -401,6 +417,14 @@
 					<ShortName>RengarE_OC_2.wav</ShortName>
 					<CachePath>SFX/RengarE_OC_2_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="908493500" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>HH_R_Ambient.wav</ShortName>
+					<CachePath>SFX/HH_R_Ambient_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="915153039" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>RoncastR.wav</ShortName>
+					<CachePath>SFX/RoncastR_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="919344251" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack1_OH_Flesh_3.wav</ShortName>
 					<CachePath>SFX/Attack1_OH_Flesh_3_3F75BDB9.wem</CachePath>
@@ -408,6 +432,10 @@
 				<File Id="925650608" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack1_OH_Flesh_4.wav</ShortName>
 					<CachePath>SFX/Attack1_OH_Flesh_4_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="938297541" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>HH_R_OC.wav</ShortName>
+					<CachePath>SFX/HH_R_OC_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="942946074" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Attack3_OH_Flesh_5.wav</ShortName>
@@ -503,7 +531,7 @@
 				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
-		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{F2B10122-D9FB-DF96-71DC-76C0997D1DCB}">
+		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{7C7C047B-FFD7-A4C8-5F2C-5B4194FDCE54}">
 			<ShortName>old_sfx_events</ShortName>
 			<Path>old_sfx_events.bnk</Path>
 			<Media>
@@ -518,6 +546,10 @@
 				<File Id="896229" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack3_OnCast_1.wav</ShortName>
 					<CachePath>SFX/Attack3_OnCast_1_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="1304964" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>Heartbeats13.wav</ShortName>
+					<CachePath>SFX/Heartbeats13_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="6241481" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack3_OH_Metal_1.wav</ShortName>
@@ -747,6 +779,10 @@
 					<ShortName>Attack2_OH_Flesh_3.wav</ShortName>
 					<CachePath>SFX/Attack2_OH_Flesh_3_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="469023129" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>R_Ambient0.wav</ShortName>
+					<CachePath>SFX/R_Ambient0_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="475043371" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>HeadhunterEEmp_OH_3.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OH_3_3F75BDB9.wem</CachePath>
@@ -823,6 +859,10 @@
 					<ShortName>Attack1_OnCast_3.wav</ShortName>
 					<CachePath>SFX/Attack1_OnCast_3_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="753446697" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>R_Deactivate0.wav</ShortName>
+					<CachePath>SFX/R_Deactivate0_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="757986132" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>HeadhunterEEmp_OML_3.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OML_3_3F75BDB9.wem</CachePath>
@@ -883,6 +923,10 @@
 					<ShortName>HeadhunterEEmp_OH_4.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OH_4_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="883472462" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>HH_Heartbeats.wav</ShortName>
+					<CachePath>SFX/HH_Heartbeats_9EDFC787.wem</CachePath>
+				</File>
 				<File Id="886679151" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack2_OH_Metal_1.wav</ShortName>
 					<CachePath>SFX/Attack2_OH_Metal_1_3F75BDB9.wem</CachePath>
@@ -895,6 +939,14 @@
 					<ShortName>RengarE_OC_2.wav</ShortName>
 					<CachePath>SFX/RengarE_OC_2_3F75BDB9.wem</CachePath>
 				</File>
+				<File Id="908493500" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>HH_R_Ambient.wav</ShortName>
+					<CachePath>SFX/HH_R_Ambient_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="915153039" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>RoncastR.wav</ShortName>
+					<CachePath>SFX/RoncastR_3F75BDB9.wem</CachePath>
+				</File>
 				<File Id="919344251" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack1_OH_Flesh_3.wav</ShortName>
 					<CachePath>SFX/Attack1_OH_Flesh_3_3F75BDB9.wem</CachePath>
@@ -902,6 +954,10 @@
 				<File Id="925650608" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack1_OH_Flesh_4.wav</ShortName>
 					<CachePath>SFX/Attack1_OH_Flesh_4_3F75BDB9.wem</CachePath>
+				</File>
+				<File Id="938297541" Language="SFX" Streaming="false" Location="OtherBank">
+					<ShortName>HH_R_OC.wav</ShortName>
+					<CachePath>SFX/HH_R_OC_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="942946074" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>Attack3_OH_Flesh_5.wav</ShortName>
@@ -1260,6 +1316,29 @@
 					</MediaRefs>
 				</Event>
 				<Event Id="1796115793" Name="Play_sfx_Rengar_RengarQEmpAttack_OnHit"/>
+				<Event Id="2469863166" Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat">
+					<MediaRefs>
+						<MediaRef Id="1304964"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1752138525" Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat_stop"/>
+				<Event Id="3702285992" Name="Play_sfx_Rengar_RengarR_OnBuffDeactivate"/>
+				<Event Id="2717553368" Name="Play_sfx_Rengar_RengarR_OnCast">
+					<MediaRefs>
+						<MediaRef Id="915153039"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2405512966" Name="Play_sfx_Rengar_RengarRpassivebuff_OnBuffDeactivate"/>
+				<Event Id="2834646314" Name="Play_sfx_Rengar_RengarRstealth_end">
+					<MediaRefs>
+						<MediaRef Id="753446697"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3864501273" Name="Play_sfx_Rengar_RengarRstealth_start">
+					<MediaRefs>
+						<MediaRef Id="469023129"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="93116591" Name="Play_sfx_Rengar_RengarW_OnCast">
 					<MediaRefs>
 						<MediaRef Id="390969"/>
@@ -1290,12 +1369,36 @@
 				<Event Id="1373063554" Name="Play_sfx_RengarSkin01_RengarEEmpmis_OnHit"/>
 				<Event Id="3418013488" Name="Play_sfx_RengarSkin01_RengarEEmpmis_OnMissileLaunch"/>
 				<Event Id="1121630842" Name="Play_sfx_RengarSkin01_RengarPEmp_buffactivate"/>
+				<Event Id="353922420" Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat">
+					<MediaRefs>
+						<MediaRef Id="883472462"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1114995379" Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"/>
+				<Event Id="2246683131" Name="Play_sfx_RengarSkin01_RengarR_OnBuffActivate"/>
+				<Event Id="1075820690" Name="Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate"/>
+				<Event Id="2863159894" Name="Play_sfx_RengarSkin01_RengarR_OnCast">
+					<MediaRefs>
+						<MediaRef Id="938297541"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1185706216" Name="Play_sfx_RengarSkin01_RengarRstealth_end">
+					<MediaRefs>
+						<MediaRef Id="753446697"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2050265619" Name="Play_sfx_RengarSkin01_RengarRstealth_start">
+					<MediaRefs>
+						<MediaRef Id="908493500"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="1840569540" Name="Play_sfx_RengarSkin02_Recall3D_buffactivate">
 					<MediaRefs>
 						<MediaRef Id="601374783"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="1111803701" Name="Stop_sfx_Rengar_RengarQ_buffactivate"/>
+				<Event Id="3542932234" Name="Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat"/>
 			</Events>
 			<SwitchGroups>
 				<SwitchGroup Id="1559186049" Name="Impact_Material">
@@ -1309,5 +1412,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{49EBBA6F-28C6-AC1A-12DC-0CEB07C4D958}</FileHash>
+	<FileHash>{2514E689-C81F-C69E-F5D5-8EF6BB7D7181}</FileHash>
 </SoundBanksInfo>
