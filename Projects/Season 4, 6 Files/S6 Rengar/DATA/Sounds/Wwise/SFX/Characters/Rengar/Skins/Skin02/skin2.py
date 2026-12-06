@@ -1,0 +1,54 @@
+#PROP_text
+type: string = "PROP"
+version: u32 = 3
+linked: list[string] = {}
+entries: map[hash,embed] = {
+    "Characters/Rengar/Skins/Skin2" = SkinCharacterDataProperties {
+        skinAudioProperties: embed = skinAudioProperties {
+            tagEventList: list[string] = {
+                "Rengar"
+                "RengarSkin02"
+            }
+            bankUnits: list2[embed] = {
+                BankUnit {
+                    name: string = "Rengar_Skin02_SFX"
+                    bankPath: list[string] = {
+                        "ASSETS/Sounds/Wwise2016/SFX/Characters/Rengar/Skins/Skin02/Rengar_Skin02_SFX_audio.bnk"
+                        "ASSETS/Sounds/Wwise2016/SFX/Characters/Rengar/Skins/Skin02/Rengar_Skin02_SFX_events.bnk"
+                    }
+                    events: list[string] = {
+                        "Play_rengar_skin02_recall_leadin"
+                    }
+                }
+                BankUnit {
+                    name: string = "Rengar_Base_VO"
+                    bankPath: list[string] = {
+                        "ASSETS/Sounds/Wwise2016/VO/en_US/Characters/Rengar/Skins/Base/Rengar_Base_VO_audio.bnk"
+                        "ASSETS/Sounds/Wwise2016/VO/en_US/Characters/Rengar/Skins/Base/Rengar_Base_VO_events.bnk"
+                        "ASSETS/Sounds/Wwise2016/VO/en_US/Characters/Rengar/Skins/Base/Rengar_Base_VO_audio.wpk"
+                    }
+                    events: list[string] = {
+                        "Play_vo_Rengar_Attack2D"
+                        "Play_vo_Rengar_Death3D"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific1"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific2"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific3"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific4"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific5"
+                        "Play_vo_Rengar_Interactive_Interactive2DChampionSpecific6"
+                        "Play_vo_Rengar_Joke3D"
+                        "Play_vo_Rengar_Laugh3D"
+                        "Play_vo_Rengar_Move2D"
+                        "Play_vo_Rengar_RengarBasicAttack_oncast"
+                        "Play_vo_Rengar_RengarE_oncast"
+                        "Play_vo_Rengar_RengarQ_cast"
+                        "Play_vo_Rengar_RengarR_oncast"
+                        "Play_vo_Rengar_RengarW_oncast"
+                        "Play_vo_Rengar_Taunt3D"
+                    }
+                    voiceOver: bool = true
+                }
+            }
+        }
+    }
+}

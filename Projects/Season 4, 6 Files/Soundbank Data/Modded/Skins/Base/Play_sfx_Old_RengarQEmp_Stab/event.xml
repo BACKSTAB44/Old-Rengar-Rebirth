@@ -570,7 +570,7 @@
 <obj na="CAkEvent" ix="223">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3785417293"/>
+				<fld ty="sid" na="ulID" va="3785417293" hn="Play_sfx_Old_RengarQEmp_Stab"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">

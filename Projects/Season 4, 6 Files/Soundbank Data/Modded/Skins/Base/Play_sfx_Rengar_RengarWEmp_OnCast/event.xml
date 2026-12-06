@@ -1047,7 +1047,7 @@
 <obj na="CAkEvent" ix="230">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="17" vf="0x11"/>
-				<fld ty="sid" na="ulID" va="3957301585"/>
+				<fld ty="sid" na="ulID" va="3957301585" hn="Play_sfx_Rengar_RengarWEmp_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="3"/>
 					<lst na="actions" co="3">

@@ -17249,7 +17249,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="154">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="15700760"/>
+				<fld ty="sid" na="ulID" va="15700760" hn="Play_sfx_Rengar_RengarWBuff_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17258,7 +17258,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="155">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="85886807"/>
+				<fld ty="sid" na="ulID" va="85886807" hn="Play_sfx_Rengar_RengarQAttack_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17326,7 +17326,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="158">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="13" vf="0x0D"/>
-				<fld ty="sid" na="ulID" va="93116591"/>
+				<fld ty="sid" na="ulID" va="93116591" hn="Play_sfx_Rengar_RengarW_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="2"/>
 					<lst na="actions" co="2">
@@ -17374,7 +17374,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="160">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="134167867"/>
+				<fld ty="sid" na="ulID" va="134167867" hn="Play_sfx_Rengar_RengarQEmpAttack_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17414,7 +17414,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="162">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="230848689"/>
+				<fld ty="sid" na="ulID" va="230848689" hn="Play_sfx_Rengar_RengarBasicAttack3_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17454,7 +17454,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="164">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="265518677"/>
+				<fld ty="sid" na="ulID" va="265518677" hn="Play_sfx_Rengar_RengarP_cast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17499,7 +17499,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="166">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="360531173"/>
+				<fld ty="sid" na="ulID" va="360531173" hn="Play_sfx_Old_RengarP_MaxFerocity"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17539,7 +17539,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="168">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="373266200"/>
+				<fld ty="sid" na="ulID" va="373266200" hn="Play_sfx_Rengar_RengarBasicAttack_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17552,7 +17552,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="169">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="475683270"/>
+				<fld ty="sid" na="ulID" va="475683270" hn="Play_sfx_Rengar_RengarE_hit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17561,7 +17561,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="170">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="665040588"/>
+				<fld ty="sid" na="ulID" va="665040588" hn="Play_sfx_Rengar_RengarE_missilelaunch"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17570,7 +17570,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="171">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="991930672"/>
+				<fld ty="sid" na="ulID" va="991930672" hn="Play_sfx_Rengar_RengarPEmp_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17579,7 +17579,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="172">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1111803701"/>
+				<fld ty="sid" na="ulID" va="1111803701" hn="Stop_sfx_Rengar_RengarQ_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17588,7 +17588,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="173">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1121630842"/>
+				<fld ty="sid" na="ulID" va="1121630842" hn="Play_sfx_RengarSkin01_RengarPEmp_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17597,7 +17597,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="174">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1155544398"/>
+				<fld ty="sid" na="ulID" va="1155544398" hn="Play_sfx_Rengar_RengarEEmpmis_OnMissileLaunch"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17638,7 +17638,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="176">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1308453653"/>
+				<fld ty="sid" na="ulID" va="1308453653" hn="Play_sfx_Rengar_RengarQAttack_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17678,7 +17678,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="178">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1334206113"/>
+				<fld ty="sid" na="ulID" va="1334206113" hn="Play_sfx_Old_RengarP_Leap_Grass"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17691,7 +17691,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="179">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1373063554"/>
+				<fld ty="sid" na="ulID" va="1373063554" hn="Play_sfx_RengarSkin01_RengarEEmpmis_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17732,7 +17732,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="181">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1643501368"/>
+				<fld ty="sid" na="ulID" va="1643501368" hn="Play_sfx_Rengar_RengarCritAttack_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17772,7 +17772,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="183">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1677855544"/>
+				<fld ty="sid" na="ulID" va="1677855544" hn="Play_sfx_Rengar_Taunt3D_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17817,7 +17817,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="185">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1696751273"/>
+				<fld ty="sid" na="ulID" va="1696751273" hn="Play_sfx_Rengar_RengarQ_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17862,7 +17862,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="187">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1722504584"/>
+				<fld ty="sid" na="ulID" va="1722504584" hn="Play_sfx_Rengar_RengarBasicAttack_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17875,7 +17875,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="188">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1796115793"/>
+				<fld ty="sid" na="ulID" va="1796115793" hn="Play_sfx_Rengar_RengarQEmpAttack_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17884,7 +17884,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="189">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1819660892"/>
+				<fld ty="sid" na="ulID" va="1819660892" hn="Play_sfx_RengarSkin01_RengarE_hit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17920,7 +17920,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="191">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1840569540"/>
+				<fld ty="sid" na="ulID" va="1840569540" hn="Play_sfx_RengarSkin02_Recall3D_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17933,7 +17933,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="192">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="1937486073"/>
+				<fld ty="sid" na="ulID" va="1937486073" hn="Play_sfx_Rengar_RengarQ_OnBuffDeactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -17969,7 +17969,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="194">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="1983225181"/>
+				<fld ty="sid" na="ulID" va="1983225181" hn="Play_sfx_Old_RengarE_OML"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18009,7 +18009,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="196">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2019559851"/>
+				<fld ty="sid" na="ulID" va="2019559851" hn="Play_sfx_Rengar_RengarEEmp_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18022,7 +18022,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="197">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="2044568096"/>
+				<fld ty="sid" na="ulID" va="2044568096" hn="Play_sfx_Rengar_RengarEEmpmis_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18058,7 +18058,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="199">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2245252203"/>
+				<fld ty="sid" na="ulID" va="2245252203" hn="Play_sfx_OldHH_RengarEEmp_OML"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18103,7 +18103,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="201">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2343906843"/>
+				<fld ty="sid" na="ulID" va="2343906843" hn="Play_sfx_Rengar_RengarBasicAttack3_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18116,7 +18116,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="202">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="2443327857"/>
+				<fld ty="sid" na="ulID" va="2443327857" hn="Play_sfx_Rengar_RengarP_leaphit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18152,7 +18152,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="204">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2742388680"/>
+				<fld ty="sid" na="ulID" va="2742388680" hn="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18192,7 +18192,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="206">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2836688288"/>
+				<fld ty="sid" na="ulID" va="2836688288" hn="Play_sfx_Old_RengarEEmp_OH"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18237,7 +18237,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="208">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3011044280"/>
+				<fld ty="sid" na="ulID" va="3011044280" hn="Play_sfx_Rengar_RengarBasicAttack2_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18277,7 +18277,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="210">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3205705902"/>
+				<fld ty="sid" na="ulID" va="3205705902" hn="Play_sfx_Old_RengarE_OH"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18317,7 +18317,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="212">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3256281805"/>
+				<fld ty="sid" na="ulID" va="3256281805" hn="Play_sfx_Rengar_RengarE_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18330,7 +18330,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="213">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="3300392674"/>
+				<fld ty="sid" na="ulID" va="3300392674" hn="Play_sfx_RengarSkin01_RengarE_missilelaunch"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18339,7 +18339,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="214">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="3418013488"/>
+				<fld ty="sid" na="ulID" va="3418013488" hn="Play_sfx_RengarSkin01_RengarEEmpmis_OnMissileLaunch"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18380,7 +18380,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="216">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3487977295"/>
+				<fld ty="sid" na="ulID" va="3487977295" hn="Play_sfx_Rengar_RengarQEmp_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18420,7 +18420,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="218">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3492322003"/>
+				<fld ty="sid" na="ulID" va="3492322003" hn="Play_sfx_Old_RengarEEmp_OML"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18433,7 +18433,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="219">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="3571565091"/>
+				<fld ty="sid" na="ulID" va="3571565091" hn="Play_sfx_Rengar_RengarQ_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18469,7 +18469,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="221">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3688010255"/>
+				<fld ty="sid" na="ulID" va="3688010255" hn="Play_sfx_Old_RengarQ_Stab"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18514,7 +18514,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="223">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3785417293"/>
+				<fld ty="sid" na="ulID" va="3785417293" hn="Play_sfx_Old_RengarQEmp_Stab"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18527,7 +18527,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="224">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="5" vf="0x05"/>
-				<fld ty="sid" na="ulID" va="3839261627"/>
+				<fld ty="sid" na="ulID" va="3839261627" hn="Play_sfx_Rengar_RengarQEmp_OnBuffDeactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="0"/>
 					<lst na="actions" co="0"/>
@@ -18563,7 +18563,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="226">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="3944749384"/>
+				<fld ty="sid" na="ulID" va="3944749384" hn="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18662,7 +18662,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="230">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="17" vf="0x11"/>
-				<fld ty="sid" na="ulID" va="3957301585"/>
+				<fld ty="sid" na="ulID" va="3957301585" hn="Play_sfx_Rengar_RengarWEmp_OnCast"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="3"/>
 					<lst na="actions" co="3">
@@ -18708,7 +18708,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="232">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="4074191928"/>
+				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_OldHH_RengarEEmp_OH"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">

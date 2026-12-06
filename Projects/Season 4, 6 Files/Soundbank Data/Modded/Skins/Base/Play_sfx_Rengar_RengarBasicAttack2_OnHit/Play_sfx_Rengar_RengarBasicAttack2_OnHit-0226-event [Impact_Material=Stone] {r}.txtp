@@ -10,7 +10,7 @@ group = -R4>1
 #
 # old_sfx_events-0226-event [Impact_Material=Stone] {r}.txtp
 # * gamesyncs: [Impact_Material=Stone]
-# * master volume: auto (12.0dB)
+# * master volume: auto (-12.0dB)
 # - old_sfx_events.bnk
 #
 # PATH

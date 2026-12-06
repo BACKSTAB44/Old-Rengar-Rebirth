@@ -17516,7 +17516,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="203">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="222542336"/>
+				<fld ty="sid" na="ulID" va="222542336" hn="Stop_sfx_Rengar_RengarR_buffactivateheartbeat"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -17758,7 +17758,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="215">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="590227489"/>
+				<fld ty="sid" na="ulID" va="590227489" hn="Stop_sfx_Rengar_RengarManager_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18340,7 +18340,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="243">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="2350336895"/>
+				<fld ty="sid" na="ulID" va="2350336895" hn="Stop_sfx_Rengar_RengarQbuff_OnBuffActivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18719,7 +18719,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="261">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="3547635295"/>
+				<fld ty="sid" na="ulID" va="3547635295" hn="Stop_sfx_Rengar_RengarR_OnBuffActivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -18893,7 +18893,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="269">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="12" vf="0x0C"/>
-				<fld ty="sid" na="ulID" va="3693096806"/>
+				<fld ty="sid" na="ulID" va="3693096806" hn="Stop_sfx_Rengar_RengarR_OnBuffDeactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="u32" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
