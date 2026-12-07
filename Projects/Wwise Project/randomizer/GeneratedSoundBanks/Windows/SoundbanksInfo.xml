@@ -531,7 +531,7 @@
 				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
-		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{7C7C047B-FFD7-A4C8-5F2C-5B4194FDCE54}">
+		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{FBE816E0-8832-C4BE-5799-5B89A5D75020}">
 			<ShortName>old_sfx_events</ShortName>
 			<Path>old_sfx_events.bnk</Path>
 			<Media>
@@ -1412,5 +1412,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{2514E689-C81F-C69E-F5D5-8EF6BB7D7181}</FileHash>
+	<FileHash>{B3E749F5-BD8B-FED1-D893-7F6F83D44702}</FileHash>
 </SoundBanksInfo>
