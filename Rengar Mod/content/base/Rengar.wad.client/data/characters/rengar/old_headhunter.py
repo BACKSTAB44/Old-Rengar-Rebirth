@@ -696,10 +696,10 @@ entries: map[hash,embed] = {
                 meshRenderFlags: u8 = 0
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_avatar.tex"
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.001, 1.01, 1.01 }
                 }
+                texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_avatar.tex"
             }
             VfxEmitterDefinitionData {
                 timeBeforeFirstEmission: f32 = 1.73
@@ -720,10 +720,10 @@ entries: map[hash,embed] = {
                 meshRenderFlags: u8 = 0
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_avatar.tex"
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.001, 1.04, 1.04 }
                 }
+                texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_avatar.tex"
             }
         }
         particleName: string = "Rengar_Skin01_R_Buf"
