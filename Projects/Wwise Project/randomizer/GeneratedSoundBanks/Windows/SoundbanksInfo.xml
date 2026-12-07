@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{0AC8D4F1-736A-C55C-45CC-1F46E6E0E92D}">
+		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{23497834-D7EA-0D21-06DE-CBDC24E9BD4F}">
 			<ShortName>old_sfx_audio</ShortName>
 			<Path>old_sfx_audio.bnk</Path>
 			<Media>
@@ -228,10 +228,6 @@
 				<File Id="356096601" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_Leap_RengarP_Leap_Grass_1.wav</ShortName>
 					<CachePath>SFX/sfx_Leap_RengarP_Leap_Grass_1_3F75BDB9.wem</CachePath>
-				</File>
-				<File Id="358347940" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Attack3_OH_Wood_5.wav</ShortName>
-					<CachePath>SFX/Attack3_OH_Wood_5_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="376126023" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>P_FeroNEW.wav</ShortName>
@@ -531,7 +527,7 @@
 				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
-		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{6733C282-AE65-D9C4-B4F4-9CB7879F6D83}">
+		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{E227A510-F179-001B-45AF-BF482D1EBFA4}">
 			<ShortName>old_sfx_events</ShortName>
 			<Path>old_sfx_events.bnk</Path>
 			<Media>
@@ -750,10 +746,6 @@
 				<File Id="356096601" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>sfx_Leap_RengarP_Leap_Grass_1.wav</ShortName>
 					<CachePath>SFX/sfx_Leap_RengarP_Leap_Grass_1_3F75BDB9.wem</CachePath>
-				</File>
-				<File Id="358347940" Language="SFX" Streaming="false" Location="OtherBank">
-					<ShortName>Attack3_OH_Wood_5.wav</ShortName>
-					<CachePath>SFX/Attack3_OH_Wood_5_3F75BDB9.wem</CachePath>
 				</File>
 				<File Id="376126023" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>P_FeroNEW.wav</ShortName>
@@ -1183,7 +1175,6 @@
 								<MediaRef Id="23496172"/>
 								<MediaRef Id="86258975"/>
 								<MediaRef Id="342710369"/>
-								<MediaRef Id="358347940"/>
 								<MediaRef Id="996088207"/>
 							</MediaRefs>
 						</SwitchContainer>
@@ -1424,5 +1415,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{625D6B06-0703-5F33-1F00-7AE8C10AA34B}</FileHash>
+	<FileHash>{7DB2B280-017C-4A1A-23F1-A6E795E00C2B}</FileHash>
 </SoundBanksInfo>

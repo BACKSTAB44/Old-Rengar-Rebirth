@@ -4037,7 +4037,7 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Sound Name="Attack3_OH_Wood_1" ID="{0A8BF013-0433-407F-AB46-12A10A0D032A}" ShortID="791614412">
+								<Sound Name="Attack3_OH_Wood_1" ID="{125AFC4C-9120-46D9-931F-01C35A6F54CB}" ShortID="659890839">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -4047,7 +4047,7 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Attack3_OH_Wood_1" ID="{B3A15C8F-48DF-406B-8751-59A9F53F46EA}">
+										<AudioFileSource Name="Attack3_OH_Wood_1" ID="{E8B89398-5182-4B8B-A4B1-A563140362AF}">
 											<Language>SFX</Language>
 											<AudioFile>Attack3_OH_Wood_1.wav</AudioFile>
 											<MediaIDList>
@@ -4056,10 +4056,10 @@
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="Attack3_OH_Wood_1" ID="{B3A15C8F-48DF-406B-8751-59A9F53F46EA}" Platform="Linked"/>
+										<ActiveSource Name="Attack3_OH_Wood_1" ID="{E8B89398-5182-4B8B-A4B1-A563140362AF}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="Attack3_OH_Wood_2" ID="{7DC9915B-6BD9-40B7-850B-4E0727B8C3F1}" ShortID="757013758">
+								<Sound Name="Attack3_OH_Wood_2" ID="{5E1948B1-B8F3-434E-92F0-2024556FD1F8}" ShortID="791940065">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -4069,7 +4069,7 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Attack3_OH_Wood_2" ID="{86F994EF-6F18-4E96-B1C8-AAB237FA215B}">
+										<AudioFileSource Name="Attack3_OH_Wood_2" ID="{25C6CEA6-DC7E-46D8-8DA0-40458FDD7723}">
 											<Language>SFX</Language>
 											<AudioFile>Attack3_OH_Wood_2.wav</AudioFile>
 											<MediaIDList>
@@ -4078,10 +4078,10 @@
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="Attack3_OH_Wood_2" ID="{86F994EF-6F18-4E96-B1C8-AAB237FA215B}" Platform="Linked"/>
+										<ActiveSource Name="Attack3_OH_Wood_2" ID="{25C6CEA6-DC7E-46D8-8DA0-40458FDD7723}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="Attack3_OH_Wood_3" ID="{C3B42C16-B2D6-4660-B2D6-71F360509C8F}" ShortID="693487816">
+								<Sound Name="Attack3_OH_Wood_3" ID="{843BF2B0-D3F6-48E0-90BB-01D2E7F53F80}" ShortID="796085219">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -4091,7 +4091,7 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Attack3_OH_Wood_3" ID="{B19CF5B4-F4C5-4DB5-8241-1592E8B4AF29}">
+										<AudioFileSource Name="Attack3_OH_Wood_3" ID="{81CAA01C-3F3E-4837-B3CF-37267CC9A09B}">
 											<Language>SFX</Language>
 											<AudioFile>Attack3_OH_Wood_3.wav</AudioFile>
 											<MediaIDList>
@@ -4100,10 +4100,10 @@
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="Attack3_OH_Wood_3" ID="{B19CF5B4-F4C5-4DB5-8241-1592E8B4AF29}" Platform="Linked"/>
+										<ActiveSource Name="Attack3_OH_Wood_3" ID="{81CAA01C-3F3E-4837-B3CF-37267CC9A09B}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
-								<Sound Name="Attack3_OH_Wood_4" ID="{1F6F5E12-4802-4F8E-A968-01F4BDA6C592}" ShortID="346645156">
+								<Sound Name="Attack3_OH_Wood_4" ID="{8B3044D0-4307-46FB-9FF1-C3537D58F9DD}" ShortID="848540640">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
@@ -4113,7 +4113,7 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Attack3_OH_Wood_4" ID="{33ED7183-7C24-47FB-AC51-732A3F703B19}">
+										<AudioFileSource Name="Attack3_OH_Wood_4" ID="{D0F9846F-3440-4FC5-97DF-1D1CB025963C}">
 											<Language>SFX</Language>
 											<AudioFile>Attack3_OH_Wood_4.wav</AudioFile>
 											<MediaIDList>
@@ -4122,29 +4122,7 @@
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="Attack3_OH_Wood_4" ID="{33ED7183-7C24-47FB-AC51-732A3F703B19}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-								<Sound Name="Attack3_OH_Wood_5" ID="{D756E78A-8E9B-4D10-BD82-FF48C0326D51}" ShortID="1047247256">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="Attack3_OH_Wood_5" ID="{D13AF2D8-FC5D-4CAE-9FA3-E5F80753A208}">
-											<Language>SFX</Language>
-											<AudioFile>Attack3_OH_Wood_5.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="358347940"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="Attack3_OH_Wood_5" ID="{D13AF2D8-FC5D-4CAE-9FA3-E5F80753A208}" Platform="Linked"/>
+										<ActiveSource Name="Attack3_OH_Wood_4" ID="{D0F9846F-3440-4FC5-97DF-1D1CB025963C}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
