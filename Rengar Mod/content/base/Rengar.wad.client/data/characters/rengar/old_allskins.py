@@ -10,12 +10,11 @@ entries: map[hash,embed] = {
         complexEmitterDefinitionData: list[pointer] = {
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
-                    constantValue: f32 = 1
+                    constantValue: f32 = 3.75
                 }
                 particleLifetime: embed = ValueFloat {
-                    constantValue: f32 = -1
+                    constantValue: f32 = 0.25
                 }
-                isSingleParticle: flag = true
                 emitterName: string = "yikes"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
