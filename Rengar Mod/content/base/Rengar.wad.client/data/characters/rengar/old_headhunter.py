@@ -385,7 +385,7 @@ entries: map[hash,embed] = {
                 lifetime: option[f32] = {
                     4.5
                 }
-                emitterName: string = "ArmorMR"
+                emitterName: string = "W_Buf_base_Hunter"
                 importance: u8 = 3
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
@@ -1450,7 +1450,7 @@ entries: map[hash,embed] = {
                 lifetime: option[f32] = {
                     2
                 }
-                emitterName: string = "ArmorMR_Emp"
+                emitterName: string = "W_Buf_base_Hunter_Emp"
                 importance: u8 = 3
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
