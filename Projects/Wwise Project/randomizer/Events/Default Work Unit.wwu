@@ -494,6 +494,47 @@
 										</Action>
 									</ChildrenList>
 								</Event>
+								<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_end" ID="{FD84A443-5760-47F8-B28C-459D739615D3}">
+									<ChildrenList>
+										<Action Name="" ID="{DA337890-44C2-415F-9A3B-FB771A673A9B}" ShortID="605829488">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_start" ID="{D26A621C-1E7D-4AF0-8A56-F8A1D3E68148}">
+									<ChildrenList>
+										<Action Name="" ID="{5CBEE7D9-5C1D-4C26-9531-9BC7CC1F075D}" ShortID="803608756">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{A2ED2BB9-88DD-4557-AA85-9179B215D7A1}" ShortID="542097552">
+											<PropertyList>
+												<Property Name="Delay" Type="Real64" Value="0.01"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
 							</ChildrenList>
 						</Folder>
 						<Folder Name="Skin01" ID="{D9D9574B-E917-4FDB-AEA4-58243E1F648D}" ShortID="1041745295">
@@ -625,6 +666,47 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end" ID="{B55832FA-B064-4C23-B83E-4AD86AAACEDF}">
+									<ChildrenList>
+										<Action Name="" ID="{3BB42F38-29B8-4D5C-8F4D-26A5CE038B76}" ShortID="1047225884">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start" ID="{BE27CFF5-E0B5-4AC9-8506-5D462AFC67B5}">
+									<ChildrenList>
+										<Action Name="" ID="{BA2C7D62-554E-4B8E-ACBE-788BFED6EAC7}" ShortID="288168203">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{854EE9BD-9D38-461A-9167-E10E27C1BEE7}" ShortID="871718823">
+											<PropertyList>
+												<Property Name="Delay" Type="Real64" Value="0.01"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

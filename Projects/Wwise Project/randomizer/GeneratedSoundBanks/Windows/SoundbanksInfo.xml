@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{30AA53FB-5CCB-E9BB-EC85-C9047873FBAD}">
+		<SoundBank Id="573912311" Type="User" Language="SFX" Hash="{0AC8D4F1-736A-C55C-45CC-1F46E6E0E92D}">
 			<ShortName>old_sfx_audio</ShortName>
 			<Path>old_sfx_audio.bnk</Path>
 			<Media>
@@ -531,7 +531,7 @@
 				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
-		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{FBE816E0-8832-C4BE-5799-5B89A5D75020}">
+		<SoundBank Id="2389693464" Type="User" Language="SFX" Hash="{6733C282-AE65-D9C4-B4F4-9CB7879F6D83}">
 			<ShortName>old_sfx_events</ShortName>
 			<Path>old_sfx_events.bnk</Path>
 			<Media>
@@ -1329,6 +1329,12 @@
 					</MediaRefs>
 				</Event>
 				<Event Id="2405512966" Name="Play_sfx_Rengar_RengarRpassivebuff_OnBuffDeactivate"/>
+				<Event Id="642849890" Name="Play_sfx_Rengar_RengarRSecondaryTarget_end"/>
+				<Event Id="17071233" Name="Play_sfx_Rengar_RengarRSecondaryTarget_start">
+					<MediaRefs>
+						<MediaRef Id="469023129"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="2834646314" Name="Play_sfx_Rengar_RengarRstealth_end">
 					<MediaRefs>
 						<MediaRef Id="753446697"/>
@@ -1382,6 +1388,12 @@
 						<MediaRef Id="938297541"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="4192120776" Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end"/>
+				<Event Id="1345979123" Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start">
+					<MediaRefs>
+						<MediaRef Id="469023129"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="1185706216" Name="Play_sfx_RengarSkin01_RengarRstealth_end">
 					<MediaRefs>
 						<MediaRef Id="753446697"/>
@@ -1412,5 +1424,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{B3E749F5-BD8B-FED1-D893-7F6F83D44702}</FileHash>
+	<FileHash>{625D6B06-0703-5F33-1F00-7AE8C10AA34B}</FileHash>
 </SoundBanksInfo>

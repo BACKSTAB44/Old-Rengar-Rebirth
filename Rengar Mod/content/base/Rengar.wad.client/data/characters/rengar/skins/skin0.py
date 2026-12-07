@@ -70,6 +70,8 @@ entries: map[hash,embed] = {
                         "Play_sfx_Rengar_RengarR_OnBuffDeactivate"
                         "Play_sfx_Rengar_RengarR_OnCast"
                         "Play_sfx_Rengar_RengarRpassivebuff_OnBuffDeactivate"
+                        "Play_sfx_Rengar_RengarRSecondaryTarget_end"
+                        "Play_sfx_Rengar_RengarRSecondaryTarget_start"
                         "Play_sfx_Rengar_RengarRstealth_end"
                         "Play_sfx_Rengar_RengarRstealth_start"
                         "Play_sfx_Rengar_RengarW_OnCast"

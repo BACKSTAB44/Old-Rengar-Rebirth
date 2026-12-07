@@ -1,5 +1,6 @@
 Event	ID	Name			Wwise Object Path	Notes
 	15700760	Play_sfx_Rengar_RengarWBuff_buffactivate			\Default Work Unit\Blank_Events\Base\Play_sfx_Rengar_RengarWBuff_buffactivate	
+	17071233	Play_sfx_Rengar_RengarRSecondaryTarget_start			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarRSecondaryTarget_start	
 	85886807	Play_sfx_Rengar_RengarQAttack_OnHit			\Default Work Unit\Blank_Events\Base\Play_sfx_Rengar_RengarQAttack_OnHit	
 	93116591	Play_sfx_Rengar_RengarW_OnCast			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarW_OnCast	
 	134167867	Play_sfx_Rengar_RengarQEmpAttack_OnCast			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarQEmpAttack_OnCast	
@@ -9,6 +10,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	360531173	Play_sfx_Old_RengarP_MaxFerocity			\Default Work Unit\Active_Events\Base\Play_sfx_Old_RengarP_MaxFerocity	
 	373266200	Play_sfx_Rengar_RengarBasicAttack_OnHit			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarBasicAttack_OnHit	
 	475683270	Play_sfx_Rengar_RengarE_hit			\Default Work Unit\Blank_Events\Base\Play_sfx_Rengar_RengarE_hit	
+	642849890	Play_sfx_Rengar_RengarRSecondaryTarget_end			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarRSecondaryTarget_end	
 	665040588	Play_sfx_Rengar_RengarE_missilelaunch			\Default Work Unit\Blank_Events\Base\Play_sfx_Rengar_RengarE_missilelaunch	
 	991930672	Play_sfx_Rengar_RengarPEmp_buffactivate			\Default Work Unit\Blank_Events\Base\Play_sfx_Rengar_RengarPEmp_buffactivate	
 	1075820690	Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate			\Default Work Unit\Blank_Events\Skin01\Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate	
@@ -19,6 +21,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	1185706216	Play_sfx_RengarSkin01_RengarRstealth_end			\Default Work Unit\Active_Events\Skin01\Play_sfx_RengarSkin01_RengarRstealth_end	
 	1308453653	Play_sfx_Rengar_RengarQAttack_OnCast			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarQAttack_OnCast	
 	1334206113	Play_sfx_Old_RengarP_Leap_Grass			\Default Work Unit\Active_Events\Base\Play_sfx_Old_RengarP_Leap_Grass	
+	1345979123	Play_sfx_RengarSkin01_RengarRSecondaryTarget_start			\Default Work Unit\Active_Events\Skin01\Play_sfx_RengarSkin01_RengarRSecondaryTarget_start	
 	1373063554	Play_sfx_RengarSkin01_RengarEEmpmis_OnHit			\Default Work Unit\Blank_Events\Skin01\Play_sfx_RengarSkin01_RengarEEmpmis_OnHit	
 	1643501368	Play_sfx_Rengar_RengarCritAttack_OnCast			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarCritAttack_OnCast	
 	1677855544	Play_sfx_Rengar_Taunt3D_buffactivate			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_Taunt3D_buffactivate	
@@ -61,6 +64,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	3944749384	Play_sfx_Rengar_RengarBasicAttack2_OnHit			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarBasicAttack2_OnHit	
 	3957301585	Play_sfx_Rengar_RengarWEmp_OnCast			\Default Work Unit\Active_Events\Base\Play_sfx_Rengar_RengarWEmp_OnCast	
 	4074191928	Play_sfx_OldHH_RengarEEmp_OH			\Default Work Unit\Active_Events\Skin01\Play_sfx_OldHH_RengarEEmp_OH	
+	4192120776	Play_sfx_RengarSkin01_RengarRSecondaryTarget_end			\Default Work Unit\Active_Events\Skin01\Play_sfx_RengarSkin01_RengarRSecondaryTarget_end	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
 	1559186049	Impact_Material			\Default Work Unit\Impact_Material	
