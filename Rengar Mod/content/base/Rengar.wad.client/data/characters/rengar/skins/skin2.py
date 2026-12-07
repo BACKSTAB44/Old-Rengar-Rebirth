@@ -1473,7 +1473,7 @@ entries: map[hash,embed] = {
                     5
                 }
                 isSingleParticle: flag = true
-                emitterName: string = "Avatar"
+                emitterName: string = "R_Cas_Avatar"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }

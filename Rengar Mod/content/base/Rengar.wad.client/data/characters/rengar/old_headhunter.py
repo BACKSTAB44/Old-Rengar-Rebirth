@@ -646,7 +646,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 2.55
                 }
                 isSingleParticle: flag = true
-                emitterName: string = "on_cast"
+                emitterName: string = "R_Cas_base_Hunter"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
@@ -672,7 +672,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 30
                 }
                 isSingleParticle: flag = true
-                emitterName: string = "body"
+                emitterName: string = "base_Hunter"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
@@ -709,7 +709,7 @@ entries: map[hash,embed] = {
                 particleLifetime: embed = ValueFloat {
                     constantValue: f32 = 2
                 }
-                emitterName: string = "avatarGlow"
+                emitterName: string = "Type11_Hunter"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
