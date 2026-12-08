@@ -75,7 +75,9 @@
 **- E** SFX variations restored.  
 **- R** Ambient SFX reverted back to the old one on all skins (Base, HH, NH, SSW).  
 **- R** Activation SFX reverted back to the old one on Base/NH/SSW skins.  
+**- R** Deactivation SFX removed for Headhunter skin, as old Headhunter didn't have it.  
 **- R** Heartbeats SFX no longer stops after casting Q on Base/NH/SSW skins.  
+**- R** SFX timings and behavior adjusted to fully mimic Season 6.  
 **-** Kha'Zix Interaction VO changed to the old behavior.  
 **-** Restored VO line for winning "*The Hunt is On!*".  
 **- Every other sound:** higher quality + minor adjustments to match Season 6.
