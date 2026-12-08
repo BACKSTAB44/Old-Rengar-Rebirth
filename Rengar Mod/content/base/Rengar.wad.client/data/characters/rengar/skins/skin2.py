@@ -23,20 +23,10 @@ entries: map[hash,embed] = {
             }
             bankUnits: list2[embed] = {
                 BankUnit {
-                    name: string = "Old_SFX"
-                    bankPath: list[string] = {
-                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_audio.bnk"
-                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_events.bnk"
-                    }
-                    events: list[string] = {
-                        "Play_sfx_RengarSkin02_Recall3D_buffactivate"
-                    }
-                }
-                BankUnit {
                     name: string = "Rengar_Skin02_SFX"
                     bankPath: list[string] = {
-                        "assets/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_audio.bnk"
-                        "assets/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_events.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_audio.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_events.bnk"
                     }
                     events: list[string] = {
                         "Play_sfx_RengarSkin02_Recall3D_buffactivate"
@@ -46,7 +36,7 @@ entries: map[hash,embed] = {
                     name: string = "Rengar_Base_SFX"
                     bankPath: list[string] = {
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_audio.bnk"
-                        "assets/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk"
                     }
                 }
                 BankUnit {

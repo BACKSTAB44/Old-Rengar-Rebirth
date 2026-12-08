@@ -3,20 +3,60 @@
 	<SoundBanks>
 		<WorkUnit Name="Default Work Unit" ID="{EE11B6A5-99E9-4EDE-868D-54FA36C5FCC3}" PersistMode="Standalone">
 			<ChildrenList>
-				<SoundBank Name="old_sfx_audio" ID="{1B116D7F-384A-4ACD-A1FA-2C4B87E03614}">
-					<ObjectInclusionList>
-						<ObjectRef Name="Default Work Unit" ID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
-					</ObjectInclusionList>
-					<ObjectExclusionList/>
-					<GameSyncExclusionList/>
-				</SoundBank>
-				<SoundBank Name="old_sfx_events" ID="{19994558-0773-4151-A315-296DE26C939B}">
-					<ObjectInclusionList>
-						<ObjectRef Name="Default Work Unit" ID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" WorkUnitID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" Origin="Manual" Filter="3"/>
-					</ObjectInclusionList>
-					<ObjectExclusionList/>
-					<GameSyncExclusionList/>
-				</SoundBank>
+				<Folder Name="Base_SFX" ID="{8E5B87C0-AA17-45F0-BD57-F0A46B460847}" ShortID="311372915">
+					<ChildrenList>
+						<SoundBank Name="rengar_base_sfx_audio" ID="{0476F0DA-6719-4F7A-B5A7-7C169391EE5F}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Base_Audio" ID="{668C7882-BB01-46DD-BCED-DFB3E04B48F3}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+						<SoundBank Name="rengar_base_sfx_events" ID="{AFB70A85-8545-4893-91B2-2209E2F25413}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Base_Events" ID="{DD247DC0-3CA5-4B05-9842-F1A1C8795F0B}" WorkUnitID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" Origin="Manual" Filter="3"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Skin01_SFX" ID="{559CE3F8-3F0C-4B66-9123-A4FE8CB7AFB8}" ShortID="716384581">
+					<ChildrenList>
+						<SoundBank Name="rengar_skin01_sfx_audio" ID="{8AFD6B49-795B-4D48-A95A-3BC2D7F758E7}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Skin01_Audio" ID="{59EC7DF8-FC46-414F-BA06-CE0E851DD512}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+						<SoundBank Name="rengar_skin01_sfx_events" ID="{21DFF3FD-8680-4F1E-B47C-58207712E955}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Skin01_Events" ID="{D9D9574B-E917-4FDB-AEA4-58243E1F648D}" WorkUnitID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" Origin="Manual" Filter="3"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Skin02_SFX" ID="{0ADEEB63-6F75-4839-891A-80D960A2F71B}" ShortID="222990312">
+					<ChildrenList>
+						<SoundBank Name="rengar_skin02_sfx_audio" ID="{1C910336-F525-46CB-AA93-7A05C6D672C7}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Skin02_Audio" ID="{76AD31A2-A614-4523-BEDE-3386FD87B075}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" Origin="Manual" Filter="4"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+						<SoundBank Name="rengar_skin02_sfx_events" ID="{DA8135CA-0F8B-41DC-BB02-32C59F54FF16}">
+							<ObjectInclusionList>
+								<ObjectRef Name="Skin02_Events" ID="{B895D0D5-3365-4508-9132-C2E65C062848}" WorkUnitID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" Origin="Manual" Filter="3"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

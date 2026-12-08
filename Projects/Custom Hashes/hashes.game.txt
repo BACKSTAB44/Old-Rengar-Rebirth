@@ -164,9 +164,11 @@ c4a5b0c747c5e2ba assets/repath/shared/particles/common_hiteffect.tex
 97952c157ea6a71e assets/repath/shared/particles/sruap_order_nexus_sparklegold.tex
 d4bf3e0b6d77a0be assets/repath/shared/particles/talon_base_w_mis_02_spark.tex
 8dd744730a7d6103 assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_audio.bnk
-dd0703f818078675 assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_audio.bnk
-883f12b5c16703eb assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_events.bnk
+82f4ff62afd9dcae assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk
 47a81f897ec7e64f assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_audio.bnk
+b8ee8bc1ea328dbf assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_events.bnk
+e42bc10a515f9b25 assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_audio.bnk
+ef573be9917fc50d assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_events.bnk
 a88f5768efec2f0f data/characters/rengar/old_allskins.bin
 533d98f2d23d1c16 data/characters/rengar/old_base_ssw.bin
 a85efa1deef02c98 data/characters/rengar/old_headhunter.bin

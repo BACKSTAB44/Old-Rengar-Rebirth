@@ -3,732 +3,739 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" PersistMode="Standalone">
 			<ChildrenList>
-				<Folder Name="Blank_Events" ID="{D3BDFF12-245C-42E5-9618-9BB9EFAA26EE}" ShortID="980387815">
+				<Folder Name="Base_Events" ID="{DD247DC0-3CA5-4B05-9842-F1A1C8795F0B}" ShortID="538362479">
 					<ChildrenList>
-						<Folder Name="Base" ID="{5124B6A1-29F1-4979-A2AE-D264ED5BA5F3}" ShortID="44428077">
+						<Event Name="Play_sfx_Old_RengarQ_Stab" ID="{FD099423-1E9A-4CCB-B62B-D3CD9371C095}">
 							<ChildrenList>
-								<Event Name="Play_sfx_Rengar_RengarEEmpmis_OnHit" ID="{98C0D9F2-4F6C-4FD3-AE4E-046E70D525BD}"/>
-								<Event Name="Play_sfx_Rengar_RengarEEmpmis_OnMissileLaunch" ID="{E3DCE0EA-355A-444C-BAF5-3B4FDA12FDCD}"/>
-								<Event Name="Play_sfx_Rengar_RengarQAttack_OnHit" ID="{772A2038-F06B-4C49-9B05-A55CB47D11FC}"/>
-								<Event Name="Play_sfx_Rengar_RengarQEmpAttack_OnHit" ID="{E96012DC-6F17-4AB8-811F-317B12FBEDF5}"/>
-								<Event Name="Play_sfx_Rengar_RengarP_leaphit" ID="{F3CE4A57-C987-4144-936E-4BFAFE58B3C6}"/>
-								<Event Name="Play_sfx_Rengar_RengarQEmp_OnBuffDeactivate" ID="{2020FA2A-5DE1-40A6-BADD-9F5323307063}"/>
-								<Event Name="Play_sfx_Rengar_RengarE_hit" ID="{873F3922-8602-4B8C-9F31-56C9C081A33F}"/>
-								<Event Name="Play_sfx_Rengar_RengarPEmp_buffactivate" ID="{B1A377FB-6816-4A03-8DEF-C62083C5C24D}"/>
-								<Event Name="Play_sfx_Rengar_RengarQ_OnBuffDeactivate" ID="{5B36DD3A-F848-4B95-BC7D-DEB58488F7DE}"/>
-								<Event Name="Play_sfx_Rengar_RengarQ_buffactivate" ID="{A5015767-8556-4BF1-A404-2FC9C1FEC05E}"/>
-								<Event Name="Play_sfx_Rengar_RengarWBuff_buffactivate" ID="{E85CC73B-6722-4272-A06C-4C4648E22248}"/>
-								<Event Name="Play_sfx_Rengar_RengarE_missilelaunch" ID="{19334108-1670-401A-8CD5-B5DE969B41D6}"/>
-								<Event Name="Play_sfx_Rengar_RengarR_OnBuffDeactivate" ID="{CE3B31E9-C715-405D-BF52-49684EE3AF7D}"/>
-								<Event Name="Stop_sfx_Rengar_RengarQ_buffactivate" ID="{E7E1ECB9-47C8-4234-8809-0D7420A9BDE2}"/>
+								<Action Name="" ID="{CCD89880-D5BD-4DC1-8788-491216D3E454}" ShortID="902996520">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Q_Stab" ID="{3A52AAA0-7A32-4DCC-9EAA-70E81DF319F7}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
-						</Folder>
-						<Folder Name="Skin01" ID="{366BD545-FFCD-4A43-A87C-54F6A0D07E54}" ShortID="999353063">
+						</Event>
+						<Event Name="Play_sfx_Old_RengarP_Leap_Grass" ID="{36A171A8-7D72-4186-BDC9-F256D947D131}">
 							<ChildrenList>
-								<Event Name="Play_sfx_RengarSkin01_RengarEEmpmis_OnMissileLaunch" ID="{86968558-4A84-4296-AE6F-45A48612A862}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarEEmpmis_OnHit" ID="{7E8287C0-D552-4B7F-890F-EFA40C14B848}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarE_hit" ID="{168667E5-59B3-4BEB-9C47-A3DC8D2E5329}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarE_missilelaunch" ID="{63E39E80-3D98-44F6-8784-00BE87E6A537}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarPEmp_buffactivate" ID="{D985DE13-F9A0-4378-ABA4-43D7E90D15E0}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarR_OnBuffActivate" ID="{CFA0DE2A-DAB7-48FB-AA05-25697F93776B}"/>
-								<Event Name="Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate" ID="{9E270FB3-A242-4663-B8B5-1FF52B3EE479}"/>
+								<Action Name="" ID="{48DC14D4-D04D-46CC-8F9E-0CA731FE176A}" ShortID="718093795">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="P_Leap_Grass" ID="{5B144A0C-0F1C-4F5E-BFCC-0097C69D4C84}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
-						</Folder>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarEEmp_OH" ID="{4E031159-56CD-4663-A204-B0B8684E8638}">
+							<ChildrenList>
+								<Action Name="" ID="{852256AC-70FC-4E53-8730-8898D8F61011}" ShortID="553908893">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EEmp_OnHit" ID="{D5665AEE-977B-46BB-BEB5-D055881F9366}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarE_OH" ID="{7BA61CDF-885E-4C5F-853A-1A8285963E47}">
+							<ChildrenList>
+								<Action Name="" ID="{A149C2DC-9654-4D55-AF05-B73E0E0233A7}" ShortID="687043681">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_OnHit" ID="{266C2510-1578-4D44-92A4-5CF82B621963}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarEEmp_OML" ID="{F241709F-420B-44DE-8957-A88EDF103847}">
+							<ChildrenList>
+								<Action Name="" ID="{C942F5CD-77DD-4F1B-BB3B-EDD22B9F7F50}" ShortID="1064714561">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EEmp_MissileLaunch" ID="{E86A8F8A-D7CB-4741-A20E-41D5F7C61970}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarQEmp_Stab" ID="{F3093717-CFAA-46C8-923B-400AB44C035D}">
+							<ChildrenList>
+								<Action Name="" ID="{349B2CF1-A19C-4F99-ACA2-60778AC3D740}" ShortID="954505763">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.023"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="QEmp_Stab" ID="{D1362494-2C7F-4F75-AD96-C58FF81DB285}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarE_OML" ID="{5D47E5E2-E66A-4CA2-BE58-50BCE0B8546C}">
+							<ChildrenList>
+								<Action Name="" ID="{6305BE2D-856F-4E15-A3D6-7FA8BDE22062}" ShortID="633869108">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_MissileLaunch" ID="{956763E7-4E53-4E30-949F-0CDFA41F16D8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Old_RengarP_MaxFerocity" ID="{1F3E6473-F08D-4AC2-B8BD-476C9F20F3A3}">
+							<ChildrenList>
+								<Action Name="" ID="{90EBC204-4D5E-4A87-AC55-7FAF4555A12A}" ShortID="543452757">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.35"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="P_MaxFerocity" ID="{B0D00CAE-63C0-4C40-B586-B69872AA838E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarW_OnCast" ID="{AAFF0DE3-1DA0-4E61-93A8-EAB3B5498771}">
+							<ChildrenList>
+								<Action Name="" ID="{BBE17B31-CE3E-430E-AF49-BD2DB6673930}" ShortID="640297441">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="W_Armor" ID="{C454E10D-CE56-49A2-B5E2-F9A877E2DB3C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{9DF09117-653E-4BE6-84CA-F3299BEFA784}" ShortID="819195152">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="W_Roar" ID="{7ABD76D2-1222-45AB-8231-8E9812C5BC8E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarE_OnCast" ID="{2E7CCC69-AA49-4665-89EC-4A1E1BEA3998}">
+							<ChildrenList>
+								<Action Name="" ID="{601672A5-E948-4B75-8782-FDCF42A8C52C}" ShortID="641680010">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_OnCast" ID="{8FD838EC-355F-46C9-BB8C-08A98DF78227}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarQEmp_OnCast" ID="{17241C1D-2B14-4DE0-832C-7D3F7EA46F06}">
+							<ChildrenList>
+								<Action Name="" ID="{E722222E-CDF5-47AF-A2B6-C5855B3DB677}" ShortID="113119799">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.018"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Q_OnCast" ID="{4F727C24-790A-4517-AC68-7C16725406E0}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarP_cast" ID="{D05D6535-4CA1-4834-B3B3-75C89850149B}">
+							<ChildrenList>
+								<Action Name="" ID="{B6F967C0-A649-4D5E-88B6-235B7AE9A475}" ShortID="433988883">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="P_Dash" ID="{970529E7-3645-4130-8376-0E1AA07EDDEB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarQ_OnCast" ID="{D3814E8F-0B78-44EF-A8FF-94AB79C09D1F}">
+							<ChildrenList>
+								<Action Name="" ID="{88BA5031-F35A-4168-8660-A5E8F0C6AF98}" ShortID="970888959">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.018"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Q_OnCast" ID="{4F727C24-790A-4517-AC68-7C16725406E0}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarQAttack_OnCast" ID="{095F9C75-F69C-4920-9472-8E58CC9C70DF}">
+							<ChildrenList>
+								<Action Name="" ID="{D54894CA-7396-48A5-8BE6-06D4A46733BC}" ShortID="527095373">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.057"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarQEmpAttack_OnCast" ID="{7987F6D2-87CF-4EFF-BD87-D57D89202DB3}">
+							<ChildrenList>
+								<Action Name="" ID="{652253F1-AD88-43BC-A289-9D5790E42942}" ShortID="577125061">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.057"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarEEmp_OnCast" ID="{FFA41EF0-F84E-4BB6-9F75-874D3AD5C30C}">
+							<ChildrenList>
+								<Action Name="" ID="{1042568B-A3CD-4195-86A6-CA29F8FB44BF}" ShortID="155974701">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_OnCast" ID="{8FD838EC-355F-46C9-BB8C-08A98DF78227}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack_OnCast" ID="{5662772A-C02E-4E0C-9786-9620EC62A730}">
+							<ChildrenList>
+								<Action Name="" ID="{E66040A6-28EB-4971-B29B-D0323F3A29D1}" ShortID="148512913">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.057"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarWEmp_OnCast" ID="{29BAADD2-3820-47C0-8FCB-1D1EBAA8753D}">
+							<ChildrenList>
+								<Action Name="" ID="{365056A0-A6AE-4119-8763-7AE900E06407}" ShortID="132866921">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="W_Armor" ID="{C454E10D-CE56-49A2-B5E2-F9A877E2DB3C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{4B1AE332-3D00-4782-B461-FE39B093A565}" ShortID="223888673">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="W_Emp_Heal" ID="{870E9BDF-1AC0-488F-A15E-BBBC943951E4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{EF453260-F216-4F8A-8D94-DF98F0C3F941}" ShortID="1053566142">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="W_Roar" ID="{7ABD76D2-1222-45AB-8231-8E9812C5BC8E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack3_OnCast" ID="{6BACDEBA-9146-469E-9A2C-89951235A93F}">
+							<ChildrenList>
+								<Action Name="" ID="{72F5E488-D58B-40CD-9142-2C8C57BF2FC3}" ShortID="101029032">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.038"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack3_OnCast" ID="{71F146E3-04E9-4DC1-972C-9D2535C01DD4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack_OnHit" ID="{B8D888C5-C148-4552-8EDE-6A4AA7C6402B}">
+							<ChildrenList>
+								<Action Name="" ID="{E310A230-521E-4DB5-B079-BAF2DCA9325F}" ShortID="3340802">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack1_OnHit" ID="{B7BE9073-D983-4945-9DD4-0D602E38B5C9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack2_OnCast" ID="{B909DAD2-996C-4008-81B7-BE25F5D2471C}">
+							<ChildrenList>
+								<Action Name="" ID="{669A00EF-2E0B-4BE0-93EC-D64225D63EBC}" ShortID="316140629">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.094"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack2_OnCast" ID="{2777369F-4F51-4339-A277-C57D46157A3F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarCritAttack_OnCast" ID="{F9C0B84D-9005-4FCD-82F0-69EF8E61D680}">
+							<ChildrenList>
+								<Action Name="" ID="{644D78E0-6C7E-4705-9FE6-94F7D965A209}" ShortID="1054728012">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.098"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack2_OnCast" ID="{2777369F-4F51-4339-A277-C57D46157A3F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarRstealth_end" ID="{5505766D-04E4-4583-9B7A-D214296FE8A8}">
+							<ChildrenList>
+								<Action Name="" ID="{7AD3B82E-2928-46AC-A64A-D72C22A6A05F}" ShortID="198702121">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.375"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Ambient" ID="{68CB41E5-E785-4E1F-BF65-DED1105991E1}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{D2127BEE-32C5-4932-840B-A88DC3608C79}" ShortID="169659942">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.4"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{93AA63C2-4FC7-450C-99A1-A8F9F1623A9B}" ShortID="167001853">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.275"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Deactivate" ID="{6EE78C17-24C3-4397-BE85-DF78E5842C7B}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarCritAttack_OnHit" ID="{E67310C8-8736-4DA9-9195-6704799F0AB7}">
+							<ChildrenList>
+								<Action Name="" ID="{B490149B-FAFF-496F-BFB9-3ED53954C839}" ShortID="167829917">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Crit_OnHit" ID="{159BCC20-82F3-4ED2-9501-4E1CA5967041}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat_stop" ID="{FDE09D97-01E6-4CF3-ADF1-B110F5B1B88C}">
+							<ChildrenList>
+								<Action Name="" ID="{FFD48002-EBC7-4DEF-8472-851F02DB3A4F}" ShortID="1042724410">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_Taunt3D_buffactivate" ID="{C9DD53E4-62C4-4EFC-8FA0-11D34CD4DC2E}">
+							<ChildrenList>
+								<Action Name="" ID="{2AE9FB57-9BA4-467D-A4F7-7FD6094B41AF}" ShortID="482187427">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarRstealth_start" ID="{5C978683-5678-494A-9D50-BE09412DBA8E}">
+							<ChildrenList>
+								<Action Name="" ID="{B44CD562-5A83-4E73-9D1E-174A7CDC0A9B}" ShortID="641009586">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.275"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Ambient" ID="{68CB41E5-E785-4E1F-BF65-DED1105991E1}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack2_OnHit" ID="{61D25FFF-8F1C-4BBE-89BD-BC54B4113DE8}">
+							<ChildrenList>
+								<Action Name="" ID="{2A1DE15D-71E0-4C45-A7E0-48EA80A090FC}" ShortID="1047598152">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack2_OnHit" ID="{70F13497-A516-435A-A94D-16AB599A18C9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarR_OnCast" ID="{81587110-B383-4187-9770-D91861F6FA04}">
+							<ChildrenList>
+								<Action Name="" ID="{401BF5E5-7152-4460-A2FF-E0AF4FC0C17F}" ShortID="656572940">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_OnCast" ID="{2E166DAF-AD4F-47B2-89FD-C3148CDBABFF}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarBasicAttack3_OnHit" ID="{6AA687A7-61FF-4990-9560-185E69D25CE2}">
+							<ChildrenList>
+								<Action Name="" ID="{CBE08F72-F947-4FAA-8996-62F5AEBCDBEA}" ShortID="635196097">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Attack3_OnHit" ID="{62FAEFA6-A0C2-46A9-A372-432682EE7440}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat" ID="{A74A7EB6-DBF2-4D2E-8D84-82A55AA3D54A}">
+							<ChildrenList>
+								<Action Name="" ID="{931A06F9-84F3-4387-9095-FDC825170F16}" ShortID="1001905699">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.25"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarRpassivebuff_OnBuffDeactivate" ID="{DA33A801-2866-4180-A254-6C827B65ECE9}">
+							<ChildrenList>
+								<Action Name="" ID="{F1E3A581-3B65-4765-BBAA-04BE4DC2C28F}" ShortID="29720396">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="1"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_end" ID="{FD84A443-5760-47F8-B28C-459D739615D3}">
+							<ChildrenList>
+								<Action Name="" ID="{DA337890-44C2-415F-9A3B-FB771A673A9B}" ShortID="605829488">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_start" ID="{D26A621C-1E7D-4AF0-8A56-F8A1D3E68148}">
+							<ChildrenList>
+								<Action Name="" ID="{5CBEE7D9-5C1D-4C26-9531-9BC7CC1F075D}" ShortID="803608756">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{A2ED2BB9-88DD-4557-AA85-9179B215D7A1}" ShortID="542097552">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.01"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_Dance3D_buffactivate" ID="{72CC19FA-30FE-468D-A29B-80762FAA1077}">
+							<ChildrenList>
+								<Action Name="" ID="{4B547657-E598-4CB4-A41B-2190F4ED1729}" ShortID="123224495">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dance" ID="{C4403C85-F704-40A4-A7C3-0C92AA8F7B8F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_Death3D_cast" ID="{6AE35AA2-42BA-4537-A0A8-3A5BC34FAF04}">
+							<ChildrenList>
+								<Action Name="" ID="{56568DF4-BA57-47A0-B9D9-47B6C479B745}" ShortID="502560154">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Death" ID="{B5C3EB2A-3878-4BE8-8921-64DC4CBA8746}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_Joke3D_buffactivate" ID="{013E6365-BD2F-4F2A-9274-35143D7FC491}">
+							<ChildrenList>
+								<Action Name="" ID="{56B4B520-E8FA-44B1-8750-27C206A10C0B}" ShortID="1052746603">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Joke" ID="{C841127F-65D3-4679-B2AB-351CD0294171}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_Rengar_Laugh3D_buffactivate" ID="{1809DDED-F001-4695-BDCE-074F86A77CD2}">
+							<ChildrenList>
+								<Action Name="" ID="{BAA55646-F7E1-4EE8-8E95-5E84D063C684}" ShortID="411601607">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Laugh" ID="{80FCCAD3-CC49-48F8-8AAD-FA9250E55F56}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="Active_Events" ID="{B53085F1-F720-4CA1-BF8F-4FB46834A5A4}" ShortID="590033498">
+				<Folder Name="Skin01_Events" ID="{D9D9574B-E917-4FDB-AEA4-58243E1F648D}" ShortID="1041745295">
 					<ChildrenList>
-						<Folder Name="Base" ID="{DD247DC0-3CA5-4B05-9842-F1A1C8795F0B}" ShortID="538362479">
+						<Event Name="Play_sfx_OldHH_RengarEEmp_OH" ID="{F51B8D2F-6B6E-4A72-9032-CA296201CB01}">
 							<ChildrenList>
-								<Event Name="Play_sfx_Old_RengarQ_Stab" ID="{FD099423-1E9A-4CCB-B62B-D3CD9371C095}">
-									<ChildrenList>
-										<Action Name="" ID="{CCD89880-D5BD-4DC1-8788-491216D3E454}" ShortID="902996520">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Q_Stab" ID="{3A52AAA0-7A32-4DCC-9EAA-70E81DF319F7}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarP_Leap_Grass" ID="{36A171A8-7D72-4186-BDC9-F256D947D131}">
-									<ChildrenList>
-										<Action Name="" ID="{48DC14D4-D04D-46CC-8F9E-0CA731FE176A}" ShortID="718093795">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="P_Leap_Grass" ID="{5B144A0C-0F1C-4F5E-BFCC-0097C69D4C84}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarEEmp_OH" ID="{4E031159-56CD-4663-A204-B0B8684E8638}">
-									<ChildrenList>
-										<Action Name="" ID="{852256AC-70FC-4E53-8730-8898D8F61011}" ShortID="553908893">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="EEmp_OnHit" ID="{D5665AEE-977B-46BB-BEB5-D055881F9366}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarE_OH" ID="{7BA61CDF-885E-4C5F-853A-1A8285963E47}">
-									<ChildrenList>
-										<Action Name="" ID="{A149C2DC-9654-4D55-AF05-B73E0E0233A7}" ShortID="687043681">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="E_OnHit" ID="{266C2510-1578-4D44-92A4-5CF82B621963}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarEEmp_OML" ID="{F241709F-420B-44DE-8957-A88EDF103847}">
-									<ChildrenList>
-										<Action Name="" ID="{C942F5CD-77DD-4F1B-BB3B-EDD22B9F7F50}" ShortID="1064714561">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="EEmp_MissileLaunch" ID="{E86A8F8A-D7CB-4741-A20E-41D5F7C61970}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarQEmp_Stab" ID="{F3093717-CFAA-46C8-923B-400AB44C035D}">
-									<ChildrenList>
-										<Action Name="" ID="{349B2CF1-A19C-4F99-ACA2-60778AC3D740}" ShortID="954505763">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.023"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="QEmp_Stab" ID="{D1362494-2C7F-4F75-AD96-C58FF81DB285}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarE_OML" ID="{5D47E5E2-E66A-4CA2-BE58-50BCE0B8546C}">
-									<ChildrenList>
-										<Action Name="" ID="{6305BE2D-856F-4E15-A3D6-7FA8BDE22062}" ShortID="633869108">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="E_MissileLaunch" ID="{956763E7-4E53-4E30-949F-0CDFA41F16D8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Old_RengarP_MaxFerocity" ID="{1F3E6473-F08D-4AC2-B8BD-476C9F20F3A3}">
-									<ChildrenList>
-										<Action Name="" ID="{90EBC204-4D5E-4A87-AC55-7FAF4555A12A}" ShortID="543452757">
-											<PropertyList>
-												<Property Name="FadeTime" Type="Real64" Value="0.35"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="P_MaxFerocity" ID="{B0D00CAE-63C0-4C40-B586-B69872AA838E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarW_OnCast" ID="{AAFF0DE3-1DA0-4E61-93A8-EAB3B5498771}">
-									<ChildrenList>
-										<Action Name="" ID="{BBE17B31-CE3E-430E-AF49-BD2DB6673930}" ShortID="640297441">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="W_Armor" ID="{C454E10D-CE56-49A2-B5E2-F9A877E2DB3C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{9DF09117-653E-4BE6-84CA-F3299BEFA784}" ShortID="819195152">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="W_Roar" ID="{7ABD76D2-1222-45AB-8231-8E9812C5BC8E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarE_OnCast" ID="{2E7CCC69-AA49-4665-89EC-4A1E1BEA3998}">
-									<ChildrenList>
-										<Action Name="" ID="{601672A5-E948-4B75-8782-FDCF42A8C52C}" ShortID="641680010">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="E_OnCast" ID="{8FD838EC-355F-46C9-BB8C-08A98DF78227}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarQEmp_OnCast" ID="{17241C1D-2B14-4DE0-832C-7D3F7EA46F06}">
-									<ChildrenList>
-										<Action Name="" ID="{E722222E-CDF5-47AF-A2B6-C5855B3DB677}" ShortID="113119799">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.018"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Q_OnCast" ID="{4F727C24-790A-4517-AC68-7C16725406E0}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarP_cast" ID="{D05D6535-4CA1-4834-B3B3-75C89850149B}">
-									<ChildrenList>
-										<Action Name="" ID="{B6F967C0-A649-4D5E-88B6-235B7AE9A475}" ShortID="433988883">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="P_Dash" ID="{970529E7-3645-4130-8376-0E1AA07EDDEB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarQ_OnCast" ID="{D3814E8F-0B78-44EF-A8FF-94AB79C09D1F}">
-									<ChildrenList>
-										<Action Name="" ID="{88BA5031-F35A-4168-8660-A5E8F0C6AF98}" ShortID="970888959">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.018"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Q_OnCast" ID="{4F727C24-790A-4517-AC68-7C16725406E0}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarQAttack_OnCast" ID="{095F9C75-F69C-4920-9472-8E58CC9C70DF}">
-									<ChildrenList>
-										<Action Name="" ID="{D54894CA-7396-48A5-8BE6-06D4A46733BC}" ShortID="527095373">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.057"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarQEmpAttack_OnCast" ID="{7987F6D2-87CF-4EFF-BD87-D57D89202DB3}">
-									<ChildrenList>
-										<Action Name="" ID="{652253F1-AD88-43BC-A289-9D5790E42942}" ShortID="577125061">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.057"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarEEmp_OnCast" ID="{FFA41EF0-F84E-4BB6-9F75-874D3AD5C30C}">
-									<ChildrenList>
-										<Action Name="" ID="{1042568B-A3CD-4195-86A6-CA29F8FB44BF}" ShortID="155974701">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="E_OnCast" ID="{8FD838EC-355F-46C9-BB8C-08A98DF78227}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack_OnCast" ID="{5662772A-C02E-4E0C-9786-9620EC62A730}">
-									<ChildrenList>
-										<Action Name="" ID="{E66040A6-28EB-4971-B29B-D0323F3A29D1}" ShortID="148512913">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.057"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarWEmp_OnCast" ID="{29BAADD2-3820-47C0-8FCB-1D1EBAA8753D}">
-									<ChildrenList>
-										<Action Name="" ID="{365056A0-A6AE-4119-8763-7AE900E06407}" ShortID="132866921">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="W_Armor" ID="{C454E10D-CE56-49A2-B5E2-F9A877E2DB3C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{4B1AE332-3D00-4782-B461-FE39B093A565}" ShortID="223888673">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="W_Emp_Heal" ID="{870E9BDF-1AC0-488F-A15E-BBBC943951E4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{EF453260-F216-4F8A-8D94-DF98F0C3F941}" ShortID="1053566142">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="W_Roar" ID="{7ABD76D2-1222-45AB-8231-8E9812C5BC8E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack3_OnCast" ID="{6BACDEBA-9146-469E-9A2C-89951235A93F}">
-									<ChildrenList>
-										<Action Name="" ID="{72F5E488-D58B-40CD-9142-2C8C57BF2FC3}" ShortID="101029032">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.038"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack3_OnCast" ID="{71F146E3-04E9-4DC1-972C-9D2535C01DD4}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack_OnHit" ID="{B8D888C5-C148-4552-8EDE-6A4AA7C6402B}">
-									<ChildrenList>
-										<Action Name="" ID="{E310A230-521E-4DB5-B079-BAF2DCA9325F}" ShortID="3340802">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack1_OnHit" ID="{B7BE9073-D983-4945-9DD4-0D602E38B5C9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack2_OnCast" ID="{B909DAD2-996C-4008-81B7-BE25F5D2471C}">
-									<ChildrenList>
-										<Action Name="" ID="{669A00EF-2E0B-4BE0-93EC-D64225D63EBC}" ShortID="316140629">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.094"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack2_OnCast" ID="{2777369F-4F51-4339-A277-C57D46157A3F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarCritAttack_OnCast" ID="{F9C0B84D-9005-4FCD-82F0-69EF8E61D680}">
-									<ChildrenList>
-										<Action Name="" ID="{644D78E0-6C7E-4705-9FE6-94F7D965A209}" ShortID="1054728012">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.098"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack2_OnCast" ID="{2777369F-4F51-4339-A277-C57D46157A3F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarRstealth_end" ID="{5505766D-04E4-4583-9B7A-D214296FE8A8}">
-									<ChildrenList>
-										<Action Name="" ID="{7AD3B82E-2928-46AC-A64A-D72C22A6A05F}" ShortID="198702121">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.375"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Ambient" ID="{68CB41E5-E785-4E1F-BF65-DED1105991E1}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{D2127BEE-32C5-4932-840B-A88DC3608C79}" ShortID="169659942">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.4"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{93AA63C2-4FC7-450C-99A1-A8F9F1623A9B}" ShortID="167001853">
-											<PropertyList>
-												<Property Name="FadeTime" Type="Real64" Value="0.275"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Deactivate" ID="{6EE78C17-24C3-4397-BE85-DF78E5842C7B}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarCritAttack_OnHit" ID="{E67310C8-8736-4DA9-9195-6704799F0AB7}">
-									<ChildrenList>
-										<Action Name="" ID="{B490149B-FAFF-496F-BFB9-3ED53954C839}" ShortID="167829917">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Crit_OnHit" ID="{159BCC20-82F3-4ED2-9501-4E1CA5967041}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat_stop" ID="{FDE09D97-01E6-4CF3-ADF1-B110F5B1B88C}">
-									<ChildrenList>
-										<Action Name="" ID="{FFD48002-EBC7-4DEF-8472-851F02DB3A4F}" ShortID="1042724410">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="2"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_Taunt3D_buffactivate" ID="{C9DD53E4-62C4-4EFC-8FA0-11D34CD4DC2E}">
-									<ChildrenList>
-										<Action Name="" ID="{2AE9FB57-9BA4-467D-A4F7-7FD6094B41AF}" ShortID="482187427">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarRstealth_start" ID="{5C978683-5678-494A-9D50-BE09412DBA8E}">
-									<ChildrenList>
-										<Action Name="" ID="{B44CD562-5A83-4E73-9D1E-174A7CDC0A9B}" ShortID="641009586">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="1"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.275"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Ambient" ID="{68CB41E5-E785-4E1F-BF65-DED1105991E1}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack2_OnHit" ID="{61D25FFF-8F1C-4BBE-89BD-BC54B4113DE8}">
-									<ChildrenList>
-										<Action Name="" ID="{2A1DE15D-71E0-4C45-A7E0-48EA80A090FC}" ShortID="1047598152">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack2_OnHit" ID="{70F13497-A516-435A-A94D-16AB599A18C9}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarR_OnCast" ID="{81587110-B383-4187-9770-D91861F6FA04}">
-									<ChildrenList>
-										<Action Name="" ID="{401BF5E5-7152-4460-A2FF-E0AF4FC0C17F}" ShortID="656572940">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_OnCast" ID="{2E166DAF-AD4F-47B2-89FD-C3148CDBABFF}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarBasicAttack3_OnHit" ID="{6AA687A7-61FF-4990-9560-185E69D25CE2}">
-									<ChildrenList>
-										<Action Name="" ID="{CBE08F72-F947-4FAA-8996-62F5AEBCDBEA}" ShortID="635196097">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Attack3_OnHit" ID="{62FAEFA6-A0C2-46A9-A372-432682EE7440}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat" ID="{A74A7EB6-DBF2-4D2E-8D84-82A55AA3D54A}">
-									<ChildrenList>
-										<Action Name="" ID="{931A06F9-84F3-4387-9095-FDC825170F16}" ShortID="1001905699">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="1"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.25"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarRpassivebuff_OnBuffDeactivate" ID="{DA33A801-2866-4180-A254-6C827B65ECE9}">
-									<ChildrenList>
-										<Action Name="" ID="{F1E3A581-3B65-4765-BBAA-04BE4DC2C28F}" ShortID="29720396">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="1"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_end" ID="{FD84A443-5760-47F8-B28C-459D739615D3}">
-									<ChildrenList>
-										<Action Name="" ID="{DA337890-44C2-415F-9A3B-FB771A673A9B}" ShortID="605829488">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_Rengar_RengarRSecondaryTarget_start" ID="{D26A621C-1E7D-4AF0-8A56-F8A1D3E68148}">
-									<ChildrenList>
-										<Action Name="" ID="{5CBEE7D9-5C1D-4C26-9531-9BC7CC1F075D}" ShortID="803608756">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="2"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{A2ED2BB9-88DD-4557-AA85-9179B215D7A1}" ShortID="542097552">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.01"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
+								<Action Name="" ID="{1F4609DA-1B51-42D9-BB12-6E4F2A840F98}" ShortID="235392615">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_EEmp_OnHit" ID="{E78827ED-E035-47F4-9E15-E79215D09FE2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
-						</Folder>
-						<Folder Name="Skin01" ID="{D9D9574B-E917-4FDB-AEA4-58243E1F648D}" ShortID="1041745295">
+						</Event>
+						<Event Name="Play_sfx_OldHH_RengarEEmp_OML" ID="{F104F9D7-A0DB-4B56-979F-DA80E18C3DF8}">
 							<ChildrenList>
-								<Event Name="Play_sfx_OldHH_RengarEEmp_OH" ID="{F51B8D2F-6B6E-4A72-9032-CA296201CB01}">
-									<ChildrenList>
-										<Action Name="" ID="{1F4609DA-1B51-42D9-BB12-6E4F2A840F98}" ShortID="235392615">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_EEmp_OnHit" ID="{E78827ED-E035-47F4-9E15-E79215D09FE2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_OldHH_RengarEEmp_OML" ID="{F104F9D7-A0DB-4B56-979F-DA80E18C3DF8}">
-									<ChildrenList>
-										<Action Name="" ID="{BB70CF42-50E5-4832-A964-14B2A49F514A}" ShortID="448723199">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_EEmp_MissileLaunch" ID="{A410B6D6-2346-4104-8669-BF12EE3CDAEC}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarR_OnCast" ID="{EBAA4D6F-F01F-4EF4-9832-F997FAB3C083}">
-									<ChildrenList>
-										<Action Name="" ID="{38493517-7FC5-4E4E-A5C8-2337881ABBCC}" ShortID="47276130">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_OnCast" ID="{1A26ED7B-4008-4C23-B192-1EBCE4FFBE6C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat" ID="{5C8D06CD-CBF0-4946-8001-334A12C7EAEA}">
-									<ChildrenList>
-										<Action Name="" ID="{16FBCE47-04DA-480B-8C5D-55393FC903E3}" ShortID="767082255">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.05"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat" ID="{9B171FB3-9E25-4279-BB6F-17D9E2042B82}">
-									<ChildrenList>
-										<Action Name="" ID="{44184741-9AC4-4A14-870E-D816BD63B103}" ShortID="332969408">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="1"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.25"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarRstealth_start" ID="{5CF62149-67EA-40C3-932D-6EE56CC98487}">
-									<ChildrenList>
-										<Action Name="" ID="{B70EEBB8-9793-42EB-BCC3-7550206CF25B}" ShortID="269506486">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="1"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.12"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Ambient" ID="{ADE1CF64-0487-4F00-B34D-076E2E580DC8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarRstealth_end" ID="{E2F1CF7E-205D-4031-A265-402464632B0D}">
-									<ChildrenList>
-										<Action Name="" ID="{3B564428-8214-4DF8-88D7-B564318F9A9E}" ShortID="608577698">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.375"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Ambient" ID="{ADE1CF64-0487-4F00-B34D-076E2E580DC8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{F73130F8-64E9-43A9-816B-49A9E4DDA3B0}" ShortID="360541321">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.05"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{97A08843-105A-4982-AE2C-C6BC35F1350A}" ShortID="62843622">
-											<PropertyList>
-												<Property Name="FadeTime" Type="Real64" Value="0.275"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="R_Deactivate" ID="{6EE78C17-24C3-4397-BE85-DF78E5842C7B}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop" ID="{EC08B3BC-3485-4437-9C39-A9D6A228406D}">
-									<ChildrenList>
-										<Action Name="" ID="{74C9A414-05C2-4C3F-ACBA-4C31EAA185A8}" ShortID="746651680">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="0.05"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end" ID="{B55832FA-B064-4C23-B83E-4AD86AAACEDF}">
-									<ChildrenList>
-										<Action Name="" ID="{3BB42F38-29B8-4D5C-8F4D-26A5CE038B76}" ShortID="1047225884">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start" ID="{BE27CFF5-E0B5-4AC9-8506-5D462AFC67B5}">
-									<ChildrenList>
-										<Action Name="" ID="{BA2C7D62-554E-4B8E-ACBE-788BFED6EAC7}" ShortID="288168203">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-												<Property Name="FadeTime" Type="Real64" Value="2"/>
-												<Property Name="Scope" Type="int16" Value="1"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{854EE9BD-9D38-461A-9167-E10E27C1BEE7}" ShortID="871718823">
-											<PropertyList>
-												<Property Name="Delay" Type="Real64" Value="0.01"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
+								<Action Name="" ID="{BB70CF42-50E5-4832-A964-14B2A49F514A}" ShortID="448723199">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_EEmp_MissileLaunch" ID="{A410B6D6-2346-4104-8669-BF12EE3CDAEC}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
-						</Folder>
-						<Folder Name="Skin02" ID="{B895D0D5-3365-4508-9132-C2E65C062848}" ShortID="835316892">
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarR_OnCast" ID="{EBAA4D6F-F01F-4EF4-9832-F997FAB3C083}">
 							<ChildrenList>
-								<Event Name="Play_sfx_RengarSkin02_Recall3D_buffactivate" ID="{5660A2D6-B22B-4145-8ED5-2548AB0CC558}">
-									<ChildrenList>
-										<Action Name="" ID="{23101EE1-A34D-4BD6-AFAB-983427016044}" ShortID="570346523">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
+								<Action Name="" ID="{38493517-7FC5-4E4E-A5C8-2337881ABBCC}" ShortID="47276130">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_OnCast" ID="{1A26ED7B-4008-4C23-B192-1EBCE4FFBE6C}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
-						</Folder>
+						</Event>
+						<Event Name="Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat" ID="{5C8D06CD-CBF0-4946-8001-334A12C7EAEA}">
+							<ChildrenList>
+								<Action Name="" ID="{16FBCE47-04DA-480B-8C5D-55393FC903E3}" ShortID="767082255">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat" ID="{9B171FB3-9E25-4279-BB6F-17D9E2042B82}">
+							<ChildrenList>
+								<Action Name="" ID="{44184741-9AC4-4A14-870E-D816BD63B103}" ShortID="332969408">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.25"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarRstealth_start" ID="{5CF62149-67EA-40C3-932D-6EE56CC98487}">
+							<ChildrenList>
+								<Action Name="" ID="{B70EEBB8-9793-42EB-BCC3-7550206CF25B}" ShortID="269506486">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.12"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Ambient" ID="{ADE1CF64-0487-4F00-B34D-076E2E580DC8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarRstealth_end" ID="{E2F1CF7E-205D-4031-A265-402464632B0D}">
+							<ChildrenList>
+								<Action Name="" ID="{3B564428-8214-4DF8-88D7-B564318F9A9E}" ShortID="608577698">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.375"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Ambient" ID="{ADE1CF64-0487-4F00-B34D-076E2E580DC8}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{F73130F8-64E9-43A9-816B-49A9E4DDA3B0}" ShortID="360541321">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{97A08843-105A-4982-AE2C-C6BC35F1350A}" ShortID="62843622">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.275"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Deactivate" ID="{6EE78C17-24C3-4397-BE85-DF78E5842C7B}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop" ID="{EC08B3BC-3485-4437-9C39-A9D6A228406D}">
+							<ChildrenList>
+								<Action Name="" ID="{74C9A414-05C2-4C3F-ACBA-4C31EAA185A8}" ShortID="746651680">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end" ID="{B55832FA-B064-4C23-B83E-4AD86AAACEDF}">
+							<ChildrenList>
+								<Action Name="" ID="{3BB42F38-29B8-4D5C-8F4D-26A5CE038B76}" ShortID="1047225884">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start" ID="{BE27CFF5-E0B5-4AC9-8506-5D462AFC67B5}">
+							<ChildrenList>
+								<Action Name="" ID="{BA2C7D62-554E-4B8E-ACBE-788BFED6EAC7}" ShortID="288168203">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{854EE9BD-9D38-461A-9167-E10E27C1BEE7}" ShortID="871718823">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="0.01"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Skin02_Events" ID="{B895D0D5-3365-4508-9132-C2E65C062848}" ShortID="835316892">
+					<ChildrenList>
+						<Event Name="Play_sfx_RengarSkin02_Recall3D_buffactivate" ID="{5660A2D6-B22B-4145-8ED5-2548AB0CC558}">
+							<ChildrenList>
+								<Action Name="" ID="{23101EE1-A34D-4BD6-AFAB-983427016044}" ShortID="570346523">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

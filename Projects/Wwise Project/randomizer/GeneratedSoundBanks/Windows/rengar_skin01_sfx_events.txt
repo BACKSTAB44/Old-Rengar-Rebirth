@@ -1,0 +1,12 @@
+Event	ID	Name			Wwise Object Path	Notes
+	353922420	Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat	
+	1114995379	Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop	
+	1185706216	Play_sfx_RengarSkin01_RengarRstealth_end			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarRstealth_end	
+	1345979123	Play_sfx_RengarSkin01_RengarRSecondaryTarget_start			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarRSecondaryTarget_start	
+	2050265619	Play_sfx_RengarSkin01_RengarRstealth_start			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarRstealth_start	
+	2245252203	Play_sfx_OldHH_RengarEEmp_OML			\Default Work Unit\Skin01_Events\Play_sfx_OldHH_RengarEEmp_OML	
+	2863159894	Play_sfx_RengarSkin01_RengarR_OnCast			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarR_OnCast	
+	3542932234	Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat			\Default Work Unit\Skin01_Events\Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat	
+	4074191928	Play_sfx_OldHH_RengarEEmp_OH			\Default Work Unit\Skin01_Events\Play_sfx_OldHH_RengarEEmp_OH	
+	4192120776	Play_sfx_RengarSkin01_RengarRSecondaryTarget_end			\Default Work Unit\Skin01_Events\Play_sfx_RengarSkin01_RengarRSecondaryTarget_end	
+

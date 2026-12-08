@@ -1,0 +1,3 @@
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	601374783	Nighthunter_Recall	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\Nighthunter_Recall_2808A179.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin02_Audio\Nighthunter_Recall		50021
+

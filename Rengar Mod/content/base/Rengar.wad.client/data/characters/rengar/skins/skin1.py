@@ -25,49 +25,16 @@ entries: map[hash,embed] = {
             }
             bankUnits: list2[embed] = {
                 BankUnit {
-                    name: string = "Old_SFX"
+                    name: string = "Rengar_Skin01_SFX"
                     bankPath: list[string] = {
-                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_audio.bnk"
-                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/old/old_sfx_events.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_audio.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_events.bnk"
                     }
                     events: list[string] = {
                         "Play_sfx_OldHH_RengarEEmp_OH"
                         "Play_sfx_OldHH_RengarEEmp_OML"
-                        "Play_sfx_RengarSkin01_RengarE_hit"
-                        "Play_sfx_RengarSkin01_RengarE_missilelaunch"
-                        "Play_sfx_RengarSkin01_RengarEEmpmis_OnHit"
-                        "Play_sfx_RengarSkin01_RengarEEmpmis_OnMissileLaunch"
-                        "Play_sfx_RengarSkin01_RengarPEmp_buffactivate"
                         "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat"
                         "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"
-                        "Play_sfx_RengarSkin01_RengarR_OnBuffActivate"
-                        "Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate"
-                        "Play_sfx_RengarSkin01_RengarR_OnCast"
-                        "Play_sfx_RengarSkin01_RengarRSecondaryTarget_end"
-                        "Play_sfx_RengarSkin01_RengarRSecondaryTarget_start"
-                        "Play_sfx_RengarSkin01_RengarRstealth_end"
-                        "Play_sfx_RengarSkin01_RengarRstealth_start"
-                        "Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat"
-                        "Stop_sfx_RengarSkin01_RengarR_OnBuffActivate"
-                        "Stop_sfx_RengarSkin01_RengarR_OnBuffDeactivate"
-                    }
-                }
-                BankUnit {
-                    name: string = "Rengar_Skin01_SFX"
-                    bankPath: list[string] = {
-                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_audio.bnk"
-                        "assets/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_events.bnk"
-                    }
-                    events: list[string] = {
-                        "Play_sfx_RengarSkin01_RengarE_hit"
-                        "Play_sfx_RengarSkin01_RengarE_missilelaunch"
-                        "Play_sfx_RengarSkin01_RengarEEmpmis_OnHit"
-                        "Play_sfx_RengarSkin01_RengarEEmpmis_OnMissileLaunch"
-                        "Play_sfx_RengarSkin01_RengarPEmp_buffactivate"
-                        "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat"
-                        "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"
-                        "Play_sfx_RengarSkin01_RengarR_OnBuffActivate"
-                        "Play_sfx_RengarSkin01_RengarR_OnBuffDeactivate"
                         "Play_sfx_RengarSkin01_RengarR_OnCast"
                         "Play_sfx_RengarSkin01_RengarRSecondaryTarget_end"
                         "Play_sfx_RengarSkin01_RengarRSecondaryTarget_start"
@@ -82,7 +49,7 @@ entries: map[hash,embed] = {
                     name: string = "Rengar_Base_SFX"
                     bankPath: list[string] = {
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_audio.bnk"
-                        "assets/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk"
+                        "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk"
                     }
                 }
                 BankUnit {
