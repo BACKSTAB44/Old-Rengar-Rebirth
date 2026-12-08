@@ -1371,7 +1371,7 @@
 				</Event>
 			</Events>
 		</SoundBank>
-		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{95B613BE-C6FD-72BA-BF4F-BCE647982FC8}">
+		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{EB526F07-AE1D-94C5-4062-2C5D28A054B1}">
 			<ShortName>rengar_skin01_sfx_events</ShortName>
 			<Path>rengar_skin01_sfx_events.bnk</Path>
 			<Media>
@@ -1486,5 +1486,5 @@
 			</Media>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{F3CAB2BE-288C-43F4-E1DA-E18AC910E56E}</FileHash>
+	<FileHash>{CD433D45-71ED-F2BB-52C7-5DFFFD6CC7A8}</FileHash>
 </SoundBanksInfo>
