@@ -37,7 +37,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -127,7 +127,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -276,7 +276,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -445,7 +445,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -533,7 +533,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -652,7 +652,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -739,7 +739,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -847,7 +847,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -978,7 +978,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1108,7 +1108,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1172,7 +1172,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1302,7 +1302,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_NoSeekTable" ID="{CAA73DA1-CFEB-4779-8682-776C19CDE48D}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1432,7 +1432,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1562,7 +1562,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1692,7 +1692,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1822,7 +1822,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1893,7 +1893,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -1956,7 +1956,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="DefaultSwitchOrState">
 							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -2623,7 +2623,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -2753,7 +2753,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -2882,7 +2882,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="DefaultSwitchOrState">
 							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -3058,7 +3058,7 @@
 											<Language>SFX</Language>
 											<AudioFile>Attack2_OH_Flesh_1.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="550693423"/>
+												<MediaID ID="988985877"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
@@ -3080,7 +3080,7 @@
 											<Language>SFX</Language>
 											<AudioFile>Attack2_OH_Flesh_2.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="8084595"/>
+												<MediaID ID="732783917"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
@@ -3102,7 +3102,7 @@
 											<Language>SFX</Language>
 											<AudioFile>Attack2_OH_Flesh_3.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="452366629"/>
+												<MediaID ID="491856174"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
@@ -3124,7 +3124,7 @@
 											<Language>SFX</Language>
 											<AudioFile>Attack2_OH_Flesh_4.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="761881721"/>
+												<MediaID ID="795109098"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
@@ -3446,7 +3446,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -3467,7 +3467,7 @@
 									<Language>SFX</Language>
 									<AudioFile>Attack2_OH_Flesh_1.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="550693423"/>
+										<MediaID ID="988985877"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -3489,7 +3489,7 @@
 									<Language>SFX</Language>
 									<AudioFile>Attack2_OH_Flesh_2.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="8084595"/>
+										<MediaID ID="732783917"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -3511,7 +3511,7 @@
 									<Language>SFX</Language>
 									<AudioFile>Attack2_OH_Flesh_3.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="452366629"/>
+										<MediaID ID="491856174"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -3533,7 +3533,7 @@
 									<Language>SFX</Language>
 									<AudioFile>Attack2_OH_Flesh_4.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="761881721"/>
+										<MediaID ID="795109098"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -3575,7 +3575,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="DefaultSwitchOrState">
 							<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -4191,7 +4191,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4241,7 +4241,7 @@
 							<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4293,7 +4293,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4357,7 +4357,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4378,7 +4378,7 @@
 									<Language>SFX</Language>
 									<AudioFile>R_Ambient0.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="469023129"/>
+										<MediaID ID="948720433"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -4421,7 +4421,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4485,7 +4485,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4549,7 +4549,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4613,7 +4613,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4677,7 +4677,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4748,7 +4748,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4769,7 +4769,7 @@
 									<Language>SFX</Language>
 									<AudioFile>R_Ambient0.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="469023129"/>
+										<MediaID ID="948720433"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
@@ -4815,7 +4815,7 @@
 							<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 						</Reference>
 						<Reference Name="Conversion">
-							<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+							<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 						</Reference>
 						<Reference Name="OutputBus">
 							<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
@@ -4836,7 +4836,7 @@
 									<Language>SFX</Language>
 									<AudioFile>R_Ambient0.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="469023129"/>
+										<MediaID ID="948720433"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
