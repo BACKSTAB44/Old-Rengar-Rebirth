@@ -430,6 +430,18 @@
 						</Event>
 						<Event Name="Play_sfx_Rengar_RengarR_buffactivateheartbeat" ID="{A74A7EB6-DBF2-4D2E-8D84-82A55AA3D54A}">
 							<ChildrenList>
+								<Action Name="" ID="{184345DA-3457-44D2-BEB7-1ED3E48A87B9}" ShortID="978404141">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="R_Heartbeats" ID="{7CA8F072-AADD-4C21-8569-29CBE4A6E046}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 								<Action Name="" ID="{931A06F9-84F3-4387-9095-FDC825170F16}" ShortID="1001905699">
 									<PropertyList>
 										<Property Name="Delay" Type="Real64" Value="1"/>
@@ -599,10 +611,34 @@
 						</Event>
 						<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat" ID="{9B171FB3-9E25-4279-BB6F-17D9E2042B82}">
 							<ChildrenList>
+								<Action Name="" ID="{2A896FF7-2736-4509-808C-5675629C3E61}" ShortID="911906">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 								<Action Name="" ID="{44184741-9AC4-4A14-870E-D816BD63B103}" ShortID="332969408">
 									<PropertyList>
 										<Property Name="Delay" Type="Real64" Value="1"/>
 										<Property Name="FadeTime" Type="Real64" Value="0.25"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Headhunter_R_Heartbeats" ID="{41B81EEF-C625-4815-96D7-DBBFFE946B64}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{05884122-B32C-4ACD-8BE7-5CC67F8344EE}" ShortID="414214689">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="Delay" Type="Real64" Value="35"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">

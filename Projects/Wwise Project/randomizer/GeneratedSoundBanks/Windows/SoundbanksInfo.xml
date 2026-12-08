@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="885894030" Type="User" Language="SFX" Hash="{FBC80DAA-C460-95A7-A66E-3CEA92E66519}">
+		<SoundBank Id="885894030" Type="User" Language="SFX" Hash="{54A50817-29D6-4D8B-D92E-83CB07F716A1}">
 			<ShortName>rengar_base_sfx_events</ShortName>
 			<Path>rengar_base_sfx_events.bnk</Path>
 			<Media>
@@ -1371,7 +1371,7 @@
 				</Event>
 			</Events>
 		</SoundBank>
-		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{E6F4933C-E370-3C68-B1BC-820082F253DB}">
+		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{95B613BE-C6FD-72BA-BF4F-BCE647982FC8}">
 			<ShortName>rengar_skin01_sfx_events</ShortName>
 			<Path>rengar_skin01_sfx_events.bnk</Path>
 			<Media>
@@ -1486,5 +1486,5 @@
 			</Media>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{68CDB99E-70CA-188A-B4B2-C7726D1889CA}</FileHash>
+	<FileHash>{F3CAB2BE-288C-43F4-E1DA-E18AC910E56E}</FileHash>
 </SoundBanksInfo>
