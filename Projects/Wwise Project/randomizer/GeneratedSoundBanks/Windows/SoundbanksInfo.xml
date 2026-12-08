@@ -1300,7 +1300,7 @@
 				</SwitchGroup>
 			</SwitchGroups>
 		</SoundBank>
-		<SoundBank Id="1451466144" Type="User" Language="SFX" Hash="{9CEABC4A-8ED7-69D3-4FDE-5630CF3BFBE4}">
+		<SoundBank Id="1451466144" Type="User" Language="SFX" Hash="{B4AD2BA4-8648-B5E8-390E-57D437981F9C}">
 			<ShortName>rengar_skin01_sfx_audio</ShortName>
 			<Path>rengar_skin01_sfx_audio.bnk</Path>
 			<Media>
@@ -1344,10 +1344,6 @@
 					<ShortName>HH_R_OC.wav</ShortName>
 					<CachePath>SFX/HH_R_OC_2808A179.wem</CachePath>
 				</File>
-				<File Id="948720433" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>R_Ambient0.wav</ShortName>
-					<CachePath>SFX/R_Ambient0_D31C9C39.wem</CachePath>
-				</File>
 				<File Id="991365751" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>HeadhunterEEmp_OML_4.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OML_4_0F33CB6A.wem</CachePath>
@@ -1371,7 +1367,7 @@
 				</Event>
 			</Events>
 		</SoundBank>
-		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{EB526F07-AE1D-94C5-4062-2C5D28A054B1}">
+		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{88B9F173-E9FE-E745-4545-8A3F746A32A8}">
 			<ShortName>rengar_skin01_sfx_events</ShortName>
 			<Path>rengar_skin01_sfx_events.bnk</Path>
 			<Media>
@@ -1419,10 +1415,6 @@
 					<ShortName>HH_R_OC.wav</ShortName>
 					<CachePath>SFX/HH_R_OC_2808A179.wem</CachePath>
 				</File>
-				<File Id="948720433" Language="SFX" Streaming="false" Location="OtherBank">
-					<ShortName>R_Ambient0.wav</ShortName>
-					<CachePath>SFX/R_Ambient0_D31C9C39.wem</CachePath>
-				</File>
 				<File Id="991365751" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>HeadhunterEEmp_OML_4.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OML_4_0F33CB6A.wem</CachePath>
@@ -1456,12 +1448,6 @@
 						<MediaRef Id="938297541"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="4192120776" Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end"/>
-				<Event Id="1345979123" Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start">
-					<MediaRefs>
-						<MediaRef Id="948720433"/>
-					</MediaRefs>
-				</Event>
 				<Event Id="1185706216" Name="Play_sfx_RengarSkin01_RengarRstealth_end">
 					<MediaRefs>
 						<MediaRef Id="753446697"/>
@@ -1486,5 +1472,5 @@
 			</Media>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{CD433D45-71ED-F2BB-52C7-5DFFFD6CC7A8}</FileHash>
+	<FileHash>{1756D1C4-E620-5388-6684-ABF736051687}</FileHash>
 </SoundBanksInfo>

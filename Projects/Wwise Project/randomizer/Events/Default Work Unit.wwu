@@ -717,47 +717,6 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_end" ID="{B55832FA-B064-4C23-B83E-4AD86AAACEDF}">
-							<ChildrenList>
-								<Action Name="" ID="{3BB42F38-29B8-4D5C-8F4D-26A5CE038B76}" ShortID="1047225884">
-									<PropertyList>
-										<Property Name="ActionType" Type="int16" Value="2"/>
-										<Property Name="Scope" Type="int16" Value="1"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Play_sfx_RengarSkin01_RengarRSecondaryTarget_start" ID="{BE27CFF5-E0B5-4AC9-8506-5D462AFC67B5}">
-							<ChildrenList>
-								<Action Name="" ID="{BA2C7D62-554E-4B8E-ACBE-788BFED6EAC7}" ShortID="288168203">
-									<PropertyList>
-										<Property Name="ActionType" Type="int16" Value="2"/>
-										<Property Name="FadeTime" Type="Real64" Value="2"/>
-										<Property Name="Scope" Type="int16" Value="1"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
-								<Action Name="" ID="{854EE9BD-9D38-461A-9167-E10E27C1BEE7}" ShortID="871718823">
-									<PropertyList>
-										<Property Name="Delay" Type="Real64" Value="0.01"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="Headhunter_R_Warning" ID="{B0D7154B-FB17-429A-BA8A-87E0E0D17290}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
-							</ChildrenList>
-						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin02_Events" ID="{B895D0D5-3365-4508-9132-C2E65C062848}" ShortID="835316892">

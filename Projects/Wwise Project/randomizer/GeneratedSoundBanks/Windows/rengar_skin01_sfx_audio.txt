@@ -9,6 +9,5 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	883472462	HH_Heartbeats	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\HH_Heartbeats_83749947.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin01_Audio\Headhunter_R_Heartbeats\HH_Heartbeats		116110
 	908493500	HH_R_Ambient	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\HH_R_Ambient_2808A179.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin01_Audio\Headhunter_R_Ambient\HH_R_Ambient		186721
 	938297541	HH_R_OC	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\HH_R_OC_2808A179.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin01_Audio\Headhunter_R_OnCast\HH_R_OC		28122
-	948720433	R_Ambient0	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\R_Ambient0_D31C9C39.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin01_Audio\Headhunter_R_Warning\R_Ambient0		340979
 	991365751	HeadhunterEEmp_OML_4	C:\Users\Win 10\Documents\GitHub\Old Rengar Rebirth\Projects\Wwise Project\randomizer\.cache\Windows\SFX\HeadhunterEEmp_OML_4_0F33CB6A.wem		\Actor-Mixer Hierarchy\Default Work Unit\Skin01_Audio\Headhunter_EEmp_MissileLaunch\HeadhunterEEmp_OML_4		5586
 
