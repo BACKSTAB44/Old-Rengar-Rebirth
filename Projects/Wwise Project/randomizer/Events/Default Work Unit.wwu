@@ -689,16 +689,6 @@
 										</Reference>
 									</ReferenceList>
 								</Action>
-								<Action Name="" ID="{97A08843-105A-4982-AE2C-C6BC35F1350A}" ShortID="62843622">
-									<PropertyList>
-										<Property Name="FadeTime" Type="Real64" Value="0.275"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="R_Deactivate" ID="{6EE78C17-24C3-4397-BE85-DF78E5842C7B}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop" ID="{EC08B3BC-3485-4437-9C39-A9D6A228406D}">

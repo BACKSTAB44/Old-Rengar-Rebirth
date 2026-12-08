@@ -1367,7 +1367,7 @@
 				</Event>
 			</Events>
 		</SoundBank>
-		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{88B9F173-E9FE-E745-4545-8A3F746A32A8}">
+		<SoundBank Id="3484525409" Type="User" Language="SFX" Hash="{617B8DCB-5794-AF49-447C-4595B88D05A6}">
 			<ShortName>rengar_skin01_sfx_events</ShortName>
 			<Path>rengar_skin01_sfx_events.bnk</Path>
 			<Media>
@@ -1390,10 +1390,6 @@
 				<File Id="475043371" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>HeadhunterEEmp_OH_3.wav</ShortName>
 					<CachePath>SFX/HeadhunterEEmp_OH_3_2808A179.wem</CachePath>
-				</File>
-				<File Id="753446697" Language="SFX" Streaming="false" Location="OtherBank">
-					<ShortName>R_Deactivate0.wav</ShortName>
-					<CachePath>SFX/R_Deactivate0_D31C9C39.wem</CachePath>
 				</File>
 				<File Id="757986132" Language="SFX" Streaming="false" Location="OtherBank">
 					<ShortName>HeadhunterEEmp_OML_3.wav</ShortName>
@@ -1448,11 +1444,7 @@
 						<MediaRef Id="938297541"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1185706216" Name="Play_sfx_RengarSkin01_RengarRstealth_end">
-					<MediaRefs>
-						<MediaRef Id="753446697"/>
-					</MediaRefs>
-				</Event>
+				<Event Id="1185706216" Name="Play_sfx_RengarSkin01_RengarRstealth_end"/>
 				<Event Id="2050265619" Name="Play_sfx_RengarSkin01_RengarRstealth_start">
 					<MediaRefs>
 						<MediaRef Id="908493500"/>
@@ -1472,5 +1464,5 @@
 			</Media>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{1756D1C4-E620-5388-6684-ABF736051687}</FileHash>
+	<FileHash>{5E360307-4A66-F946-693F-848D0DDB2095}</FileHash>
 </SoundBanksInfo>

@@ -5,11 +5,6 @@ linked: list[string] = {}
 entries: map[hash,embed] = {
     "Characters/Rengar/Skins/Skin1" = SkinCharacterDataProperties {
         skinAudioProperties: embed = skinAudioProperties {
-            tagEventList: list[string] = {
-                "Rengar"
-                "RengarSkin01"
-                "HunterRengar"
-            }
             bankUnits: list2[embed] = {
                 BankUnit {
                     name: string = "Rengar_Skin01_SFX"
