@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	1840569540	Play_sfx_RengarSkin02_Recall3D_buffactivate			\Default Work Unit\Skin02_Events\Play_sfx_RengarSkin02_Recall3D_buffactivate	
-
