@@ -374,7 +374,7 @@
 								<Action Name="" ID="{2AE9FB57-9BA4-467D-A4F7-7FD6094B41AF}" ShortID="482187427">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Emote_Taunt" ID="{66FBB434-1AC9-4F31-8283-311860089160}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -517,7 +517,7 @@
 								<Action Name="" ID="{4B547657-E598-4CB4-A41B-2190F4ED1729}" ShortID="123224495">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Dance" ID="{C4403C85-F704-40A4-A7C3-0C92AA8F7B8F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Emote_Dance" ID="{3565EB95-EDA7-4D31-B514-ABB03BE74FE2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -528,7 +528,7 @@
 								<Action Name="" ID="{56568DF4-BA57-47A0-B9D9-47B6C479B745}" ShortID="502560154">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Death" ID="{B5C3EB2A-3878-4BE8-8921-64DC4CBA8746}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Emote_Death" ID="{D7CBFC61-8CB5-49FD-AECB-F278D052F67E}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -539,7 +539,7 @@
 								<Action Name="" ID="{56B4B520-E8FA-44B1-8750-27C206A10C0B}" ShortID="1052746603">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Joke" ID="{C841127F-65D3-4679-B2AB-351CD0294171}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Emote_Joke" ID="{9635FACF-7EC5-4DBC-B589-C7AA9C114B66}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -550,7 +550,7 @@
 								<Action Name="" ID="{BAA55646-F7E1-4EE8-8E95-5E84D063C684}" ShortID="411601607">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Laugh" ID="{80FCCAD3-CC49-48F8-8AAD-FA9250E55F56}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Emote_Laugh" ID="{6E60C9AD-91AC-44B8-A418-76747027974D}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -716,7 +716,7 @@
 								<Action Name="" ID="{23101EE1-A34D-4BD6-AFAB-983427016044}" ShortID="570346523">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+											<ObjectRef Name="Recall" ID="{7F2E8CB7-A4AE-44D2-AA7D-AAB51DECE78F}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>

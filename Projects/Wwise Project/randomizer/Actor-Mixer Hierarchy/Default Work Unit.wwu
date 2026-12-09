@@ -4106,256 +4106,6 @@
 								</GroupingList>
 							</GroupingInfo>
 						</SwitchContainer>
-						<Sound Name="Dance" ID="{C4403C85-F704-40A4-A7C3-0C92AA8F7B8F}" ShortID="467418459">
-							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="1"/>
-								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
-								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ValueList>
-										<Value>-8</Value>
-									</ValueList>
-								</Property>
-								<Property Name="MaxSoundPerInstance" Type="int16">
-									<ValueList>
-										<Value>4</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Priority" Type="int16">
-									<ValueList>
-										<Value>55</Value>
-									</ValueList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
-								</Reference>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="Dance" ID="{6BC7A512-E5E8-47DE-9C6F-C78927804C39}">
-									<Language>SFX</Language>
-									<AudioFile>Dance.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="410508721"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Dance" ID="{6BC7A512-E5E8-47DE-9C6F-C78927804C39}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Death" ID="{B5C3EB2A-3878-4BE8-8921-64DC4CBA8746}" ShortID="498386864">
-							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="1"/>
-								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
-								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ValueList>
-										<Value>-18</Value>
-									</ValueList>
-								</Property>
-								<Property Name="MaxSoundPerInstance" Type="int16">
-									<ValueList>
-										<Value>2</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Priority" Type="int16">
-									<ValueList>
-										<Value>55</Value>
-									</ValueList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
-								</Reference>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="Death" ID="{CCA70947-26CA-4F5E-9932-1FB478169FB1}">
-									<Language>SFX</Language>
-									<AudioFile>Death.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="855295182"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Death" ID="{CCA70947-26CA-4F5E-9932-1FB478169FB1}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Joke" ID="{C841127F-65D3-4679-B2AB-351CD0294171}" ShortID="973132537">
-							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="1"/>
-								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
-								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ValueList>
-										<Value>-19</Value>
-									</ValueList>
-								</Property>
-								<Property Name="MaxSoundPerInstance" Type="int16">
-									<ValueList>
-										<Value>4</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Priority" Type="int16">
-									<ValueList>
-										<Value>55</Value>
-									</ValueList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
-								</Reference>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="Joke" ID="{3806C910-31E4-430E-8A97-8FEEB2132F16}">
-									<Language>SFX</Language>
-									<AudioFile>Joke.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="952189502"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Joke" ID="{3806C910-31E4-430E-8A97-8FEEB2132F16}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Laugh" ID="{80FCCAD3-CC49-48F8-8AAD-FA9250E55F56}" ShortID="542203819">
-							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="1"/>
-								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
-								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ValueList>
-										<Value>-19</Value>
-									</ValueList>
-								</Property>
-								<Property Name="MaxSoundPerInstance" Type="int16">
-									<ValueList>
-										<Value>4</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Priority" Type="int16">
-									<ValueList>
-										<Value>55</Value>
-									</ValueList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
-								</Reference>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="Laugh" ID="{BC0417E3-B2BC-4C41-B173-B6340D4CEB15}">
-									<Language>SFX</Language>
-									<AudioFile>Laugh.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="51393279"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Laugh" ID="{BC0417E3-B2BC-4C41-B173-B6340D4CEB15}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" ShortID="383652335">
-							<PropertyList>
-								<Property Name="3DSpatialization" Type="int16" Value="1"/>
-								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
-								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
-								<Property Name="MakeUpGain" Type="Real64">
-									<ValueList>
-										<Value>-17.5</Value>
-									</ValueList>
-								</Property>
-								<Property Name="MaxSoundPerInstance" Type="int16">
-									<ValueList>
-										<Value>4</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Priority" Type="int16">
-									<ValueList>
-										<Value>55</Value>
-									</ValueList>
-								</Property>
-								<Property Name="UseMaxSoundPerInstance" Type="bool">
-									<ValueList>
-										<Value>True</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
-								</Reference>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}">
-									<Language>SFX</Language>
-									<AudioFile>Taunt.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="72205692"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
 						<RandomSequenceContainer Name="Attack1_OnCast" ID="{D366819F-4870-4629-BF39-E288FFF1BCB4}" ShortID="421748013">
 							<PropertyList>
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
@@ -4482,6 +4232,326 @@
 									</ChildrenList>
 									<ActiveSourceList>
 										<ActiveSource Name="Attack1_OnCast_4" ID="{606B1757-7681-4060-84E6-5EEDA8AB7884}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Emote_Dance" ID="{3565EB95-EDA7-4D31-B514-ABB03BE74FE2}" ShortID="814850645">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Priority" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Dance" ID="{C4403C85-F704-40A4-A7C3-0C92AA8F7B8F}" ShortID="467418459">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Dance" ID="{6BC7A512-E5E8-47DE-9C6F-C78927804C39}">
+											<Language>SFX</Language>
+											<AudioFile>Dance.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="410508721"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Dance" ID="{6BC7A512-E5E8-47DE-9C6F-C78927804C39}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Emote_Death" ID="{D7CBFC61-8CB5-49FD-AECB-F278D052F67E}" ShortID="515594333">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-18</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Priority" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Death" ID="{B5C3EB2A-3878-4BE8-8921-64DC4CBA8746}" ShortID="498386864">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Death" ID="{CCA70947-26CA-4F5E-9932-1FB478169FB1}">
+											<Language>SFX</Language>
+											<AudioFile>Death.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="855295182"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Death" ID="{CCA70947-26CA-4F5E-9932-1FB478169FB1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Emote_Joke" ID="{9635FACF-7EC5-4DBC-B589-C7AA9C114B66}" ShortID="139126953">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-19</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Priority" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Joke" ID="{C841127F-65D3-4679-B2AB-351CD0294171}" ShortID="973132537">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Joke" ID="{3806C910-31E4-430E-8A97-8FEEB2132F16}">
+											<Language>SFX</Language>
+											<AudioFile>Joke.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="952189502"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Joke" ID="{3806C910-31E4-430E-8A97-8FEEB2132F16}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Emote_Laugh" ID="{6E60C9AD-91AC-44B8-A418-76747027974D}" ShortID="29693573">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-19</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Priority" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Laugh" ID="{80FCCAD3-CC49-48F8-8AAD-FA9250E55F56}" ShortID="542203819">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Laugh" ID="{BC0417E3-B2BC-4C41-B173-B6340D4CEB15}">
+											<Language>SFX</Language>
+											<AudioFile>Laugh.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="51393279"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Laugh" ID="{BC0417E3-B2BC-4C41-B173-B6340D4CEB15}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Emote_Taunt" ID="{66FBB434-1AC9-4F31-8283-311860089160}" ShortID="730705257">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ValueList>
+										<Value>-17.5</Value>
+									</ValueList>
+								</Property>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Priority" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Taunt" ID="{7C8A1CF0-A536-4E6D-B218-80C7A4893107}" ShortID="383652335">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis Quality High" ID="{53A9DE0F-3F4F-4B59-8614-3F9E3C7358FC}" WorkUnitID="{F6B2880C-85E5-47FA-A126-645B5DFD9ACC}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}">
+											<Language>SFX</Language>
+											<AudioFile>Taunt.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="72205692"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Taunt" ID="{C8F7C281-CCF2-42A1-86C6-E4A82CCA33DB}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -4950,7 +5020,7 @@
 				</Folder>
 				<Folder Name="Skin02_Audio" ID="{76AD31A2-A614-4523-BEDE-3386FD87B075}" ShortID="17764608">
 					<ChildrenList>
-						<Sound Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" ShortID="823669494">
+						<RandomSequenceContainer Name="Recall" ID="{7F2E8CB7-A4AE-44D2-AA7D-AAB51DECE78F}" ShortID="3914056">
 							<PropertyList>
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
@@ -4959,11 +5029,13 @@
 										<Value>-10</Value>
 									</ValueList>
 								</Property>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="Priority" Type="int16">
 									<ValueList>
 										<Value>55</Value>
 									</ValueList>
 								</Property>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
@@ -4977,18 +5049,30 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}">
-									<Language>SFX</Language>
-									<AudioFile>Nighthunter_Recall.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="601374783"/>
-									</MediaIDList>
-								</AudioFileSource>
+								<Sound Name="Nighthunter_Recall" ID="{C46C922F-B130-4C7E-8594-860E509BDE99}" ShortID="823669494">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}">
+											<Language>SFX</Language>
+											<AudioFile>Nighthunter_Recall.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="601374783"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="Nighthunter_Recall" ID="{56480F57-7D39-444D-990F-5EFFE1A34582}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
