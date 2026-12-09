@@ -1,3 +1,5 @@
 # Wwise / project cache files
 *.wsettings
 *.validationcache
+**/.cache/
+**/GeneratedSoundBanks/
