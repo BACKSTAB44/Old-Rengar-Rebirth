@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Skin01" name="Play_sfx_RengarSkin01_RengarRstealth_start" eventIndex="0027" eventId="2050265619">
+<SoundEvent skin="Skin01" name="Play_sfx_RengarSkin01_RengarRstealth_start" eventIndex="0032" eventId="2050265619">
   <Files>
     <TxtpFiles>
       <Txtp file="Play_sfx_RengarSkin01_RengarRstealth_start.txtp"/>

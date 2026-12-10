@@ -19505,7 +19505,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="221">
+			<obj na="CAkEvent" ix="222">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2836688288" hn="Play_sfx_Old_RengarEEmp_OH"/>
@@ -19550,7 +19550,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="223">
+			<obj na="CAkEvent" ix="224">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3011044280" hn="Play_sfx_Rengar_RengarBasicAttack2_OnCast"/>
@@ -19590,7 +19590,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="225">
+			<obj na="CAkEvent" ix="226">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3205705902" hn="Play_sfx_Old_RengarE_OH"/>
@@ -19630,7 +19630,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="227">
+			<obj na="CAkEvent" ix="228">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3256281805" hn="Play_sfx_Rengar_RengarE_OnCast"/>
@@ -19675,7 +19675,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="229">
+			<obj na="CAkEvent" ix="230">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3487977295" hn="Play_sfx_Rengar_RengarQEmp_OnCast"/>
@@ -19715,7 +19715,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="231">
+			<obj na="CAkEvent" ix="232">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3492322003" hn="Play_sfx_Old_RengarEEmp_OML"/>
@@ -19755,7 +19755,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="233">
+			<obj na="CAkEvent" ix="234">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3688010255" hn="Play_sfx_Old_RengarQ_Stab"/>
@@ -19800,7 +19800,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="235">
+			<obj na="CAkEvent" ix="236">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3785417293" hn="Play_sfx_Old_RengarQEmp_Stab"/>
@@ -19849,7 +19849,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="237">
+			<obj na="CAkEvent" ix="238">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3864501273" hn="Play_sfx_Rengar_RengarRstealth_start"/>
@@ -19889,7 +19889,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="239">
+			<obj na="CAkEvent" ix="240">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3944749384" hn="Play_sfx_Rengar_RengarBasicAttack2_OnHit"/>
@@ -19988,7 +19988,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="243">
+			<obj na="CAkEvent" ix="244">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="17" vf="0x11"/>
 				<fld ty="sid" na="ulID" va="3957301585" hn="Play_sfx_Rengar_RengarWEmp_OnCast"/>

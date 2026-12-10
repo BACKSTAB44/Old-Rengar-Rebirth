@@ -9,7 +9,7 @@
 # - rengar_skin01_sfx_events.bnk
 #
 # PATH
-#   CAkEvent[31] 2863159894
+#   CAkEvent[36] 2863159894
 #   - hashname: Play_sfx_RengarSkin01_RengarR_OnCast
 #
 #     CAkActionPlay[30] 47276130

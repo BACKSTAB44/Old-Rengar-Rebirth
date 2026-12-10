@@ -2352,7 +2352,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="20">
+			<obj na="CAkEvent" ix="25">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="17" vf="0x11"/>
 				<fld ty="sid" na="ulID" va="353922420" hn="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat"/>
@@ -2411,7 +2411,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="22">
+			<obj na="CAkEvent" ix="27">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="1114995379" hn="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"/>
@@ -2504,7 +2504,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="25">
+			<obj na="CAkEvent" ix="30">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="13" vf="0x0D"/>
 				<fld ty="sid" na="ulID" va="1185706216" hn="Play_sfx_RengarSkin01_RengarRstealth_end"/>
@@ -2556,7 +2556,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="27">
+			<obj na="CAkEvent" ix="32">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2050265619" hn="Play_sfx_RengarSkin01_RengarRstealth_start"/>
@@ -2596,7 +2596,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="29">
+			<obj na="CAkEvent" ix="34">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2245252203" hn="Play_sfx_OldHH_RengarEEmp_OML"/>
@@ -2636,7 +2636,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="31">
+			<obj na="CAkEvent" ix="36">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2863159894" hn="Play_sfx_RengarSkin01_RengarR_OnCast"/>
@@ -2689,7 +2689,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="33">
+			<obj na="CAkEvent" ix="38">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="3542932234" hn="Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat"/>
@@ -2729,7 +2729,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					</obj>
 				</obj>
 			</obj>
-			<obj na="CAkEvent" ix="35">
+			<obj na="CAkEvent" ix="41">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_OldHH_RengarEEmp_OH"/>

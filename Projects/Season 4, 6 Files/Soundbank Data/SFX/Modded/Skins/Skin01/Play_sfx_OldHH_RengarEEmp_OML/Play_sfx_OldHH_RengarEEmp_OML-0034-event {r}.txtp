@@ -13,7 +13,7 @@ group = -R4>1
 # - rengar_skin01_sfx_events.bnk
 #
 # PATH
-#   CAkEvent[29] 2245252203
+#   CAkEvent[34] 2245252203
 #   - hashname: Play_sfx_OldHH_RengarEEmp_OML
 #
 #     CAkActionPlay[28] 448723199

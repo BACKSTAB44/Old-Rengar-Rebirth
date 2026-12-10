@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Skin01" name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat" eventIndex="0020" eventId="353922420">
+<SoundEvent skin="Skin01" name="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat" eventIndex="0025" eventId="353922420">
   <Files>
     <TxtpFiles>
       <Txtp file="Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat.txtp"/>

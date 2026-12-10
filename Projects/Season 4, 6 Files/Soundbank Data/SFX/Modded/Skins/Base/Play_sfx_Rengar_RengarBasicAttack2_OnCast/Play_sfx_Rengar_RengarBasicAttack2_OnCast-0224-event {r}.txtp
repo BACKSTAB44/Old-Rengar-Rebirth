@@ -13,7 +13,7 @@ group = -R4>1
 # - rengar_base_sfx_events.bnk
 #
 # PATH
-#   CAkEvent[223] 3011044280
+#   CAkEvent[224] 3011044280
 #   - hashname: Play_sfx_Rengar_RengarBasicAttack2_OnCast
 #
 #     CAkActionPlay[222] 316140629

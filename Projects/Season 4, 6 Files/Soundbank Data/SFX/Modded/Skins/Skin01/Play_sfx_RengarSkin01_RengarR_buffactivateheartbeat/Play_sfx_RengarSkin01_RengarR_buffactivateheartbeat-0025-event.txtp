@@ -9,7 +9,7 @@
 # - rengar_skin01_sfx_events.bnk
 #
 # PATH
-#   CAkEvent[20] 353922420
+#   CAkEvent[25] 353922420
 #   - hashname: Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat
 #
 #     CAkActionPlay[18] 332969408
