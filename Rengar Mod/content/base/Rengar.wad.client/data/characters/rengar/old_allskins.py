@@ -10,28 +10,32 @@ entries: map[hash,embed] = {
         complexEmitterDefinitionData: list[pointer] = {
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
-                    constantValue: f32 = 3.75
+                    constantValue: f32 = 1
                 }
                 particleLifetime: embed = ValueFloat {
-                    constantValue: f32 = 0.25
+                    constantValue: f32 = 30
                 }
+                lifetime: option[f32] = {
+                    0.3
+                }
+                isSingleParticle: flag = true
                 emitterName: string = "yikes"
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
                 SpawnShape: pointer = VfxShapePointDoNotUse {
-                    emitOffset: vec3 = { 0, 120, 0 }
+                    emitOffset: vec3 = { 0, 130, 0 }
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleEmitOffsetByBoundObjectSize: f32 = 0.005
                 }
                 blendMode: u8 = 1
-                pass: i16 = 1
+                pass: i16 = 100
                 meshRenderFlags: u8 = 0
                 miscRenderFlags: u8 = 1
                 isLocalOrientation: flag = false
                 birthScale0: embed = ValueVector3 {
-                    constantValue: vec3 = { 40, 40, 0 }
+                    constantValue: vec3 = { 45, 45, 45 }
                 }
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_r_exclamation.tex"
             }
