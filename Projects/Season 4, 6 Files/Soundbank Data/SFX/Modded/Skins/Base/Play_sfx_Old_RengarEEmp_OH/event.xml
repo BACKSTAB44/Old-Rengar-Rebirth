@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Base" name="Play_sfx_Old_RengarEEmp_OH" eventIndex="0206" eventId="2836688288">
+<SoundEvent skin="Base" name="Play_sfx_Old_RengarEEmp_OH" eventIndex="0221" eventId="2836688288">
   <Files>
     <TxtpFiles>
-      <Txtp file="Play_sfx_Old_RengarEEmp_OH-0206-event {r}.txtp"/>
+      <Txtp file="Play_sfx_Old_RengarEEmp_OH {r}.txtp"/>
     </TxtpFiles>
     <WemFiles count="4">
       <Wem file="wems/626956285/126200230.wem" id="126200230"/>
@@ -13,9 +13,9 @@
   </Files>
   <Wwise>
     <ParentFirstHierarchy soundObjects="4" hierarchyObjects="5">
-<HierarchyNode type="CAkRanSeqCntr" index="37" id="626956285" parentId="0">
+<HierarchyNode type="CAkRanSeqCntr" index="51" id="626956285" parentId="0">
   <ObjectData>
-<obj na="CAkRanSeqCntr" ix="37">
+<obj na="CAkRanSeqCntr" ix="51">
 				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
 				<fld ty="u32" na="dwSectionSize" va="130" vf="0x82"/>
 				<fld ty="sid" na="ulID" va="626956285"/>
@@ -52,7 +52,7 @@
 									</obj>
 									<obj na="AkPropBundle" ix="2">
 										<fld ty="u8" na="pID" va="70" vf="0x46 [AttenuationID]"/>
-										<fld ty="tid" na="pValue" va="609179396" hn="Long"/>
+										<fld ty="tid" na="pValue" va="609179396"/>
 									</obj>
 								</lst>
 							</obj>
@@ -161,9 +161,9 @@
 			</obj>
   </ObjectData>
   <Children>
-<HierarchyNode type="CAkSound" index="33" id="358808198" parentId="626956285" sourceIds="538901060">
-  <ObjectData>
-<obj na="CAkSound" ix="33">
+    <HierarchyNode type="CAkSound" index="47" id="358808198" parentId="626956285">
+      <ObjectData>
+<obj na="CAkSound" ix="47">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="358808198"/>
@@ -176,7 +176,7 @@
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="538901060"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="10031" vf="0x272F"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="13034" vf="0x32EA"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -259,11 +259,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="34" id="445774714" parentId="626956285" sourceIds="134591802">
-  <ObjectData>
-<obj na="CAkSound" ix="34">
+      </ObjectData>
+      <MediaReferences><MediaRef id="538901060" path="wems/626956285/538901060.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="48" id="445774714" parentId="626956285">
+      <ObjectData>
+<obj na="CAkSound" ix="48">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="445774714"/>
@@ -276,7 +277,7 @@
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="134591802"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="12826" vf="0x321A"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="16411" vf="0x401B"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -359,11 +360,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="35" id="491705933" parentId="626956285" sourceIds="245970227">
-  <ObjectData>
-<obj na="CAkSound" ix="35">
+      </ObjectData>
+      <MediaReferences><MediaRef id="134591802" path="wems/626956285/134591802.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="49" id="491705933" parentId="626956285">
+      <ObjectData>
+<obj na="CAkSound" ix="49">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="491705933"/>
@@ -376,7 +378,7 @@
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="245970227"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="7972" vf="0x1F24"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="9949" vf="0x26DD"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -459,11 +461,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="36" id="886098768" parentId="626956285" sourceIds="126200230">
-  <ObjectData>
-<obj na="CAkSound" ix="36">
+      </ObjectData>
+      <MediaReferences><MediaRef id="245970227" path="wems/626956285/245970227.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="50" id="886098768" parentId="626956285">
+      <ObjectData>
+<obj na="CAkSound" ix="50">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="886098768"/>
@@ -476,7 +479,7 @@
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
 							<fld ty="tid" na="sourceID" va="126200230"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="9986" vf="0x2702"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="13037" vf="0x32ED"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -559,15 +562,16 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
+      </ObjectData>
+      <MediaReferences><MediaRef id="126200230" path="wems/626956285/126200230.wem"/></MediaReferences>
+    </HierarchyNode>
   </Children>
 </HierarchyNode>
     </ParentFirstHierarchy>
     <EventTrigger>
-      <CAkEvent index="206" id="2836688288" name="Play_sfx_Old_RengarEEmp_OH">
-        <ObjectData>
-<obj na="CAkEvent" ix="206">
+      <CAkEvent index="221" id="2836688288" name="Play_sfx_Old_RengarEEmp_OH">
+  <ObjectData>
+<obj na="CAkEvent" ix="221">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2836688288" hn="Play_sfx_Old_RengarEEmp_OH"/>
@@ -580,12 +584,12 @@
 					</lst>
 				</obj>
 			</obj>
-        </ObjectData>
-      </CAkEvent>
+  </ObjectData>
+</CAkEvent>
       <Actions>
-<CAkActionPlay index="205" id="553908893" targetId="626956285">
+<CAkActionPlay index="220" id="553908893" targetId="626956285">
   <ObjectData>
-<obj na="CAkActionPlay" ix="205">
+<obj na="CAkActionPlay" ix="220">
 				<fld ty="u8" na="eHircType" va="3" vf="0x03 [Action]"/>
 				<fld ty="u32" na="dwSectionSize" va="22" vf="0x16"/>
 				<fld ty="sid" na="ulID" va="553908893"/>
@@ -607,7 +611,7 @@
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="bankID" va="2389693464" hn="old_sfx_events"/>
+						<fld ty="tid" na="bankID" va="885894030" hn="rengar_base_sfx_events"/>
 						<fld ty="u32" na="bankType" va="0" vf="0x00 [User]"/>
 					</obj>
 				</obj>
@@ -617,12 +621,12 @@
       </Actions>
     </EventTrigger>
     <MediaSourceDefinitions>
-<MediaFile id="126200230" path="wems/626956285/126200230.wem" soundObjectIds="886098768">
+<MediaFile id="538901060" path="wems/626956285/538901060.wem" soundObjectIds="358808198">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="26">
-				<fld ty="sid" na="id" va="126200230" usedby="Play_sfx_Old_RengarEEmp_OH"/>
-				<fld ty="u32" na="uOffset" va="324208" vf="0x4F270"/>
-				<fld ty="u32" na="uSize" va="9986" vf="0x2702"/>
+<obj na="MediaHeader" ix="60">
+				<fld ty="sid" na="id" va="538901060" usedby="Play_sfx_Old_RengarEEmp_OH"/>
+				<fld ty="u32" na="uOffset" va="1223408" vf="0x12AAF0"/>
+				<fld ty="u32" na="uSize" va="9993" vf="0x2709"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
@@ -630,8 +634,8 @@
   <MediaHeaderData>
 <obj na="MediaHeader" ix="27">
 				<fld ty="sid" na="id" va="134591802" usedby="Play_sfx_Old_RengarEEmp_OH"/>
-				<fld ty="u32" na="uOffset" va="334208" vf="0x51980"/>
-				<fld ty="u32" na="uSize" va="12826" vf="0x321A"/>
+				<fld ty="u32" na="uOffset" va="566192" vf="0x8A3B0"/>
+				<fld ty="u32" na="uSize" va="12745" vf="0x31C9"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
@@ -639,17 +643,17 @@
   <MediaHeaderData>
 <obj na="MediaHeader" ix="36">
 				<fld ty="sid" na="id" va="245970227" usedby="Play_sfx_Old_RengarEEmp_OH"/>
-				<fld ty="u32" na="uOffset" va="431280" vf="0x694B0"/>
-				<fld ty="u32" na="uSize" va="7972" vf="0x1F24"/>
+				<fld ty="u32" na="uOffset" va="691680" vf="0xA8DE0"/>
+				<fld ty="u32" na="uSize" va="13053" vf="0x32FD"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="538901060" path="wems/626956285/538901060.wem" soundObjectIds="358808198">
+<MediaFile id="126200230" path="wems/626956285/126200230.wem" soundObjectIds="886098768">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="64">
-				<fld ty="sid" na="id" va="538901060" usedby="Play_sfx_Old_RengarEEmp_OH"/>
-				<fld ty="u32" na="uOffset" va="797952" vf="0xC2D00"/>
-				<fld ty="u32" na="uSize" va="10031" vf="0x272F"/>
+<obj na="MediaHeader" ix="26">
+				<fld ty="sid" na="id" va="126200230" usedby="Play_sfx_Old_RengarEEmp_OH"/>
+				<fld ty="u32" na="uOffset" va="549952" vf="0x86440"/>
+				<fld ty="u32" na="uSize" va="16232" vf="0x3F68"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
@@ -660,7 +664,7 @@
 <obj na="CAkAttenuation" ix="1">
 				<fld ty="u8" na="eHircType" va="14" vf="0x0E [Attenuation]"/>
 				<fld ty="u32" na="dwSectionSize" va="103" vf="0x67"/>
-				<fld ty="sid" na="ulID" va="609179396" hn="Long"/>
+				<fld ty="sid" na="ulID" va="609179396"/>
 				<obj na="AttenuationInitialValues">
 					<fld ty="u8" na="bIsHeightSpreadEnabled" va="0" vf="0x00"/>
 					<fld ty="u8" na="bIsConeEnabled" va="0" vf="0x00"/>

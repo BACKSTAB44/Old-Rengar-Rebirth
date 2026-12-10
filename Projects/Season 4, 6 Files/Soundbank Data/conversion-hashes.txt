@@ -1,0 +1,4 @@
+0x1C16EBEE = Vorbis Quality 6 Mono
+0xFC772C73 = Vorbis Quality 2 Mono
+0xBB7DFB8F = Vorbis Quality 2 Stereo
+0x062701C9 = Vorbis Quality 6 Stereo

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Base" name="Play_sfx_Rengar_RengarCritAttack_OnHit" eventIndex="0204" eventId="2742388680">
+<SoundEvent skin="Base" name="Play_sfx_Rengar_RengarCritAttack_OnHit" eventIndex="0215" eventId="2742388680">
   <Files>
     <TxtpFiles>
-      <Txtp file="Play_sfx_Rengar_RengarCritAttack_OnHit-0204-event {r}.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarCritAttack_OnHit {r} {d}.txtp"/>
     </TxtpFiles>
     <WemFiles count="4">
-      <Wem file="wems/684366413/8084595.wem" id="8084595"/>
-      <Wem file="wems/684366413/452366629.wem" id="452366629"/>
-      <Wem file="wems/684366413/550693423.wem" id="550693423"/>
-      <Wem file="wems/684366413/761881721.wem" id="761881721"/>
+      <Wem file="wems/684366413/491856174.wem" id="491856174"/>
+      <Wem file="wems/684366413/732783917.wem" id="732783917"/>
+      <Wem file="wems/684366413/795109098.wem" id="795109098"/>
+      <Wem file="wems/684366413/988985877.wem" id="988985877"/>
     </WemFiles>
   </Files>
   <Wwise>
     <ParentFirstHierarchy soundObjects="4" hierarchyObjects="5">
-<HierarchyNode type="CAkRanSeqCntr" index="42" id="684366413" parentId="0">
+<HierarchyNode type="CAkRanSeqCntr" index="56" id="684366413" parentId="0">
   <ObjectData>
-<obj na="CAkRanSeqCntr" ix="42">
+<obj na="CAkRanSeqCntr" ix="56">
 				<fld ty="u8" na="eHircType" va="5" vf="0x05 [Random/Sequence Container]"/>
 				<fld ty="u32" na="dwSectionSize" va="130" vf="0x82"/>
 				<fld ty="sid" na="ulID" va="684366413"/>
@@ -52,7 +52,7 @@
 									</obj>
 									<obj na="AkPropBundle" ix="2">
 										<fld ty="u8" na="pID" va="70" vf="0x46 [AttenuationID]"/>
-										<fld ty="tid" na="pValue" va="133066238" hn="Short"/>
+										<fld ty="tid" na="pValue" va="133066238"/>
 									</obj>
 								</lst>
 							</obj>
@@ -161,9 +161,9 @@
 			</obj>
   </ObjectData>
   <Children>
-<HierarchyNode type="CAkSound" index="38" id="45566792" parentId="684366413" sourceIds="452366629">
-  <ObjectData>
-<obj na="CAkSound" ix="38">
+    <HierarchyNode type="CAkSound" index="52" id="45566792" parentId="684366413">
+      <ObjectData>
+<obj na="CAkSound" ix="52">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="45566792"/>
@@ -175,8 +175,8 @@
 						</fld>
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
-							<fld ty="tid" na="sourceID" va="452366629"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="9378" vf="0x24A2"/>
+							<fld ty="tid" na="sourceID" va="491856174"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="12279" vf="0x2FF7"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -259,11 +259,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="39" id="187757489" parentId="684366413" sourceIds="8084595">
-  <ObjectData>
-<obj na="CAkSound" ix="39">
+      </ObjectData>
+      <MediaReferences><MediaRef id="491856174" path="wems/684366413/491856174.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="53" id="187757489" parentId="684366413">
+      <ObjectData>
+<obj na="CAkSound" ix="53">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="187757489"/>
@@ -275,8 +276,8 @@
 						</fld>
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
-							<fld ty="tid" na="sourceID" va="8084595"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="14270" vf="0x37BE"/>
+							<fld ty="tid" na="sourceID" va="732783917"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18567" vf="0x4887"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -359,11 +360,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="40" id="281742215" parentId="684366413" sourceIds="761881721">
-  <ObjectData>
-<obj na="CAkSound" ix="40">
+      </ObjectData>
+      <MediaReferences><MediaRef id="732783917" path="wems/684366413/732783917.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="54" id="281742215" parentId="684366413">
+      <ObjectData>
+<obj na="CAkSound" ix="54">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="281742215"/>
@@ -375,8 +377,8 @@
 						</fld>
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
-							<fld ty="tid" na="sourceID" va="761881721"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="14382" vf="0x382E"/>
+							<fld ty="tid" na="sourceID" va="795109098"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="18315" vf="0x478B"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -459,11 +461,12 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
-<HierarchyNode type="CAkSound" index="41" id="482479635" parentId="684366413" sourceIds="550693423">
-  <ObjectData>
-<obj na="CAkSound" ix="41">
+      </ObjectData>
+      <MediaReferences><MediaRef id="795109098" path="wems/684366413/795109098.wem"/></MediaReferences>
+    </HierarchyNode>
+    <HierarchyNode type="CAkSound" index="55" id="482479635" parentId="684366413">
+      <ObjectData>
+<obj na="CAkSound" ix="55">
 				<fld ty="u8" na="eHircType" va="2" vf="0x02 [Sound]"/>
 				<fld ty="u32" na="dwSectionSize" va="50" vf="0x32"/>
 				<fld ty="sid" na="ulID" va="482479635"/>
@@ -475,8 +478,8 @@
 						</fld>
 						<fld ty="u8" na="StreamType" va="0" vf="0x00 [Data/bnk]"/>
 						<obj na="AkMediaInformation">
-							<fld ty="tid" na="sourceID" va="550693423"/>
-							<fld ty="u32" na="uInMemoryMediaSize" va="10786" vf="0x2A22"/>
+							<fld ty="tid" na="sourceID" va="988985877"/>
+							<fld ty="u32" na="uInMemoryMediaSize" va="13747" vf="0x35B3"/>
 							<fld ty="u8" na="uSourceBits" va="0" vf="0x00">
 								<fld ty="bit0" na="bIsLanguageSpecific" va="0"/>
 								<fld ty="bit1" na="bPrefetch" va="0"/>
@@ -559,15 +562,16 @@
 					</obj>
 				</obj>
 			</obj>
-  </ObjectData>
-</HierarchyNode>
+      </ObjectData>
+      <MediaReferences><MediaRef id="988985877" path="wems/684366413/988985877.wem"/></MediaReferences>
+    </HierarchyNode>
   </Children>
 </HierarchyNode>
     </ParentFirstHierarchy>
     <EventTrigger>
-      <CAkEvent index="204" id="2742388680" name="Play_sfx_Rengar_RengarCritAttack_OnHit">
-        <ObjectData>
-<obj na="CAkEvent" ix="204">
+      <CAkEvent index="215" id="2742388680" name="Play_sfx_Rengar_RengarCritAttack_OnHit">
+  <ObjectData>
+<obj na="CAkEvent" ix="215">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
 				<fld ty="sid" na="ulID" va="2742388680" hn="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
@@ -580,12 +584,12 @@
 					</lst>
 				</obj>
 			</obj>
-        </ObjectData>
-      </CAkEvent>
+  </ObjectData>
+</CAkEvent>
       <Actions>
-<CAkActionPlay index="203" id="167829917" targetId="684366413">
+<CAkActionPlay index="214" id="167829917" targetId="684366413">
   <ObjectData>
-<obj na="CAkActionPlay" ix="203">
+<obj na="CAkActionPlay" ix="214">
 				<fld ty="u8" na="eHircType" va="3" vf="0x03 [Action]"/>
 				<fld ty="u32" na="dwSectionSize" va="22" vf="0x16"/>
 				<fld ty="sid" na="ulID" va="167829917"/>
@@ -607,7 +611,7 @@
 						<fld ty="u8" na="byBitVector" va="4" vf="0x04">
 							<fld ty="bit0" na="eFadeCurve" va="4" vf="4 [Linear]"/>
 						</fld>
-						<fld ty="tid" na="bankID" va="2389693464" hn="old_sfx_events"/>
+						<fld ty="tid" na="bankID" va="885894030" hn="rengar_base_sfx_events"/>
 						<fld ty="u32" na="bankType" va="0" vf="0x00 [User]"/>
 					</obj>
 				</obj>
@@ -617,39 +621,39 @@
       </Actions>
     </EventTrigger>
     <MediaSourceDefinitions>
-<MediaFile id="8084595" path="wems/684366413/8084595.wem" soundObjectIds="187757489">
+<MediaFile id="491856174" path="wems/684366413/491856174.wem" soundObjectIds="45566792">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="4">
-				<fld ty="sid" na="id" va="8084595" usedby="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-				<fld ty="u32" na="uOffset" va="38592" vf="0x96C0"/>
-				<fld ty="u32" na="uSize" va="14270" vf="0x37BE"/>
+<obj na="MediaHeader" ix="57">
+				<fld ty="sid" na="id" va="491856174" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="1182272" vf="0x120A40"/>
+				<fld ty="u32" na="uSize" va="14286" vf="0x37CE"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="452366629" path="wems/684366413/452366629.wem" soundObjectIds="45566792">
+<MediaFile id="732783917" path="wems/684366413/732783917.wem" soundObjectIds="187757489">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="59">
-				<fld ty="sid" na="id" va="452366629" usedby="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-				<fld ty="u32" na="uOffset" va="743008" vf="0xB5660"/>
-				<fld ty="u32" na="uSize" va="9378" vf="0x24A2"/>
+<obj na="MediaHeader" ix="73">
+				<fld ty="sid" na="id" va="732783917" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="1373088" vf="0x14F3A0"/>
+				<fld ty="u32" na="uSize" va="18786" vf="0x4962"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="550693423" path="wems/684366413/550693423.wem" soundObjectIds="482479635">
+<MediaFile id="795109098" path="wems/684366413/795109098.wem" soundObjectIds="281742215">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="65">
-				<fld ty="sid" na="id" va="550693423" usedby="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-				<fld ty="u32" na="uOffset" va="807984" vf="0xC5430"/>
-				<fld ty="u32" na="uSize" va="10786" vf="0x2A22"/>
+<obj na="MediaHeader" ix="79">
+				<fld ty="sid" na="id" va="795109098" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="1543168" vf="0x178C00"/>
+				<fld ty="u32" na="uSize" va="12070" vf="0x2F26"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="761881721" path="wems/684366413/761881721.wem" soundObjectIds="281742215">
+<MediaFile id="988985877" path="wems/684366413/988985877.wem" soundObjectIds="482479635">
   <MediaHeaderData>
-<obj na="MediaHeader" ix="81">
-				<fld ty="sid" na="id" va="761881721" usedby="Play_sfx_Rengar_RengarCritAttack_OnHit"/>
-				<fld ty="u32" na="uOffset" va="1003792" vf="0xF5110"/>
-				<fld ty="u32" na="uSize" va="14382" vf="0x382E"/>
+<obj na="MediaHeader" ix="102">
+				<fld ty="sid" na="id" va="988985877" usedby="Play_sfx_Rengar_RengarBasicAttack2_OnHit; Play_sfx_Rengar_RengarCritAttack_OnHit"/>
+				<fld ty="u32" na="uOffset" va="2220752" vf="0x21E2D0"/>
+				<fld ty="u32" na="uSize" va="18276" vf="0x4764"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
@@ -660,7 +664,7 @@
 <obj na="CAkAttenuation" ix="0">
 				<fld ty="u8" na="eHircType" va="14" vf="0x0E [Attenuation]"/>
 				<fld ty="u32" na="dwSectionSize" va="67" vf="0x43"/>
-				<fld ty="sid" na="ulID" va="133066238" hn="Short"/>
+				<fld ty="sid" na="ulID" va="133066238"/>
 				<obj na="AttenuationInitialValues">
 					<fld ty="u8" na="bIsHeightSpreadEnabled" va="0" vf="0x00"/>
 					<fld ty="u8" na="bIsConeEnabled" va="0" vf="0x00"/>
