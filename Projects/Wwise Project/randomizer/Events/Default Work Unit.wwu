@@ -36,6 +36,13 @@
 										</Reference>
 									</ReferenceList>
 								</Action>
+								<Action Name="" ID="{FD4387E6-718D-457A-B260-244A02E8E298}" ShortID="1046726104">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_OnHit" ID="{266C2510-1578-4D44-92A4-5CF82B621963}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_sfx_Old_RengarE_OH" ID="{7BA61CDF-885E-4C5F-853A-1A8285963E47}">
@@ -563,6 +570,13 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="Headhunter_EEmp_OnHit" ID="{E78827ED-E035-47F4-9E15-E79215D09FE2}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{51FD311D-317B-45AF-A251-7246F1FA0F73}" ShortID="529495101">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="E_OnHit" ID="{266C2510-1578-4D44-92A4-5CF82B621963}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
