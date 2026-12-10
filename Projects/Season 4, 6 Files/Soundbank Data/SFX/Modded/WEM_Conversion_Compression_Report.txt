@@ -1,23 +1,27 @@
 WEM CONVERSION / COMPRESSION SETTINGS REPORT
 ======================================================
 Scan folder: C:\Users\Win 10\Documents\GitHub\S6-Rengar-Soundbank-Data\SFX\Modded
-WEM files found: 152
-Successfully parsed: 152
+WEM files found: 160
+Successfully parsed: 160
 Parse errors: 0
 
 CODEC DISTRIBUTION
 ------------------------------------------------------
-Wwise custom Vorbis: 152
+Wwise custom Vorbis: 160
 
 COMPRESSION CONFIGURATION GROUPS
 ------------------------------------------------------
-[1] 135 file(s) — audio-payload avg range 77.357–138.519 kbps; seek-window min/max span 53.650–144.757 kbps
+[1] 143 file(s) — audio-payload avg range 77.357–138.519 kbps; seek-window min/max span 53.650–144.757 kbps
     Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
     - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem
     - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem
     - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem
     - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem
     - Skins/Base/Play_sfx_Old_RengarE_OML/wems/529024126.wem
+    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/348165191.wem
+    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/378530708.wem
+    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/480788489.wem
+    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/512393751.wem
     - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/126200230.wem
     - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/134591802.wem
     - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/245970227.wem
@@ -148,6 +152,10 @@ COMPRESSION CONFIGURATION GROUPS
     - Skins/Base/Play_sfx_Rengar_RengarWEmp_OnCast/wems/862572970/199448525.wem
     - Skins/Base/Play_sfx_Rengar_RengarWEmp_OnCast/wems/862572970/390969.wem
     - Skins/Base/Play_sfx_Rengar_Taunt3D_buffactivate/wems/72205692.wem
+    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/348165191.wem
+    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/378530708.wem
+    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/480788489.wem
+    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/512393751.wem
 [2] 11 file(s) — audio-payload avg range 45.253–70.000 kbps; seek-window min/max span 0.345–78.927 kbps
     Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0xFC772C73
     - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/13442858.wem
@@ -438,6 +446,214 @@ Skins/Base/Play_sfx_Old_RengarE_OML/wems/529024126.wem
     Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
   Raw Vorbis block: 35 D3 00 00 DD 00 00 00 21 33 00 00 00 00 8B 03 04 00 00 00 E1 00 00 00 06 01 8B 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 35 D3 00 00 DD 00 00 00 21 33 00 00 00 00 8B 03 04 00 00 00 E1 00 00 00 06 01 8B 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/348165191.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 42635 / 0.96678 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 108.448 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 108.451 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 104.934 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 106.622 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 102.998 / 102.998 / 102.998 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 102.998 / 102.998 / 102.998 kbps
+  Final partial tail: 112.004 kbps over 0.207778 s (9163 frames)
+  Seek-window rates (kbps): 102.998
+  WEM packet-length prefixes removed per full window: 69
+  Seek-window durations (s): 0.759002
+  Data / seek table / setup packet: 13110 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 33472
+  Seek-table byte offsets: 10131
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 33472 / 42635
+  Seek-table frame overrun / last-granule match: -9163 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 2975 / 33 / 2909
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 102 / True
+  Audio packet size min/avg/max: 37 / 124.324 / 283 bytes
+  Total audio packet payload: 12681 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 13106
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 309
+  Maximum packet: 283 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/378530708.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 48535 / 1.100567 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 102.128 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 102.129 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 99.113 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 100.523 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 101.548 / 101.548 / 101.548 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 101.548 / 101.548 / 101.548 kbps
+  Final partial tail: 93.959 kbps over 0.353175 s (15575 frames)
+  Seek-window rates (kbps): 101.548
+  WEM packet-length prefixes removed per full window: 65
+  Seek-window durations (s): 0.747392
+  Data / seek table / setup packet: 14054 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 32960
+  Seek-table byte offsets: 9838
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 32960 / 48535
+  Seek-table frame overrun / last-granule match: -15575 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 4212 / 32 / 4148
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 97 / True
+  Audio packet size min/avg/max: 1 / 140.567 / 296 bytes
+  Total audio packet payload: 13635 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 14050
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 937
+  Maximum packet: 296 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/480788489.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 42290 / 0.958957 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 103.096 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 103.104 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 99.975 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 101.26 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 96.13 / 96.13 / 96.13 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 96.13 / 96.13 / 96.13 kbps
+  Final partial tail: 113.323 kbps over 0.214467 s (9458 frames)
+  Seek-window rates (kbps): 96.130
+  WEM packet-length prefixes removed per full window: 50
+  Seek-window durations (s): 0.744490
+  Data / seek table / setup packet: 12363 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 32832
+  Seek-table byte offsets: 9267
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 32832 / 42290
+  Seek-table frame overrun / last-granule match: -9458 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 3092 / 27 / 3038
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 77 / True
+  Audio packet size min/avg/max: 45 / 155.636 / 278 bytes
+  Total audio packet payload: 11984 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 12359
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 142
+  Maximum packet: 278 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/512393751.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 40655 / 0.921882 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 117.464 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 117.464 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 113.533 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 115.546 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 112.609 / 112.609 / 112.609 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 112.609 / 112.609 / 112.609 kbps
+  Final partial tail: 117.745 kbps over 0.165782 s (7311 frames)
+  Seek-window rates (kbps): 112.609
+  WEM packet-length prefixes removed per full window: 89
+  Seek-window durations (s): 0.756100
+  Data / seek table / setup packet: 13540 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 33344
+  Seek-table byte offsets: 11042
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 33344 / 40655
+  Seek-table frame overrun / last-granule match: -7311 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 2494 / 27 / 2440
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 116 / True
+  Audio packet size min/avg/max: 39 / 112.784 / 294 bytes
+  Total audio packet payload: 13083 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 13536
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 497
+  Maximum packet: 294 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
 Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/126200230.wem
   Status: OK
@@ -7458,6 +7674,214 @@ Skins/Base/Play_sfx_Rengar_Taunt3D_buffactivate/wems/72205692.wem
     Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
   Raw Vorbis block: BB 38 03 00 DD 00 00 00 1E D7 00 00 00 00 85 00 18 00 00 00 F5 00 00 00 33 01 85 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 BB 38 03 00 DD 00 00 00 1E D7 00 00 00 00 85 00 18 00 00 00 F5 00 00 00 33 01 85 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/348165191.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 42635 / 0.96678 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 108.448 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 108.451 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 104.934 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 106.622 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 102.998 / 102.998 / 102.998 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 102.998 / 102.998 / 102.998 kbps
+  Final partial tail: 112.004 kbps over 0.207778 s (9163 frames)
+  Seek-window rates (kbps): 102.998
+  WEM packet-length prefixes removed per full window: 69
+  Seek-window durations (s): 0.759002
+  Data / seek table / setup packet: 13110 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 33472
+  Seek-table byte offsets: 10131
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 33472 / 42635
+  Seek-table frame overrun / last-granule match: -9163 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 2975 / 33 / 2909
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 102 / True
+  Audio packet size min/avg/max: 37 / 124.324 / 283 bytes
+  Total audio packet payload: 12681 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 13106
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 309
+  Maximum packet: 283 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/378530708.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 48535 / 1.100567 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 102.128 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 102.129 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 99.113 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 100.523 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 101.548 / 101.548 / 101.548 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 101.548 / 101.548 / 101.548 kbps
+  Final partial tail: 93.959 kbps over 0.353175 s (15575 frames)
+  Seek-window rates (kbps): 101.548
+  WEM packet-length prefixes removed per full window: 65
+  Seek-window durations (s): 0.747392
+  Data / seek table / setup packet: 14054 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 32960
+  Seek-table byte offsets: 9838
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 32960 / 48535
+  Seek-table frame overrun / last-granule match: -15575 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 4212 / 32 / 4148
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 97 / True
+  Audio packet size min/avg/max: 1 / 140.567 / 296 bytes
+  Total audio packet payload: 13635 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 14050
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 937
+  Maximum packet: 296 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/480788489.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 42290 / 0.958957 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 103.096 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 103.104 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 99.975 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 101.26 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 96.13 / 96.13 / 96.13 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 96.13 / 96.13 / 96.13 kbps
+  Final partial tail: 113.323 kbps over 0.214467 s (9458 frames)
+  Seek-window rates (kbps): 96.130
+  WEM packet-length prefixes removed per full window: 50
+  Seek-window durations (s): 0.744490
+  Data / seek table / setup packet: 12363 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 32832
+  Seek-table byte offsets: 9267
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 32832 / 42290
+  Seek-table frame overrun / last-granule match: -9458 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 3092 / 27 / 3038
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 77 / True
+  Audio packet size min/avg/max: 45 / 155.636 / 278 bytes
+  Total audio packet payload: 11984 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 12359
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 142
+  Maximum packet: 278 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+
+Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/512393751.wem
+  Status: OK
+  Codec: Wwise custom Vorbis (0xFFFF)
+  Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
+  Vorbis quality Q: Not stored in WEM header
+  Wwise Vorbis family: Wwise Vorbis v62 (fmt extra 0x30)
+  Channels/layout: 1 / Mono (1 channel)
+  Sample rate: 44100 Hz
+  Block align / bits per sample: 0 / 0
+  Decoded samples / duration: 40655 / 0.921882 s
+  WEM header average byte-rate (includes setup/framing; not the encoder target): 117.464 kbps
+  Measured packaged WEM media average (includes setup + packet framing): 117.464 kbps
+  Measured pure Vorbis payload average (compare with configured kbps target): 113.533 kbps
+  Configured average target (per channel / total): N/A / N/A kbps
+  Measured payload minus configured target: N/A kbps (N/A%)
+  Configured bitrate targets avg/min/max (external profile; per channel): N/A / N/A / N/A kbps
+  Packetized audio average (includes 2-byte packet lengths): 115.546 kbps
+  Seek windows counted: 1
+  Pure Vorbis payload in full seek windows — measured min / weighted avg / max (not encoder targets): 112.609 / 112.609 / 112.609 kbps
+  Seek-window average basis: Pure Vorbis packet payload; packet offsets rebased to the post-seek-table data region; packet-length prefixes and the initial setup packet removed; full seek-table intervals only; trailing bytes reported separately
+  Partial tail excluded from min/max: True
+  Full seek-window count: 1
+  Full seek-window min / weighted avg / max: 112.609 / 112.609 / 112.609 kbps
+  Final partial tail: 117.745 kbps over 0.165782 s (7311 frames)
+  Seek-window rates (kbps): 112.609
+  WEM packet-length prefixes removed per full window: 89
+  Seek-window durations (s): 0.756100
+  Data / seek table / setup packet: 13540 / 4 / 219 bytes
+  Seek-table entries: 1
+  Seek-table frame intervals: 33344
+  Seek-table byte offsets: 11042
+  Seek-table granularity (inferred): N/A samples
+  Seek-table total frames / decoded samples: 33344 / 40655
+  Seek-table frame overrun / last-granule match: -7311 / N/A
+  Bytes after final seek offset / packet prefixes / payload bytes: 2494 / 27 / 2440
+  Filename marker chunk present / label: False / N/A
+  Audio packets / parse complete: 116 / True
+  Audio packet size min/avg/max: 39 / 112.784 / 294 bytes
+  Total audio packet payload: 13083 bytes
+  Vorbis packet offsets (start + 2 / audio end after seek): 221 / 13536
+  Vorbis block sizes: 256 / 2048 samples
+  Loop extra samples (start/end): 0 / 497
+  Maximum packet: 294 bytes
+  Codebook hash (FNV-1): 0x1C16EBEE
+  Decoder allocation x86/x64: 20128 / 20608 bytes
+  Compression signature: Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
+
+  Wwise authoring settings: no matching conversion-settings.json profile.
+    Dither, DC offset, resampling quality, encoder mode and bitrate targets are not stored in the WEM itself.
+  Raw Vorbis block: CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
+  Raw fmt extension: 00 00 04 00 00 00 CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
 Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/13442858.wem
   Status: OK
