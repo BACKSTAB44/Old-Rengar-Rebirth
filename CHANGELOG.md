@@ -80,7 +80,7 @@
 **- R** SFX timings and behavior adjusted to fully mimic Season 6.  
 **-** Kha'Zix Interaction VO changed to the old behavior.  
 **-** Restored VO line for winning "*The Hunt is On!*".  
-**- Every other sound:** higher quality + minor adjustments to match Season 6.
+**- All sounds:** Reverted to their S6 encoding settings.
 
 **- MISCELLANEOUS -**
 
