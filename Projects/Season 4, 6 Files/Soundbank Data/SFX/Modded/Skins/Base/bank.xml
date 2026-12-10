@@ -18162,15 +18162,6 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="u8" na="idExt_4" va="0" vf="0x00">
 						<fld ty="bit0" na="bIsBus" va="0"/>
 					</fld>
-					<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
-						<fld ty="u8" na="cProps" va="1"/>
-						<lst na="pProps" co="1">
-							<obj na="AkPropBundle" ix="0">
-								<fld ty="u8" na="pID" va="15" vf="0x0F [DelayTime]"/>
-								<fld ty="uni" na="pValue" va="10"/>
-							</obj>
-						</lst>
-					</obj>
 					<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
 						<fld ty="u8" na="cProps" va="0"/>
 						<lst na="pProps" co="0"/>

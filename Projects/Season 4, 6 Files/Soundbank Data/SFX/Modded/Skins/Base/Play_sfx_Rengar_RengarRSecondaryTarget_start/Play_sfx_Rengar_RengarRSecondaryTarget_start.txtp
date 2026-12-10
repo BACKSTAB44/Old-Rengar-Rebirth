@@ -13,7 +13,6 @@
 #   - hashname: Play_sfx_Rengar_RengarRSecondaryTarget_start
 #
 #     CAkActionPlay[162] 542097552
-#     * [DelayTime]: 10
 #
 #       CAkRanSeqCntr[21] 361679583
 #       * sLoopCount: 1

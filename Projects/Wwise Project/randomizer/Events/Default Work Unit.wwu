@@ -501,9 +501,6 @@
 									</ReferenceList>
 								</Action>
 								<Action Name="" ID="{A2ED2BB9-88DD-4557-AA85-9179B215D7A1}" ShortID="542097552">
-									<PropertyList>
-										<Property Name="Delay" Type="Real64" Value="0.01"/>
-									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="R_Warning" ID="{F21BF774-3B37-46D9-87D6-146E22C0F2AB}" WorkUnitID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}"/>
