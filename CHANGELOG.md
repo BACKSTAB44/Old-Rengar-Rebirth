@@ -28,6 +28,7 @@
 >**-** Increased visibility of **Leap** and **W** VFX on low settings, matching S6.  
 **- Leap** range indicator reverted back to the old one for Night Hunter skin.  
 **- Leap** range no longer disappears at screen's edge.  
+**- Leap** range now disappears gradually rather than instantly, matching S6.  
 **- Q** on-hit visuals' positioning adjusted.  
 **- Q** Trails VFX size reduced to the old one.  
 **- Q** Trails VFX timing adjusted to match Season 6 behavior.  
