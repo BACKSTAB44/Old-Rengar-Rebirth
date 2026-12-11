@@ -130,7 +130,20 @@ entries: map[hash,embed] = {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_laugh.anm"
                 }
             }
-            "Run" = AtomicClipData {
+            "Run" = ConditionBoolClipData {
+                Updater: pointer = LogicDriverBoolParametricUpdater {
+                    driver: pointer = IsAnimationPlayingDynamicMaterialBoolDriver {
+                        mAnimationNames: list[hash] = {
+                            "Spell5_BASE"
+                            "Spell5_Null"
+                        }
+                    }
+                }
+                mChangeAnimationMidPlay: bool = true
+                mTrueConditionClipName: hash = "Run_Leap"
+                mFalseConditionClipName: hash = "Run_NoLeap"
+            }
+            "Run_Leap" = AtomicClipData {
                 mFlags: u32 = 2
                 mTrackDataName: hash = "Default"
                 mEventDataMap: map[hash,pointer] = {
@@ -138,6 +151,13 @@ entries: map[hash,embed] = {
                         mStopAnimationName: hash = "Spell3_Idle"
                     }
                 }
+                mAnimationResourceData: embed = AnimationResourceData {
+                    mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_run1.anm"
+                }
+            }
+            "Run_NoLeap" = AtomicClipData {
+                mFlags: u32 = 2
+                mTrackDataName: hash = "Default"
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_run1.anm"
                 }
@@ -462,7 +482,20 @@ entries: map[hash,embed] = {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_joke.anm"
                 }
             }
-            "Run1_Fast" = AtomicClipData {
+            "Run1_Fast" = ConditionBoolClipData {
+                Updater: pointer = LogicDriverBoolParametricUpdater {
+                    driver: pointer = IsAnimationPlayingDynamicMaterialBoolDriver {
+                        mAnimationNames: list[hash] = {
+                            "Spell5_BASE"
+                            "Spell5_Null"
+                        }
+                    }
+                }
+                mChangeAnimationMidPlay: bool = true
+                mTrueConditionClipName: hash = "Run1_Fast_Leap"
+                mFalseConditionClipName: hash = "Run1_Fast_NoLeap"
+            }
+            "Run1_Fast_Leap" = AtomicClipData {
                 mFlags: u32 = 2
                 mTrackDataName: hash = "Default"
                 mEventDataMap: map[hash,pointer] = {
@@ -470,6 +503,13 @@ entries: map[hash,embed] = {
                         mStopAnimationName: hash = "Spell3_Idle"
                     }
                 }
+                mAnimationResourceData: embed = AnimationResourceData {
+                    mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_run1_fast.anm"
+                }
+            }
+            "Run1_Fast_NoLeap" = AtomicClipData {
+                mFlags: u32 = 2
+                mTrackDataName: hash = "Default"
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_run1_fast.anm"
                 }
@@ -816,6 +856,12 @@ entries: map[hash,embed] = {
             3084207952482581837 = TimeBlendData { # "Run" To "death"
                 mTime: f32 = 0
             }
+            1141895523572694349 = TimeBlendData { # "Run_Leap" To "death"
+                mTime: f32 = 0
+            }
+            15862765127383694669 = TimeBlendData { # "Run_NoLeap" To "death"
+                mTime: f32 = 0
+            }
             6427569503968214349 = TimeBlendData { # "Run2" To "death"
                 mTime: f32 = 0
             }
@@ -871,6 +917,12 @@ entries: map[hash,embed] = {
                 mTime: f32 = 0
             }
             3405941504494583117 = TimeBlendData { # "Run1_Fast" To "death"
+                mTime: f32 = 0
+            }
+            2192249352270429517 = TimeBlendData { # "Run1_Fast_Leap" To "death"
+                mTime: f32 = 0
+            }
+            8119804365397081421 = TimeBlendData { # "Run1_Fast_NoLeap" To "death"
                 mTime: f32 = 0
             }
         }

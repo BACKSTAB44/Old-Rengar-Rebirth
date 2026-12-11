@@ -18,6 +18,12 @@ de679345 MinimalMesh
 aee514c0 Rengar_Q_Cas2
 310560be Rengar_Q_Tar_Visuals
 15eeddc2 Rengar_R_LeapMat
+1e6c6f2b Run1_Fast_Leap
+70af570c Run1_Fast_NoLeap
+d67083a0 Run1_Fast_PAR
+251f1ed6 Run1_Fast_PAR2
+0fd8d3ed Run_Leap
+dc23dcd6 Run_NoLeap
 28dbb205 Spell3_Check
 7003f9c9 Spell3_Midair
 a6761ffc Spell5_BASE
