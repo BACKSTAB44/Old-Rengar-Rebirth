@@ -2130,24 +2130,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 							<fld ty="bit4" na="bEnableMidiNoteTracking" va="0"/>
 							<fld ty="bit5" na="bIsMidiBreakLoopOnNoteOff" va="0"/>
 						</fld>
-						<obj na="NodeInitialParams">
-							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
-								<fld ty="u8" na="cProps" va="3"/>
-								<lst na="pProps" co="3">
-									<obj na="AkPropBundle" ix="0">
-										<fld ty="u8" na="pID" va="6" vf="0x06 [MakeUpGain]"/>
-										<fld ty="uni" na="pValue" va="-7.0"/>
-									</obj>
-									<obj na="AkPropBundle" ix="1">
-										<fld ty="u8" na="pID" va="7" vf="0x07 [Priority]"/>
-										<fld ty="uni" na="pValue" va="60.0"/>
-									</obj>
-									<obj na="AkPropBundle" ix="2">
-										<fld ty="u8" na="pID" va="70" vf="0x46 [AttenuationID]"/>
-										<fld ty="tid" na="pValue" va="609179396"/>
-									</obj>
-								</lst>
-							</obj>
+						<obj na="NodeInitialParams">							<obj na="AkPropBundle&lt;AkPropValue,unsigned char&gt;">								<fld ty="u8" na="cProps" va="3"/>								<lst na="pProps" co="3">									<obj na="AkPropBundle" ix="0">										<fld ty="u8" na="pID" va="6" vf="0x06 [MakeUpGain]"/>										<fld ty="uni" na="pValue" va="-7.0"/>									</obj>									<obj na="AkPropBundle" ix="1">										<fld ty="u8" na="pID" va="3" vf="0x03 [LPF]"/>										<fld ty="uni" na="pValue" va="30.0"/>									</obj>									<obj na="AkPropBundle" ix="1">										<fld ty="u8" na="pID" va="7" vf="0x07 [Priority]"/>										<fld ty="uni" na="pValue" va="60.0"/>									</obj>									<obj na="AkPropBundle" ix="2">										<fld ty="u8" na="pID" va="70" vf="0x46 [AttenuationID]"/>										<fld ty="tid" na="pValue" va="609179396"/>									</obj>								</lst>							</obj>
 							<obj na="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
 								<fld ty="u8" na="cProps" va="0"/>
 								<lst na="pProps" co="0"/>

@@ -44,6 +44,10 @@
 										<fld ty="uni" na="pValue" va="-7.0"/>
 									</obj>
 									<obj na="AkPropBundle" ix="1">
+										<fld ty="u8" na="pID" va="3" vf="0x03 [LPF]"/>
+										<fld ty="uni" na="pValue" va="30.0"/>
+									</obj>
+									<obj na="AkPropBundle" ix="1">
 										<fld ty="u8" na="pID" va="7" vf="0x07 [Priority]"/>
 										<fld ty="uni" na="pValue" va="60.0"/>
 									</obj>
