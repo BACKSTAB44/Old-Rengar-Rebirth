@@ -2284,7 +2284,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 0.3
                 }
                 lifetime: option[f32] = {
-                    0.18
+                    1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Slash"
@@ -2376,7 +2376,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 0.3
                 }
                 lifetime: option[f32] = {
-                    0.18
+                    1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "SlashAdd"
@@ -2470,7 +2470,7 @@ entries: map[hash,embed] = {
                     10.3
                 }
                 lifetime: option[f32] = {
-                    0.15
+                    1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Slash_Dark"
