@@ -3233,7 +3233,6 @@ entries: map[hash,embed] = {
     "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin01_Q_Cas2" = VfxSystemDefinitionData {
         complexEmitterDefinitionData: list[pointer] = {
             VfxEmitterDefinitionData {
-                timeBeforeFirstEmission: f32 = 0.025
                 rate: embed = ValueFloat {
                     constantValue: f32 = 3
                 }
@@ -3241,12 +3240,12 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 0.3
                 }
                 lifetime: option[f32] = {
-                    0.1
+                    1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Slash_Hunter"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 20, 220 }
+                    constantValue: vec3 = { 0, 100, 80 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
@@ -3325,7 +3324,6 @@ entries: map[hash,embed] = {
                 }
             }
             VfxEmitterDefinitionData {
-                timeBeforeFirstEmission: f32 = 0.025
                 rate: embed = ValueFloat {
                     constantValue: f32 = 3
                 }
@@ -3333,12 +3331,12 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 0.3
                 }
                 lifetime: option[f32] = {
-                    0.1
+                    1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "SlashAdd_Hunter"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 20, 220 }
+                    constantValue: vec3 = { 0, 100, 80 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
