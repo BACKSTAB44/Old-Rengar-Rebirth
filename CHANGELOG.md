@@ -74,7 +74,7 @@
 **- E** SFX reverted back to the old ones.  
 **- E** SFX variations restored.  
 **- R** Ambient SFX reverted back to the old one on all skins (Base, HH, NH, SSW).  
-**- R** Activation SFX reverted back to the old one on Base/NH/SSW skins.  
+**- R** Activation SFX reverted back to the old one on all skins.  
 **- R** Deactivation SFX removed for Headhunter skin, as old Headhunter didn't have it.  
 **- R** Heartbeats SFX no longer stops after casting Q on Base/NH/SSW skins.  
 **- R** Warning SFX reverted to the old one.  
