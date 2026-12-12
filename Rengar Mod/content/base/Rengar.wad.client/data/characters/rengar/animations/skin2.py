@@ -254,44 +254,19 @@ entries: map[hash,embed] = {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_spell3.anm"
                 }
             }
-            "Spell5" = ConditionBoolClipData {
-                Updater: pointer = LogicDriverBoolParametricUpdater {
-                    driver: pointer = OneTrueMaterialDriver {
-                        mDrivers: list[pointer] = {
-                            HasBuffDynamicMaterialBoolDriver {
-                                Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
-                            }
-                            HasBuffDynamicMaterialBoolDriver {
-                                mScriptName: string = "RengarR"
-                            }
-                        }
-                    }
-                }
-                mTrueConditionClipName: hash = "Spell5_Ult"
-                mFalseConditionClipName: hash = "Spell5_Bush"
-            }
-            "Spell5_Bush" = ParallelClipData {
+            "Spell5" = ParallelClipData {
                 mClipNameList: list[hash] = {
-                    "Spell5_Null"
                     "Spell5_BASE"
-                }
-            }
-            "Spell5_Ult" = ParallelClipData {
-                mClipNameList: list[hash] = {
                     "Spell5_Null"
-                    "Spell5_BASE"
-                    "Body_Visibility"
                 }
             }
             "Spell5_BASE" = AtomicClipData {
-                mFlags: u32 = 1
                 mTrackDataName: hash = "Actions"
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_dash1.anm"
                 }
             }
             "Spell5_Null" = AtomicClipData {
-                mFlags: u32 = 1
                 mMaskDataName: hash = "empty"
                 mTrackDataName: hash = "Null"
                 mEventDataMap: map[hash,pointer] = {
@@ -306,14 +281,6 @@ entries: map[hash,embed] = {
                 }
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_dash1.anm"
-                }
-            }
-            "Body_Visibility" = AtomicClipData {
-                mFlags: u32 = 4
-                mMaskDataName: hash = "empty"
-                mTrackDataName: hash = "BodyVisibility"
-                mAnimationResourceData: embed = AnimationResourceData {
-                    mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_laugh.anm"
                 }
             }
             "Attack4" = ParallelClipData {
@@ -789,7 +756,7 @@ entries: map[hash,embed] = {
                 }
             }
             "Idle_Var01" = AtomicClipData {
-                mTrackDataName: hash = "BodyVisibility"
+                mTrackDataName: hash = "Stop"
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_idle1.anm"
                 }
@@ -1302,11 +1269,8 @@ entries: map[hash,embed] = {
             "Stop" = TrackData {
                 mPriority: u8 = 8
             }
-            "BodyVisibility" = TrackData {
-                mPriority: u8 = 9
-            }
             "Loop" = TrackData {
-                mPriority: u8 = 10
+                mPriority: u8 = 9
             }
         }
         mBlendDataTable: map[u64,pointer] = {

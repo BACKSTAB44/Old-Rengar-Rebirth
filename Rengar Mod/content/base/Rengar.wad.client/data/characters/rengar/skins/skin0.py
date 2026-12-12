@@ -154,13 +154,33 @@ entries: map[hash,embed] = {
             PersistentEffectConditionData {
                 OwnerCondition: pointer = AllTrueMaterialDriver {
                     mDrivers: list[pointer] = {
-                        IsAnimationPlayingDynamicMaterialBoolDriver {
-                            mAnimationNames: list[hash] = {
-                                "Body_Visibility"
-                            }
-                        }
                         NotMaterialDriver {
                             mDriver: pointer = IsInGrassDynamicMaterialBoolDriver {}
+                        }
+                        DelayedBoolMaterialDriver {
+                            mBoolDriver: pointer = OneTrueMaterialDriver {
+                                mDrivers: list[pointer] = {
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        mScriptName: string = "RengarR"
+                                    }
+                                }
+                            }
+                            mDelayOff: f32 = 1
+                        }
+                        NotMaterialDriver {
+                            mDriver: pointer = OneTrueMaterialDriver {
+                                mDrivers: list[pointer] = {
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        mScriptName: string = "RengarR"
+                                    }
+                                }
+                            }
                         }
                     }
                 }

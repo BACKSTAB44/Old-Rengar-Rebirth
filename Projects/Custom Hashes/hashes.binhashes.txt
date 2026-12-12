@@ -27,7 +27,5 @@ dc23dcd6 Run_NoLeap
 28dbb205 Spell3_Check
 7003f9c9 Spell3_Midair
 a6761ffc Spell5_BASE
-157cf337 Spell5_Bush
 9b7f1920 Spell5_Null
-639229fc Spell5_Ult
 920d4b24 Tiamat_Logic_On
