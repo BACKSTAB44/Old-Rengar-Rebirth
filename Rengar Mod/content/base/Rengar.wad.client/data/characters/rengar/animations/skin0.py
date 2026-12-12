@@ -318,38 +318,32 @@ entries: map[hash,embed] = {
             }
             "Attack1" = ConditionBoolClipData {
                 Updater: pointer = LogicDriverBoolParametricUpdater {
-                    driver: pointer = IsAttackingBoolDriver {}
-                }
-                mTrueConditionClipName: hash = "Attack1_BASE"
-                mFalseConditionClipName: hash = "Tiamat_Override"
-            }
-            "Tiamat_Override" = ConditionBoolClipData {
-                Updater: pointer = LogicDriverBoolParametricUpdater {
-                    driver: pointer = OneTrueMaterialDriver {
+                    driver: pointer = AllTrueMaterialDriver {
                         mDrivers: list[pointer] = {
-                            HasBuffDynamicMaterialBoolDriver {
-                                Spell: hash = "Characters/Rengar/Spells/RengarQAbility/RengarQ"
+                            NotMaterialDriver {
+                                mDriver: pointer = IsAttackingBoolDriver {}
                             }
-                            HasBuffDynamicMaterialBoolDriver {
-                                Spell: hash = "Characters/Rengar/Spells/RengarQAbility/RengarQEmp"
+                            OneTrueMaterialDriver {
+                                mDrivers: list[pointer] = {
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        Spell: hash = "Characters/Rengar/Spells/RengarQAbility/RengarQ"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        Spell: hash = "Characters/Rengar/Spells/RengarQAbility/RengarQEmp"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        mScriptName: string = "RengarQ"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        mScriptName: string = "RengarQEmp"
+                                    }
+                                    IsAnimationPlayingDynamicMaterialBoolDriver {
+                                        mAnimationNames: list[hash] = {
+                                            "Tiamat_Logic_On"
+                                        }
+                                    }
+                                }
                             }
-                            HasBuffDynamicMaterialBoolDriver {
-                                mScriptName: string = "RengarQ"
-                            }
-                            HasBuffDynamicMaterialBoolDriver {
-                                mScriptName: string = "RengarQEmp"
-                            }
-                        }
-                    }
-                }
-                mTrueConditionClipName: hash = "Attack4"
-                mFalseConditionClipName: hash = "Tiamat_StateCheck"
-            }
-            "Tiamat_StateCheck" = ConditionBoolClipData {
-                Updater: pointer = LogicDriverBoolParametricUpdater {
-                    driver: pointer = IsAnimationPlayingDynamicMaterialBoolDriver {
-                        mAnimationNames: list[hash] = {
-                            "Tiamat_Logic_On"
                         }
                     }
                 }

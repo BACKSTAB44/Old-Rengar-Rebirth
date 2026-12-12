@@ -31,5 +31,3 @@ a6761ffc Spell5_BASE
 9b7f1920 Spell5_Null
 639229fc Spell5_Ult
 920d4b24 Tiamat_Logic_On
-c41f5d2e Tiamat_Override
-097e5975 Tiamat_StateCheck
