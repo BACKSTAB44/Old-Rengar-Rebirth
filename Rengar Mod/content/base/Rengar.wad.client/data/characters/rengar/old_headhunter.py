@@ -3241,7 +3241,7 @@ entries: map[hash,embed] = {
                 isSingleParticle: flag = true
                 emitterName: string = "Slash_Hunter"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 100, 80 }
+                    constantValue: vec3 = { 0, 20, 220 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
@@ -3332,7 +3332,7 @@ entries: map[hash,embed] = {
                 isSingleParticle: flag = true
                 emitterName: string = "SlashAdd_Hunter"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 100, 80 }
+                    constantValue: vec3 = { 0, 20, 220 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
