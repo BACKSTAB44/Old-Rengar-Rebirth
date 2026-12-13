@@ -987,7 +987,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			</obj>
 			<obj na="CAkAttenuation" ix="1">
 				<fld ty="u8" na="eHircType" va="14" vf="0x0E [Attenuation]"/>
-				<fld ty="u32" na="dwSectionSize" va="103" vf="0x67"/>
+				<fld ty="u32" na="dwSectionSize" va="94" vf="0x5E"/>
 				<fld ty="sid" na="ulID" va="609179396"/>
 				<obj na="AttenuationInitialValues">
 					<fld ty="u8" na="bIsHeightSpreadEnabled" va="0" vf="0x00"/>
@@ -997,7 +997,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="s8" na="curveToUse[2]" va="0"/>
 					<fld ty="s8" na="curveToUse[3]" va="-1"/>
 					<fld ty="s8" na="curveToUse[4]" va="-1"/>
-					<fld ty="s8" na="curveToUse[5]" va="-1"/>
+					<fld ty="s8" na="curveToUse[5]" va="1"/>
 					<fld ty="s8" na="curveToUse[6]" va="-1"/>
 					<fld ty="s8" na="curveToUse[7]" va="-2"/>
 					<fld ty="s8" na="curveToUse[8]" va="-2"/>
@@ -1011,40 +1011,41 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="s8" na="curveToUse[16]" va="-2"/>
 					<fld ty="s8" na="curveToUse[17]" va="-2"/>
 					<fld ty="s8" na="curveToUse[18]" va="-2"/>
-					<fld ty="u8" na="NumCurves" va="1" vf="0x01"/>
-					<lst na="curves" co="1">
+					<fld ty="u8" na="NumCurves" va="2" vf="0x02"/>
+					<lst na="curves" co="2">
 						<obj na="CAkConversionTable" ix="0">
 							<fld ty="u8" na="eScaling" va="2" vf="0x02 [dB]"/>
-							<fld ty="u16" na="ulSize" va="6"/>
-							<lst na="pRTPCMgr" co="6">
+							<fld ty="u16" na="ulSize" va="3"/>
+							<lst na="pRTPCMgr" co="3">
 								<obj na="AkRTPCGraphPoint" ix="0">
 									<fld ty="f32" na="From" va="0.0"/>
 									<fld ty="f32" na="To" va="0.0"/>
 									<fld ty="u32" na="Interp" va="9" vf="0x09 [Constant]"/>
 								</obj>
 								<obj na="AkRTPCGraphPoint" ix="1">
-									<fld ty="f32" na="From" va="1750.0"/>
+									<fld ty="f32" na="From" va="1472.5142822265625"/>
 									<fld ty="f32" na="To" va="0.0"/>
-									<fld ty="u32" na="Interp" va="2" vf="0x02 [Log1]"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
 								</obj>
 								<obj na="AkRTPCGraphPoint" ix="2">
-									<fld ty="f32" na="From" va="2000.0"/>
-									<fld ty="f32" na="To" va="-0.7488113641738892"/>
-									<fld ty="u32" na="Interp" va="2" vf="0x02 [Log1]"/>
-								</obj>
-								<obj na="AkRTPCGraphPoint" ix="3">
-									<fld ty="f32" na="From" va="2300.0"/>
-									<fld ty="f32" na="To" va="-0.93690425157547"/>
-									<fld ty="u32" na="Interp" va="2" vf="0x02 [Log1]"/>
-								</obj>
-								<obj na="AkRTPCGraphPoint" ix="4">
-									<fld ty="f32" na="From" va="2750.0"/>
+									<fld ty="f32" na="From" va="2412.0"/>
 									<fld ty="f32" na="To" va="-1.0"/>
-									<fld ty="u32" na="Interp" va="9" vf="0x09 [Constant]"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
 								</obj>
-								<obj na="AkRTPCGraphPoint" ix="5">
-									<fld ty="f32" na="From" va="3000.0"/>
-									<fld ty="f32" na="To" va="-1.0"/>
+							</lst>
+						</obj>
+						<obj na="CAkConversionTable" ix="1">
+							<fld ty="u8" na="eScaling" va="0" vf="0x00 [None]"/>
+							<fld ty="u16" na="ulSize" va="2"/>
+							<lst na="pRTPCMgr" co="2">
+								<obj na="AkRTPCGraphPoint" ix="0">
+									<fld ty="f32" na="From" va="0.0"/>
+									<fld ty="f32" na="To" va="100.0"/>
+									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
+								</obj>
+								<obj na="AkRTPCGraphPoint" ix="1">
+									<fld ty="f32" na="From" va="2412.0"/>
+									<fld ty="f32" na="To" va="0.0"/>
 									<fld ty="u32" na="Interp" va="4" vf="0x04 [Linear]"/>
 								</obj>
 							</lst>
