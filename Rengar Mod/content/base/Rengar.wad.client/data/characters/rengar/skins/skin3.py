@@ -121,7 +121,18 @@ entries: map[hash,embed] = {
                 OwnerCondition: pointer = AllTrueMaterialDriver {
                     mDrivers: list[pointer] = {
                         NotMaterialDriver {
-                            mDriver: pointer = IsInGrassDynamicMaterialBoolDriver {}
+                            mDriver: pointer = OneTrueMaterialDriver {
+                                mDrivers: list[pointer] = {
+                                    IsInGrassDynamicMaterialBoolDriver {}
+                                    IsStealthedBoolDriver {}
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
+                                    }
+                                    HasBuffDynamicMaterialBoolDriver {
+                                        mScriptName: string = "RengarR"
+                                    }
+                                }
+                            }
                         }
                         DelayedBoolMaterialDriver {
                             mBoolDriver: pointer = OneTrueMaterialDriver {
@@ -135,18 +146,6 @@ entries: map[hash,embed] = {
                                 }
                             }
                             mDelayOff: f32 = 1
-                        }
-                        NotMaterialDriver {
-                            mDriver: pointer = OneTrueMaterialDriver {
-                                mDrivers: list[pointer] = {
-                                    HasBuffDynamicMaterialBoolDriver {
-                                        Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
-                                    }
-                                    HasBuffDynamicMaterialBoolDriver {
-                                        mScriptName: string = "RengarR"
-                                    }
-                                }
-                            }
                         }
                     }
                 }
