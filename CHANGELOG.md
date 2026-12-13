@@ -50,7 +50,7 @@
 **- R** Exclamation Mark is no longer misplaced for some champs (e.g. Nightbringer Yasuo).  
 **- R** Body texture on Headhunter reverted to the old one.  
 **-** The VFX surrounding the "**R** Exclamation Mark" have been removed.  
-**-** Rengar is no longer transparent after **R**.
+**-** Rengar is no longer transparent after leaving **R** stealth.
 
 **- SOUNDS -**
 
