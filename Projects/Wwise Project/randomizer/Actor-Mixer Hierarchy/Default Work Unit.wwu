@@ -4,6 +4,10 @@
 		<WorkUnit Name="Default Work Unit" ID="{8F1ADD94-7557-4202-8DD0-A3582BA51514}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="Base_Audio" ID="{668C7882-BB01-46DD-BCED-DFB3E04B48F3}" ShortID="451742840">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<RandomSequenceContainer Name="E_OnCast" ID="{8FD838EC-355F-46C9-BB8C-08A98DF78227}" ShortID="762709638">
 							<PropertyList>
@@ -4559,6 +4563,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin01_Audio" ID="{59EC7DF8-FC46-414F-BA06-CE0E851DD512}" ShortID="566035699">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="7"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<RandomSequenceContainer Name="Headhunter_EEmp_MissileLaunch" ID="{A410B6D6-2346-4104-8669-BF12EE3CDAEC}" ShortID="807425802">
 							<PropertyList>
@@ -5024,6 +5032,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin02_Audio" ID="{76AD31A2-A614-4523-BEDE-3386FD87B075}" ShortID="17764608">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<RandomSequenceContainer Name="Recall" ID="{7F2E8CB7-A4AE-44D2-AA7D-AAB51DECE78F}" ShortID="3914056">
 							<PropertyList>

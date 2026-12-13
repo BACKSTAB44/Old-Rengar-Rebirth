@@ -4,6 +4,10 @@
 		<WorkUnit Name="Default Work Unit" ID="{850A68C7-47CA-4262-8F78-D00EFC6ACE45}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="Base_Events" ID="{DD247DC0-3CA5-4B05-9842-F1A1C8795F0B}" ShortID="538362479">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Event Name="Play_sfx_Old_RengarQ_Stab" ID="{FD099423-1E9A-4CCB-B62B-D3CD9371C095}">
 							<ChildrenList>
@@ -563,6 +567,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin01_Events" ID="{D9D9574B-E917-4FDB-AEA4-58243E1F648D}" ShortID="1041745295">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="7"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Event Name="Play_sfx_OldHH_RengarEEmp_OH" ID="{F51B8D2F-6B6E-4A72-9032-CA296201CB01}">
 							<ChildrenList>
@@ -721,6 +729,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin02_Events" ID="{B895D0D5-3365-4508-9132-C2E65C062848}" ShortID="835316892">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Event Name="Play_sfx_RengarSkin02_Recall3D_buffactivate" ID="{5660A2D6-B22B-4145-8ED5-2548AB0CC558}">
 							<ChildrenList>

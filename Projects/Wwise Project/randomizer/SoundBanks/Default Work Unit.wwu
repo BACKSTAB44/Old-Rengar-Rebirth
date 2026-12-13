@@ -4,6 +4,10 @@
 		<WorkUnit Name="Default Work Unit" ID="{EE11B6A5-99E9-4EDE-868D-54FA36C5FCC3}" PersistMode="Standalone">
 			<ChildrenList>
 				<Folder Name="Base_SFX" ID="{8E5B87C0-AA17-45F0-BD57-F0A46B460847}" ShortID="311372915">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<SoundBank Name="rengar_base_sfx_audio" ID="{0476F0DA-6719-4F7A-B5A7-7C169391EE5F}">
 							<ObjectInclusionList>
@@ -22,6 +26,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin01_SFX" ID="{559CE3F8-3F0C-4B66-9123-A4FE8CB7AFB8}" ShortID="716384581">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="7"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<SoundBank Name="rengar_skin01_sfx_audio" ID="{8AFD6B49-795B-4D48-A95A-3BC2D7F758E7}">
 							<ObjectInclusionList>
@@ -40,6 +48,10 @@
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Skin02_SFX" ID="{0ADEEB63-6F75-4839-891A-80D960A2F71B}" ShortID="222990312">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<SoundBank Name="rengar_skin02_sfx_audio" ID="{1C910336-F525-46CB-AA93-7A05C6D672C7}">
 							<ObjectInclusionList>
