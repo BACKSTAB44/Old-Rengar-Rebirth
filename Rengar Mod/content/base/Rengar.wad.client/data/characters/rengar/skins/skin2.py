@@ -1502,7 +1502,6 @@ entries: map[hash,embed] = {
                     }
                 }
                 meshRenderFlags: u8 = 0
-                depthBiasFactors: vec2 = { -1, -4 }
                 colorLookUpTypeY: u8 = 3
                 alphaErosionDefinition: pointer = VfxAlphaErosionDefinitionData {
                     erosionDriveCurve: embed = ValueFloat {
@@ -1526,6 +1525,7 @@ entries: map[hash,embed] = {
                     }
                     erosionMapAddressMode: u8 = 1
                 }
+                depthBiasFactors: vec2 = { -1, -4 }
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
@@ -2049,10 +2049,10 @@ entries: map[hash,embed] = {
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.1, 1.1, 1.1 }
                 }
+                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
             }
         }
         particleName: string = "Rengar_Skin02_W_Max_Roar"
@@ -3458,7 +3458,6 @@ entries: map[hash,embed] = {
                     }
                 }
                 pass: i16 = -40
-                isLocalOrientation: flag = false
                 isRandomStartFrame: flag = true
                 birthRotation0: embed = ValueVector3 {
                     constantValue: vec3 = { 1, 1, 1 }
@@ -3485,6 +3484,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                isLocalOrientation: flag = false
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 10, 35, 0 }
                     dynamics: pointer = VfxAnimatedVector3fVariableData {
@@ -4015,6 +4015,9 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
+                    scaleBirthScaleByBoundObjectSize: f32 = 0.005
+                }
                 primitive: pointer = VfxPrimitiveRay {}
                 particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_rgb.tex"
                 blendMode: u8 = 2
@@ -4100,9 +4103,6 @@ entries: map[hash,embed] = {
                             { 0, 5.5, 0 }
                         }
                     }
-                }
-                FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
-                    scaleBirthScaleByBoundObjectSize: f32 = 0.005
                 }
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_w_barbs.tex"
             }

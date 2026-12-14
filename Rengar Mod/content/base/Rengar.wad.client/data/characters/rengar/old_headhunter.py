@@ -691,8 +691,8 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
-                depthBiasFactors: vec2 = { -1, -4 }
                 alphaRef: u8 = 0
+                depthBiasFactors: vec2 = { -1, -4 }
                 meshRenderFlags: u8 = 0
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
@@ -715,8 +715,8 @@ entries: map[hash,embed] = {
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
                 particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_bellcurve_rgb.tex"
-                depthBiasFactors: vec2 = { -1, -4 }
                 pass: i16 = 100
+                depthBiasFactors: vec2 = { -1, -4 }
                 meshRenderFlags: u8 = 0
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
@@ -1012,9 +1012,9 @@ entries: map[hash,embed] = {
                 meshRenderFlags: u8 = 0
                 colorLookUpTypeY: u8 = 3
                 alphaRef: u8 = 0
-                isRandomStartFrame: flag = true
                 useNavmeshMask: flag = true
                 depthBiasFactors: vec2 = { -1, -4 }
+                isRandomStartFrame: flag = true
                 particleIsLocalOrientation: flag = true
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.02, 1.02, 1.02 }
@@ -1164,11 +1164,11 @@ entries: map[hash,embed] = {
                     1
                 }
                 emitterName: string = "Net_Hunter"
-                EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 20, 0 }
-                }
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
+                }
+                EmitterPosition: embed = ValueVector3 {
+                    constantValue: vec3 = { 0, 20, 0 }
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleBirthScaleByBoundObjectSize: f32 = 0.006

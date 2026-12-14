@@ -3190,9 +3190,6 @@ entries: map[hash,embed] = {
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "fluid"
-                EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 85, 0 }
-                }
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 300, 0 }
                     dynamics: pointer = VfxAnimatedVector3fVariableData {
@@ -3312,6 +3309,9 @@ entries: map[hash,embed] = {
                         { 0, 0, 1 }
                         { 0, 1, 0 }
                     }
+                }
+                EmitterPosition: embed = ValueVector3 {
+                    constantValue: vec3 = { 0, 85, 0 }
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleEmitOffsetByBoundObjectSize: f32 = 0.005
@@ -3528,9 +3528,6 @@ entries: map[hash,embed] = {
                 }
                 emitterName: string = "blood_drops"
                 importance: u8 = 1
-                EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 85, 0 }
-                }
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 500, 0 }
                     dynamics: pointer = VfxAnimatedVector3fVariableData {
@@ -3612,6 +3609,9 @@ entries: map[hash,embed] = {
                         { 0, 0, 1 }
                         { 0, 1, 0 }
                     }
+                }
+                EmitterPosition: embed = ValueVector3 {
+                    constantValue: vec3 = { 0, 85, 0 }
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleEmitOffsetByBoundObjectSize: f32 = 0.005
@@ -3713,9 +3713,6 @@ entries: map[hash,embed] = {
                     }
                 }
                 emitterName: string = "soft"
-                EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 85, 0 }
-                }
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 500, 0 }
                     dynamics: pointer = VfxAnimatedVector3fVariableData {
@@ -3821,6 +3818,9 @@ entries: map[hash,embed] = {
                         { 0, 0, 1 }
                         { 0, 1, 0 }
                     }
+                }
+                EmitterPosition: embed = ValueVector3 {
+                    constantValue: vec3 = { 0, 85, 0 }
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleEmitOffsetByBoundObjectSize: f32 = 0.005
@@ -5078,6 +5078,9 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
+                    scaleBirthScaleByBoundObjectSize: f32 = 0.005
+                }
                 primitive: pointer = VfxPrimitiveRay {}
                 particleColorTexture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_rgb.tex"
                 blendMode: u8 = 2
@@ -5163,9 +5166,6 @@ entries: map[hash,embed] = {
                             { 0, 5.5, 0 }
                         }
                     }
-                }
-                FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
-                    scaleBirthScaleByBoundObjectSize: f32 = 0.005
                 }
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_w_barbs.tex"
             }
