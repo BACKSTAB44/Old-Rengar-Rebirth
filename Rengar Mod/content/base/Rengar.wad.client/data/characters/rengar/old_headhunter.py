@@ -1014,8 +1014,8 @@ entries: map[hash,embed] = {
                 alphaRef: u8 = 0
                 useNavmeshMask: flag = true
                 depthBiasFactors: vec2 = { -1, -4 }
-                isRandomStartFrame: flag = true
                 particleIsLocalOrientation: flag = true
+                isRandomStartFrame: flag = true
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.02, 1.02, 1.02 }
                 }
