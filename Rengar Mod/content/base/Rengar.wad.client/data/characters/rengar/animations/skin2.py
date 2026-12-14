@@ -433,7 +433,6 @@ entries: map[hash,embed] = {
                 }
             }
             "Joke" = AtomicClipData {
-                mFlags: u32 = 1
                 mTrackDataName: hash = "Default"
                 mEventDataMap: map[hash,pointer] = {
                     "Audio_Joke" = SoundEventData {
@@ -685,7 +684,6 @@ entries: map[hash,embed] = {
                 }
             }
             "Khazix_Ongoing" = AtomicClipData {
-                mFlags: u32 = 4
                 mMaskDataName: hash = "empty"
                 mTrackDataName: hash = "Loop"
                 mTickDuration: f32 = 0.006

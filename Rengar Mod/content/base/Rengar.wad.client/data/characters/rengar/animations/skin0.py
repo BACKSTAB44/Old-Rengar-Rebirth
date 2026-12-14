@@ -500,7 +500,6 @@ entries: map[hash,embed] = {
                 }
             }
             "Khazix_Ongoing" = AtomicClipData {
-                mFlags: u32 = 4
                 mMaskDataName: hash = "empty"
                 mTrackDataName: hash = "Loop"
                 mTickDuration: f32 = 0.006
@@ -765,9 +764,6 @@ entries: map[hash,embed] = {
             11302304930492628301 = TimeBlendData { # "Idle2" To "death"
                 mTime: f32 = 0
             }
-            16132709916495887693 = TimeBlendData { # "Idle2_Base" To "death"
-                mTime: f32 = 0
-            }
             13156647006022188365 = TimeBlendData { # "Laugh" To "death"
                 mTime: f32 = 0
             }
@@ -823,9 +819,6 @@ entries: map[hash,embed] = {
                 mTime: f32 = 0
             }
             11230245605582880077 = TimeBlendData { # "Idle3" To "death"
-                mTime: f32 = 0
-            }
-            8555650310791019853 = TimeBlendData { # "Idle3_BASE" To "death"
                 mTime: f32 = 0
             }
             3405941504494583117 = TimeBlendData { # "Run1_Fast" To "death"
