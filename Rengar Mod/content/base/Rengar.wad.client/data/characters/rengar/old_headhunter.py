@@ -691,9 +691,9 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                meshRenderFlags: u8 = 0
                 alphaRef: u8 = 0
                 depthBiasFactors: vec2 = { -1, -4 }
-                meshRenderFlags: u8 = 0
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
                 birthScale0: embed = ValueVector3 {
@@ -716,8 +716,8 @@ entries: map[hash,embed] = {
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
                 particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_bellcurve_rgb.tex"
                 pass: i16 = 100
-                depthBiasFactors: vec2 = { -1, -4 }
                 meshRenderFlags: u8 = 0
+                depthBiasFactors: vec2 = { -1, -4 }
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 birthScale0: embed = ValueVector3 {
@@ -984,8 +984,8 @@ entries: map[hash,embed] = {
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
                 texture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
-                uvMode: u8 = 1
                 numFrames: u16 = 16
+                uvMode: u8 = 1
                 texDiv: vec2 = { 0.5, 0.5 }
             }
             VfxEmitterDefinitionData {
@@ -1012,16 +1012,16 @@ entries: map[hash,embed] = {
                 meshRenderFlags: u8 = 0
                 colorLookUpTypeY: u8 = 3
                 alphaRef: u8 = 0
-                useNavmeshMask: flag = true
                 depthBiasFactors: vec2 = { -1, -4 }
                 particleIsLocalOrientation: flag = true
                 isRandomStartFrame: flag = true
+                useNavmeshMask: flag = true
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.02, 1.02, 1.02 }
                 }
                 texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_r.tex"
-                uvMode: u8 = 1
                 numFrames: u16 = 16
+                uvMode: u8 = 1
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { 0.1, 0 }
                 }
