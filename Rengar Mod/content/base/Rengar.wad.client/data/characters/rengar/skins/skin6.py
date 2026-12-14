@@ -226,6 +226,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin6_R_LeapMat"
         particlePath: string = "Characters/Rengar/Skins/Skin6/Particles/Rengar_Skin6_R_LeapMat"
+        flags: u16 = 198
         0x9836cd87: u8 = 1
         objectPath: hash = "Characters/Rengar/Skins/Skin6/Particles/Rengar_Skin6_R_LeapMat"
     }
