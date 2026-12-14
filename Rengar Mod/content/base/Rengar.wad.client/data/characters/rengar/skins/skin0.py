@@ -207,6 +207,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
+                blendMode: u8 = 1
                 Color: embed = ValueColor {
                     dynamics: pointer = VfxAnimatedColorVariableData {
                         times: list[f32] = {
@@ -223,7 +224,6 @@ entries: map[hash,embed] = {
                 }
                 pass: i16 = -2001
                 meshRenderFlags: u8 = 0
-                blendMode: u8 = 1
                 depthBiasFactors: vec2 = { -1, -4 }
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true

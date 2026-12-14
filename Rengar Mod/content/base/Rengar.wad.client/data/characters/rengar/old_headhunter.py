@@ -677,8 +677,8 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
-                blendMode: u8 = 1
                 particleColorTexture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
+                blendMode: u8 = 1
                 Color: embed = ValueColor {
                     dynamics: pointer = VfxAnimatedColorVariableData {
                         times: list[f32] = {
@@ -974,12 +974,12 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
+                blendMode: u8 = 1
                 birthColor: embed = ValueColor {
                     constantValue: vec4 = { 0, 0, 0, 1 }
                 }
                 pass: i16 = -2001
                 meshRenderFlags: u8 = 0
-                blendMode: u8 = 1
                 depthBiasFactors: vec2 = { -1, -4 }
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
@@ -1203,13 +1203,13 @@ entries: map[hash,embed] = {
                     1
                 }
                 emitterName: string = "cursebandages_Hunter"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 20, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleBirthScaleByBoundObjectSize: f32 = 0.007
@@ -1383,13 +1383,13 @@ entries: map[hash,embed] = {
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Bola_Hunter"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 20, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleBirthScaleByBoundObjectSize: f32 = 0.0075
@@ -2000,6 +2000,9 @@ entries: map[hash,embed] = {
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 100, 0 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 0, -10 }
@@ -2013,11 +2016,8 @@ entries: map[hash,embed] = {
                         { 0, 0, 1 }
                     }
                 }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveArbitraryQuad {}
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 particleIsLocalOrientation: flag = true
                 isRandomStartFrame: flag = true
                 birthRotation0: embed = ValueVector3 {
@@ -2128,13 +2128,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_sphere.scb"
                     }
                 }
-                colorLookUpTypeY: u8 = 3
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 Color: embed = ValueColor {
                     dynamics: pointer = VfxAnimatedColorVariableData {
                         times: list[f32] = {
@@ -2151,6 +2150,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                colorLookUpTypeY: u8 = 3
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isRandomStartFrame: flag = true
@@ -2184,7 +2184,6 @@ entries: map[hash,embed] = {
                 }
                 texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_glow_2x2.tex"
                 numFrames: u16 = 4
-                texDiv: vec2 = { 2, 2 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { -0.25, 0.25 }
                     dynamics: pointer = VfxAnimatedVector2fVariableData {
@@ -2214,6 +2213,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                texDiv: vec2 = { 2, 2 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -2236,12 +2236,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_sphere.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 blendMode: u8 = 2
                 colorLookUpTypeY: u8 = 3
                 disableBackfaceCull: bool = true
@@ -2289,7 +2289,6 @@ entries: map[hash,embed] = {
                 }
                 texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_glow_2x2.tex"
                 numFrames: u16 = 4
-                texDiv: vec2 = { 2, 2 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { -0.25, 0.25 }
                     dynamics: pointer = VfxAnimatedVector2fVariableData {
@@ -2319,6 +2318,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                texDiv: vec2 = { 2, 2 }
             }
         }
         particleName: string = "Rengar_Skin01_Q_Buf_Claw"
@@ -2433,10 +2433,10 @@ entries: map[hash,embed] = {
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_weapontrail_02.tex"
                 numFrames: u16 = 4
                 startFrame: u16 = 1
-                texDiv: vec2 = { 4, 1 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { 0, -1.5 }
                 }
+                texDiv: vec2 = { 4, 1 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -2512,10 +2512,10 @@ entries: map[hash,embed] = {
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_weapontrail_02.tex"
                 numFrames: u16 = 4
                 startFrame: u16 = 1
-                texDiv: vec2 = { 4, 1 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { 0, -1.5 }
                 }
+                texDiv: vec2 = { 4, 1 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -2533,10 +2533,10 @@ entries: map[hash,embed] = {
                     }
                 }
                 emitterName: string = "empty"
-                meshRenderFlags: u8 = 0
                 birthColor: embed = ValueColor {
                     constantValue: vec4 = { 0, 0, 0, 0 }
                 }
+                meshRenderFlags: u8 = 0
                 texture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
             }
         }
@@ -2581,6 +2581,9 @@ entries: map[hash,embed] = {
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 100, 0 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         dynamics: pointer = VfxAnimatedVector3fVariableData {
@@ -2607,11 +2610,8 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveArbitraryQuad {}
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 particleIsLocalOrientation: flag = true
                 isRandomStartFrame: flag = true
                 birthRotation0: embed = ValueVector3 {
@@ -2722,13 +2722,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_sphere.scb"
                     }
                 }
-                colorLookUpTypeY: u8 = 3
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 Color: embed = ValueColor {
                     dynamics: pointer = VfxAnimatedColorVariableData {
                         times: list[f32] = {
@@ -2745,6 +2744,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                colorLookUpTypeY: u8 = 3
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isRandomStartFrame: flag = true
@@ -2778,7 +2778,6 @@ entries: map[hash,embed] = {
                 }
                 texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_glow_2x2.tex"
                 numFrames: u16 = 4
-                texDiv: vec2 = { 2, 2 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { -0.25, 0.25 }
                     dynamics: pointer = VfxAnimatedVector2fVariableData {
@@ -2808,6 +2807,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                texDiv: vec2 = { 2, 2 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -2833,12 +2833,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_sphere.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_fade_rgb.tex"
                 blendMode: u8 = 2
                 colorLookUpTypeY: u8 = 3
                 disableBackfaceCull: bool = true
@@ -2886,7 +2886,6 @@ entries: map[hash,embed] = {
                 }
                 texture: string = "assets/repath/characters/rengar/skins/skin01/particles/rengar_skin01_z_glow_2x2.tex"
                 numFrames: u16 = 4
-                texDiv: vec2 = { 2, 2 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { -0.25, 0.25 }
                     dynamics: pointer = VfxAnimatedVector2fVariableData {
@@ -2916,6 +2915,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                texDiv: vec2 = { 2, 2 }
             }
         }
         particleName: string = "Rengar_Skin01_Q_Buf_Blade"
@@ -2941,13 +2941,13 @@ entries: map[hash,embed] = {
                     1
                 }
                 emitterName: string = "cursebandages_Hunter"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 20, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleBirthScaleByBoundObjectSize: f32 = 0.007
@@ -3121,13 +3121,13 @@ entries: map[hash,embed] = {
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Bola_Hunter"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 20, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 FlexShapeDefinition: pointer = VfxFlexShapeDefinitionData {
                     scaleBirthScaleByBoundObjectSize: f32 = 0.0075
@@ -3822,10 +3822,10 @@ entries: map[hash,embed] = {
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_weapontrail_02.tex"
                 numFrames: u16 = 4
                 startFrame: u16 = 1
-                texDiv: vec2 = { 4, 1 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { 0, -1.5 }
                 }
+                texDiv: vec2 = { 4, 1 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -3900,10 +3900,10 @@ entries: map[hash,embed] = {
                 }
                 texture: string = "assets/repath/characters/rengar/skins/base/particles/rengar_base_z_weapontrail_02.tex"
                 numFrames: u16 = 4
-                texDiv: vec2 = { 4, 1 }
                 birthUvScrollRate: embed = ValueVector2 {
                     constantValue: vec2 = { 0, -1.5 }
                 }
+                texDiv: vec2 = { 4, 1 }
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -3921,10 +3921,10 @@ entries: map[hash,embed] = {
                     }
                 }
                 emitterName: string = "empty"
-                meshRenderFlags: u8 = 0
                 birthColor: embed = ValueColor {
                     constantValue: vec4 = { 0, 0, 0, 0 }
                 }
+                meshRenderFlags: u8 = 0
                 texture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
             }
         }

@@ -183,6 +183,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
+                blendMode: u8 = 1
                 Color: embed = ValueColor {
                     dynamics: pointer = VfxAnimatedColorVariableData {
                         times: list[f32] = {
@@ -199,7 +200,6 @@ entries: map[hash,embed] = {
                 }
                 pass: i16 = -2001
                 meshRenderFlags: u8 = 0
-                blendMode: u8 = 1
                 depthBiasFactors: vec2 = { -1, -4 }
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
@@ -587,12 +587,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_claw_flame.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 blendMode: u8 = 4
                 pass: i16 = 30
                 disableBackfaceCull: bool = true
@@ -701,12 +701,12 @@ entries: map[hash,embed] = {
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_claw_flame.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 blendMode: u8 = 2
                 pass: i16 = 20
                 disableBackfaceCull: bool = true
@@ -1249,13 +1249,13 @@ entries: map[hash,embed] = {
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 0, -100 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 150, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
@@ -1369,13 +1369,13 @@ entries: map[hash,embed] = {
                 birthVelocity: embed = ValueVector3 {
                     constantValue: vec3 = { 0, 0, -100 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 150, 0 }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
@@ -2002,7 +2002,6 @@ entries: map[hash,embed] = {
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.1, 1.1, 1.1 }
                 }
@@ -2022,6 +2021,7 @@ entries: map[hash,embed] = {
                         }
                     }
                 }
+                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
             }
             VfxEmitterDefinitionData {
                 rate: embed = ValueFloat {
@@ -3098,10 +3098,10 @@ entries: map[hash,embed] = {
                     }
                 }
                 emitterName: string = "empty"
-                meshRenderFlags: u8 = 0
                 birthColor: embed = ValueColor {
                     constantValue: vec4 = { 0, 0, 0, 0 }
                 }
+                meshRenderFlags: u8 = 0
                 texture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
             }
         }
@@ -3389,10 +3389,10 @@ entries: map[hash,embed] = {
                 disableBackfaceCull: bool = true
                 particleIsLocalOrientation: flag = true
                 isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
                 birthScale0: embed = ValueVector3 {
                     constantValue: vec3 = { 1.1, 1.1, 1.1 }
                 }
+                texture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_avatar.tex"
             }
         }
         particleName: string = "Rengar_Skin02_W_Roar"
@@ -3865,10 +3865,10 @@ entries: map[hash,embed] = {
                     }
                 }
                 emitterName: string = "empty"
-                meshRenderFlags: u8 = 0
                 birthColor: embed = ValueColor {
                     constantValue: vec4 = { 0, 0, 0, 0 }
                 }
+                meshRenderFlags: u8 = 0
                 texture: string = "assets/repath/shared/particles/3161common_color-hold.tex"
             }
         }
@@ -3985,6 +3985,9 @@ entries: map[hash,embed] = {
                 }
                 emitterLinger: option[f32] = {}
                 emitterName: string = "Zap"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 0, 2, 0 }
@@ -4011,9 +4014,6 @@ entries: map[hash,embed] = {
                             }
                         }
                     }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
                 }
                 primitive: pointer = VfxPrimitiveRay {}
                 particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_z_rgb.tex"
@@ -4251,12 +4251,12 @@ entries: map[hash,embed] = {
                 SpawnShape: pointer = VfxShapePointDoNotUse {
                     emitOffset: vec3 = { 0, 75, -2.5 }
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 blendMode: u8 = 4
                 pass: i16 = 30
                 disableBackfaceCull: bool = true
@@ -4376,18 +4376,18 @@ entries: map[hash,embed] = {
                     1
                 }
                 emitterName: string = "Blade_Mesh_Flame_Dark"
-                SpawnShape: pointer = VfxShapePointDoNotUse {
-                    emitOffset: vec3 = { 0, 75, -2.5 }
-                }
                 bindWeight: embed = ValueFloat {
                     constantValue: f32 = 1
                 }
-                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
+                SpawnShape: pointer = VfxShapePointDoNotUse {
+                    emitOffset: vec3 = { 0, 75, -2.5 }
+                }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
                         mSimpleMeshName: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame.scb"
                     }
                 }
+                particleColorTexture: string = "assets/repath/characters/rengar/skins/skin02/particles/rengar_skin02_q_buf_blade_flame_rgb.tex"
                 blendMode: u8 = 2
                 pass: i16 = 20
                 disableBackfaceCull: bool = true
@@ -4540,6 +4540,21 @@ entries: map[hash,embed] = {
                 birthDrag: embed = ValueVector3 {
                     constantValue: vec3 = { 3, 3, 3 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                    dynamics: pointer = VfxAnimatedFloatVariableData {
+                        times: list[f32] = {
+                            0
+                            0.8
+                            1
+                        }
+                        values: list[f32] = {
+                            1
+                            0.6
+                            0
+                        }
+                    }
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 5, 0, 0 }
@@ -4571,21 +4586,6 @@ entries: map[hash,embed] = {
                     }
                     emitRotationAxes: list[vec3] = {
                         { 0, 1, 0 }
-                    }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                    dynamics: pointer = VfxAnimatedFloatVariableData {
-                        times: list[f32] = {
-                            0
-                            0.8
-                            1
-                        }
-                        values: list[f32] = {
-                            1
-                            0.6
-                            0
-                        }
                     }
                 }
                 blendMode: u8 = 2
@@ -4726,6 +4726,21 @@ entries: map[hash,embed] = {
                 birthDrag: embed = ValueVector3 {
                     constantValue: vec3 = { 3, 3, 3 }
                 }
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                    dynamics: pointer = VfxAnimatedFloatVariableData {
+                        times: list[f32] = {
+                            0
+                            0.8
+                            1
+                        }
+                        values: list[f32] = {
+                            1
+                            0.6
+                            0
+                        }
+                    }
+                }
                 SpawnShape: pointer = VfxShapeLegacy {
                     emitOffset: embed = ValueVector3 {
                         constantValue: vec3 = { 5, 0, 0 }
@@ -4757,21 +4772,6 @@ entries: map[hash,embed] = {
                     }
                     emitRotationAxes: list[vec3] = {
                         { 0, 1, 0 }
-                    }
-                }
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                    dynamics: pointer = VfxAnimatedFloatVariableData {
-                        times: list[f32] = {
-                            0
-                            0.8
-                            1
-                        }
-                        values: list[f32] = {
-                            1
-                            0.6
-                            0
-                        }
                     }
                 }
                 blendMode: u8 = 4
