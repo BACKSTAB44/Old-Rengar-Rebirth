@@ -3,7 +3,7 @@ type: string = "PROP"
 version: u32 = 3
 linked: list[string] = {
     "data/characters/rengar/rengar.bin"
-    "data/characters/rengar/animations/skin0.bin"
+    "data/characters/rengar/animations/skin1.bin"
     "data/characters/rengar/old_headhunter.bin"
     "data/characters/rengar/old_allskins.bin"
 }
@@ -93,7 +93,7 @@ entries: map[hash,embed] = {
             }
         }
         skinAnimationProperties: embed = skinAnimationProperties {
-            animationGraphData: link = "Characters/Rengar/Animations/Skin0"
+            animationGraphData: link = "Characters/Rengar/Animations/Skin1"
         }
         skinMeshProperties: embed = SkinMeshDataProperties {
             skeleton: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter.skl"
@@ -115,7 +115,6 @@ entries: map[hash,embed] = {
         iconSquare: option[file] = {
             "assets/repath/characters/rengar/hud/rengar_square_0.tex"
         }
-        iconAvatar: file = "assets/repath/characters/rengar/hud/rengar_circle_0.tex"
         healthBarData: embed = CharacterHealthBarDataRecord {
             unitHealthBarStyle: u8 = 12
         }

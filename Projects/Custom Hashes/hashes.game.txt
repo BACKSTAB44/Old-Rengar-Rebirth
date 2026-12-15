@@ -138,7 +138,6 @@ ff0fdc1c86090c17 assets/repath/characters/rengar/skins/skin02/particles/rengar_s
 482397fed01b7041 assets/repath/characters/rengar/skins/skin02/rengar_skin02.skn
 c767d45c028499ed assets/repath/characters/rengar/skins/skin02/rengar_skin02_tx_cm.tex
 85a3b4b98e1cf813 assets/repath/characters/rengar/skins/skin02/rengarloadscreen_2.tex
-65de1d2e4f0ad0d5 assets/repath/characters/rengar/skins/skin03/rengar_skin03.skl
 b2fdd26f18b50fd8 assets/repath/characters/rengar/skins/skin03/rengar_skin03.skn
 20a75c3abf006695 assets/repath/characters/rengar/skins/skin03/rengar_skin03_tx_cm.tex
 96cda4be1f71a60a assets/repath/characters/rengar/skins/skin03/rengarloadscreen_3.tex
@@ -169,6 +168,15 @@ d4bf3e0b6d77a0be assets/repath/shared/particles/talon_base_w_mis_02_spark.tex
 b8ee8bc1ea328dbf assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_events.bnk
 e42bc10a515f9b25 assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_audio.bnk
 ef573be9917fc50d assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin02/rengar_skin02_sfx_events.bnk
+d4c2425f2fbe0870 data/characters/rengar/animations/skin0.py
+364fce562dd034c8 data/characters/rengar/animations/skin1.bin
+b826ecce31215480 data/characters/rengar/animations/skin1.py
+14127f400e9a4872 data/characters/rengar/animations/skin2.py
+cd06c456624dd3db data/characters/rengar/animations/skin3.bin
+7066d197782600dd data/characters/rengar/animations/skin3.py
 a88f5768efec2f0f data/characters/rengar/old_allskins.bin
+a5352847b2563d25 data/characters/rengar/old_allskins.py
 533d98f2d23d1c16 data/characters/rengar/old_base_ssw.bin
+c586616293f65a5b data/characters/rengar/old_base_ssw.py
 a85efa1deef02c98 data/characters/rengar/old_headhunter.bin
+7739e5a87997ed4c data/characters/rengar/old_headhunter.py

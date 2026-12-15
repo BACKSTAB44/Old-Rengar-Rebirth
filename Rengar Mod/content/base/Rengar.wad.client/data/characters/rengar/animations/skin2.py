@@ -100,10 +100,6 @@ entries: map[hash,embed] = {
             "death" = AtomicClipData {
                 mTrackDataName: hash = "Recall"
                 mEventDataMap: map[hash,pointer] = {
-                    "Audio_Death" = SoundEventData {
-                        mSoundName: string = "Play_sfx_Rengar_Death3D_cast"
-                        mIsLoop: bool = false
-                    }
                     "Channel" = StopAnimationEventData {
                         mStopAnimationName: hash = "Channel"
                     }

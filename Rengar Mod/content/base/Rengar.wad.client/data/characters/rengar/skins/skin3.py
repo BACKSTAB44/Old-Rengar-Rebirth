@@ -3,7 +3,7 @@ type: string = "PROP"
 version: u32 = 3
 linked: list[string] = {
     "data/characters/rengar/rengar.bin"
-    "data/characters/rengar/animations/skin0.bin"
+    "data/characters/rengar/animations/skin3.bin"
     "data/characters/rengar/old_base_ssw.bin"
     "data/characters/rengar/old_allskins.bin"
 }
@@ -66,10 +66,10 @@ entries: map[hash,embed] = {
             }
         }
         skinAnimationProperties: embed = skinAnimationProperties {
-            animationGraphData: link = "Characters/Rengar/Animations/Skin0"
+            animationGraphData: link = "Characters/Rengar/Animations/Skin3"
         }
         skinMeshProperties: embed = SkinMeshDataProperties {
-            skeleton: string = "assets/repath/characters/rengar/skins/skin03/rengar_skin03.skl"
+            skeleton: string = "assets/repath/characters/rengar/skins/base/rengar_base.skl"
             simpleSkin: string = "assets/repath/characters/rengar/skins/skin03/rengar_skin03.skn"
             texture: file = "assets/repath/characters/rengar/skins/skin03/rengar_skin03_tx_cm.tex"
             skinScale: f32 = 0.95
@@ -88,7 +88,6 @@ entries: map[hash,embed] = {
         iconSquare: option[file] = {
             "assets/repath/characters/rengar/hud/rengar_square_0.tex"
         }
-        iconAvatar: file = "assets/repath/characters/rengar/hud/rengar_circle_0.tex"
         healthBarData: embed = CharacterHealthBarDataRecord {
             unitHealthBarStyle: u8 = 12
         }
