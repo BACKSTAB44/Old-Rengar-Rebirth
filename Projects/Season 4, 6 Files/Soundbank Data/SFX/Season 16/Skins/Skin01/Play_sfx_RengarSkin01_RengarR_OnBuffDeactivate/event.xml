@@ -25,7 +25,7 @@
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="daad0rhm"/>
+						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="SFX_Champ_Spells"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -238,7 +238,7 @@
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="diuki8o"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
 						<fld ty="tid" na="DirectParentID" va="144833349"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>

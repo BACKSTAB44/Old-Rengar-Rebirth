@@ -1,6 +1,7 @@
-2884657442 diuki8o
-2232828494 czz83t1
-1259461568 daad0rhm
-211064428 aazx97pe
+211064428 SFX_Champ_Combat_Sounds
+2232828494 SFX_Champ_Emotes
+2884657442 SFX_Champ_Special
+1259461568 SFX_Champ_Spells
+137676564 SFX_Champ_Spells_All
 573128568 SFX_Environment
 3213050561 VO_Champions

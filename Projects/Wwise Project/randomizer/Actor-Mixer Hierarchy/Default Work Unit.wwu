@@ -46,7 +46,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -176,7 +176,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -306,7 +306,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -436,7 +436,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -500,7 +500,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -631,7 +631,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -761,7 +761,7 @@
 									<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -891,7 +891,7 @@
 									<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1023,7 +1023,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1142,7 +1142,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1229,7 +1229,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1338,7 +1338,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1425,7 +1425,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1515,7 +1515,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1664,7 +1664,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1834,7 +1834,7 @@
 									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
 									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -2500,7 +2500,7 @@
 									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
 									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -3060,7 +3060,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3131,7 +3131,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3195,7 +3195,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3259,7 +3259,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3326,7 +3326,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3390,7 +3390,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3454,7 +3454,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3520,7 +3520,7 @@
 									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
 									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
@@ -4146,7 +4146,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aazx97pe" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4276,7 +4276,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4340,7 +4340,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4404,7 +4404,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4468,7 +4468,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4532,7 +4532,7 @@
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4604,7 +4604,7 @@
 									<ObjectRef Name="Vorbis2_NoSeekTable" ID="{CAA73DA1-CFEB-4779-8682-776C19CDE48D}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4734,7 +4734,7 @@
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4869,7 +4869,7 @@
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4933,7 +4933,7 @@
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4997,7 +4997,7 @@
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="daad0rhm" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -5062,7 +5062,7 @@
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="czz83t1" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>

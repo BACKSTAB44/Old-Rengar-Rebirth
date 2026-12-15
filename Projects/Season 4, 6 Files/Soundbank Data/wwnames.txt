@@ -1,7 +1,3 @@
-aazx97pe
-czz83t1
-daad0rhm
-diuki8o
 Flesh
 Impact_Material
 Long
@@ -134,9 +130,13 @@ Play_vo_Rengar_Spell3DPStackThree
 Play_vo_Rengar_Spell3DPStackTwo
 Play_vo_Rengar_Taunt3D
 Play_vo_Rengar_Taunt3DGeneral
+SFX_Champ_Combat_Sounds
+SFX_Champ_Emotes
+SFX_Champ_Special
+SFX_Champ_Spells
+SFX_Champ_Spells_All
 SFX_Environment
 Short
-Stone
 Stop_sfx_HunterRengar_RengarQbuff_OnBuffActivate
 Stop_sfx_HunterRengar_RengarR_buffactivateheartbeat
 Stop_sfx_HunterRengar_RengarR_OnBuffActivate
@@ -150,5 +150,6 @@ Stop_sfx_Rengar_RengarR_OnBuffDeactivate
 Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat
 Stop_sfx_RengarSkin01_RengarR_OnBuffActivate
 Stop_sfx_RengarSkin01_RengarR_OnBuffDeactivate
+Stone
 VO_Champions
 Wood

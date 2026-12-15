@@ -1,6 +1,6 @@
 BankUnit {
-	name: string = "Rengar_Base_SFX"
-	events: list[string] = {
+    name: string = "Rengar_Base_SFX"
+    events: list[string] = {
 		"Play_sfx_Rengar_Dance3D_buffactivate"
 		"Play_sfx_Rengar_Death3D_cast"
 		"Play_sfx_Rengar_Joke3D_buffactivate"
@@ -42,5 +42,5 @@ BankUnit {
 		"Stop_sfx_Rengar_RengarR_buffactivateheartbeat"
 		"Stop_sfx_Rengar_RengarR_OnBuffActivate"
 		"Stop_sfx_Rengar_RengarR_OnBuffDeactivate"
-	}
+    }
 }

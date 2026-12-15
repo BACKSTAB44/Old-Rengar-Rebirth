@@ -26,7 +26,7 @@
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="211064428" hn="aazx97pe"/>
+						<fld ty="tid" na="OverrideBusId" va="211064428" hn="SFX_Champ_Combat_Sounds"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="1" vf="0x01">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="1"/>
