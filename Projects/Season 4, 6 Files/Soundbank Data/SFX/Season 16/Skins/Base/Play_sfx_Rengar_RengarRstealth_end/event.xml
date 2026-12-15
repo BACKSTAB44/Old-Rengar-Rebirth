@@ -25,7 +25,7 @@
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="SFX_Champ_Spells"/>
+						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="sfx_champ_spells"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -239,7 +239,7 @@
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -656,7 +656,7 @@
 				<fld ty="sid" na="ulID" va="438229325"/>
 				<fld ty="u16" na="ulActionType" va="3330" vf="0x0D02 [ResetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="sfx_environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>

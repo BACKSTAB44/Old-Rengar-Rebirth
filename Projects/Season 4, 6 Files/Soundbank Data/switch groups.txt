@@ -1,6 +1,6 @@
-1559186049 Impact_Material
+1559186049 impact_material
 
-    1153642577 Flesh
-    1216965916 Stone
-    2473969246 Metal
-    2058049674 Wood
+    1153642577 flesh
+    1216965916 stone
+    2473969246 metal
+    2058049674 wood

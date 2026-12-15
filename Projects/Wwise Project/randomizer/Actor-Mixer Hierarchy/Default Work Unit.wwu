@@ -40,13 +40,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -170,13 +170,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -300,13 +300,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -430,13 +430,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -494,13 +494,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -625,13 +625,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -755,13 +755,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -885,13 +885,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_NoSeekTable" ID="{1B124C65-EF26-42F3-83DB-9BF7CD4707AA}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1017,13 +1017,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1136,13 +1136,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1223,13 +1223,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1332,13 +1332,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1419,13 +1419,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1509,13 +1509,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1658,13 +1658,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -1825,19 +1825,19 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="DefaultSwitchOrState">
-									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
-									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="impact_material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -2436,25 +2436,25 @@
 								</GroupingBehaviorList>
 								<GroupingList>
 									<Grouping>
-										<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+										<SwitchRef Name="metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
 										<ItemList>
 											<ItemRef Name="Attack1_Metal" ID="{D0432C5E-CAA3-4873-BB04-035DE5363136}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+										<SwitchRef Name="stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
 										<ItemList>
 											<ItemRef Name="Attack1_Stone" ID="{C37280CD-1FB2-4245-AF94-D3028E7F4EA7}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+										<SwitchRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
 										<ItemList>
 											<ItemRef Name="Attack1_Flesh" ID="{83E6BE2E-0268-47B2-BA5A-1EBE103D8A15}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+										<SwitchRef Name="wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
 										<ItemList>
 											<ItemRef Name="Attack1_Wood" ID="{6D91A046-933C-474B-80F8-7EE3DCB5EDD3}"/>
 										</ItemList>
@@ -2491,19 +2491,19 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="DefaultSwitchOrState">
-									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
-									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="impact_material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -2998,25 +2998,25 @@
 								</GroupingBehaviorList>
 								<GroupingList>
 									<Grouping>
-										<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+										<SwitchRef Name="metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
 										<ItemList>
 											<ItemRef Name="Attack2_Metal" ID="{8C8F260C-F331-4498-ACFC-31DD802E45DF}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+										<SwitchRef Name="stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
 										<ItemList>
 											<ItemRef Name="Attack2_Stone" ID="{8F299DF4-B2B1-40C8-9C7F-48B55CCBC19A}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+										<SwitchRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
 										<ItemList>
 											<ItemRef Name="Attack2_Flesh" ID="{EFAD126F-C777-4686-82A7-DF6086B7AB8C}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+										<SwitchRef Name="wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
 										<ItemList>
 											<ItemRef Name="Attack2_Wood" ID="{36D49641-8664-4145-9D1A-7E0A8EED0013}"/>
 										</ItemList>
@@ -3054,13 +3054,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3125,13 +3125,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3189,13 +3189,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3253,13 +3253,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3320,13 +3320,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3384,13 +3384,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3448,13 +3448,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3511,19 +3511,19 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="DefaultSwitchOrState">
-									<ObjectRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 								<Reference Name="SwitchGroupOrStateGroup">
-									<ObjectRef Name="Impact_Material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
+									<ObjectRef Name="impact_material" ID="{BD41125F-78E1-460D-A1B4-675C3347C647}" WorkUnitID="{0A896C52-E89A-4DAC-9ED1-9B5E28740CC4}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4084,25 +4084,25 @@
 								</GroupingBehaviorList>
 								<GroupingList>
 									<Grouping>
-										<SwitchRef Name="Metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
+										<SwitchRef Name="metal" ID="{2DE8111C-111B-4D6E-8B26-F440AA6EB125}"/>
 										<ItemList>
 											<ItemRef Name="Attack3_Metal" ID="{2603619B-84A3-45B9-AD54-174081E13869}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
+										<SwitchRef Name="stone" ID="{E731AF61-D791-4CCF-B190-EC3161BF42D1}"/>
 										<ItemList>
 											<ItemRef Name="Attack3_Stone" ID="{82E45AD3-8C35-4FFF-B2BC-048C463C7EA9}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
+										<SwitchRef Name="flesh" ID="{42FC919C-73A0-4C3E-8607-C67CEA61E771}"/>
 										<ItemList>
 											<ItemRef Name="Attack3_Flesh" ID="{1A0DD062-9C5B-46E3-9BE0-BBB1B663C74E}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
+										<SwitchRef Name="wood" ID="{9C4760A5-48E4-4E33-A1F3-747BAF3B3DAC}"/>
 										<ItemList>
 											<ItemRef Name="Attack3_Wood" ID="{802FAD46-71B8-469D-9454-CD7DC2E16A75}"/>
 										</ItemList>
@@ -4140,13 +4140,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Combat_Sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_combat_sounds" ID="{58360C94-F984-48AE-B600-1D9B19645606}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4270,13 +4270,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4334,13 +4334,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4398,13 +4398,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4462,13 +4462,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4526,13 +4526,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis6_Seek32768" ID="{3DA10450-CB8E-4983-B75E-F579C84FC307}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4598,13 +4598,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_NoSeekTable" ID="{CAA73DA1-CFEB-4779-8682-776C19CDE48D}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4728,13 +4728,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4863,13 +4863,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4927,13 +4927,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4991,13 +4991,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_spells" ID="{276F46A2-31B2-482E-B165-34C0F1F8CA31}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -5056,13 +5056,13 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
-									<ObjectRef Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
+									<ObjectRef Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" WorkUnitID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}"/>
 								</Reference>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Vorbis2_Seek32768" ID="{F3338C08-5B8F-4F60-B54A-ECCD7F055E99}" WorkUnitID="{B5638605-1454-4561-9F54-5E5E083FB1D8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="SFX_Champ_Emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
+									<ObjectRef Name="sfx_champ_emotes" ID="{37EE7628-1641-435C-86CF-2FC3D4E39B56}" WorkUnitID="{9F3FD127-E4D9-493B-AB8B-104C9269DD14}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>

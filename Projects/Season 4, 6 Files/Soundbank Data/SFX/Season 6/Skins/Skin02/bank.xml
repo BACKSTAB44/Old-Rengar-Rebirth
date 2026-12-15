@@ -505,7 +505,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 							<fld ty="u8" na="bIsOverrideParentFX" va="0" vf="0x00"/>
 							<fld ty="u8" na="uNumFx" va="0"/>
 						</obj>
-						<fld ty="tid" na="OverrideBusId" va="2232828494" hn="SFX_Champ_Emotes"/>
+						<fld ty="tid" na="OverrideBusId" va="2232828494" hn="sfx_champ_emotes"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="bPriorityOverrideParent" va="0" vf="0x00"/>
 						<fld ty="u8" na="bPriorityApplyDistFactor" va="0" vf="0x00"/>

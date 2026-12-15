@@ -5041,7 +5041,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -5226,7 +5226,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -5447,7 +5447,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -5999,7 +5999,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -6184,7 +6184,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="SFX_Champ_Special"/>
+						<fld ty="tid" na="OverrideBusId" va="2884657442" hn="sfx_champ_special"/>
 						<fld ty="tid" na="DirectParentID" va="119835616"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -10441,7 +10441,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="SFX_Champ_Spells"/>
+						<fld ty="tid" na="OverrideBusId" va="1259461568" hn="sfx_champ_spells"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -11049,7 +11049,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2232828494" hn="SFX_Champ_Emotes"/>
+						<fld ty="tid" na="OverrideBusId" va="2232828494" hn="sfx_champ_emotes"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -13666,8 +13666,8 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						</obj>
 					</obj>
 					<fld ty="u8" na="eGroupType" va="0" vf="0x00 [Switch]"/>
-					<fld ty="tid" na="ulGroupID" va="1559186049" hn="Impact_Material"/>
-					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="Flesh"/>
+					<fld ty="tid" na="ulGroupID" va="1559186049" hn="impact_material"/>
+					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="flesh"/>
 					<fld ty="u8" na="bIsContinuousValidation" va="0" vf="0x00"/>
 					<obj na="Children">
 						<fld ty="u32" na="ulNumChilds" va="4"/>
@@ -13679,28 +13679,28 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="u32" na="ulNumSwitchGroups" va="4"/>
 					<lst na="SwitchList" co="4">
 						<obj na="CAkSwitchPackage" ix="0">
-							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="Flesh"/>
+							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="flesh"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="233745056"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="1">
-							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="Metal"/>
+							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="metal"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="1059977368"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="2">
-							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="Stone"/>
+							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="stone"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="881892135"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="3">
-							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="Wood"/>
+							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="wood"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="965083531"/>
@@ -16159,8 +16159,8 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						</obj>
 					</obj>
 					<fld ty="u8" na="eGroupType" va="0" vf="0x00 [Switch]"/>
-					<fld ty="tid" na="ulGroupID" va="1559186049" hn="Impact_Material"/>
-					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="Flesh"/>
+					<fld ty="tid" na="ulGroupID" va="1559186049" hn="impact_material"/>
+					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="flesh"/>
 					<fld ty="u8" na="bIsContinuousValidation" va="0" vf="0x00"/>
 					<obj na="Children">
 						<fld ty="u32" na="ulNumChilds" va="4"/>
@@ -16172,28 +16172,28 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="u32" na="ulNumSwitchGroups" va="4"/>
 					<lst na="SwitchList" co="4">
 						<obj na="CAkSwitchPackage" ix="0">
-							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="Flesh"/>
+							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="flesh"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="428521287"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="1">
-							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="Metal"/>
+							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="metal"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="19378665"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="2">
-							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="Stone"/>
+							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="stone"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="678484099"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="3">
-							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="Wood"/>
+							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="wood"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="1070872980"/>
@@ -18228,8 +18228,8 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						</obj>
 					</obj>
 					<fld ty="u8" na="eGroupType" va="0" vf="0x00 [Switch]"/>
-					<fld ty="tid" na="ulGroupID" va="1559186049" hn="Impact_Material"/>
-					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="Flesh"/>
+					<fld ty="tid" na="ulGroupID" va="1559186049" hn="impact_material"/>
+					<fld ty="tid" na="ulDefaultSwitch" va="1153642577" hn="flesh"/>
 					<fld ty="u8" na="bIsContinuousValidation" va="0" vf="0x00"/>
 					<obj na="Children">
 						<fld ty="u32" na="ulNumChilds" va="4"/>
@@ -18241,28 +18241,28 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 					<fld ty="u32" na="ulNumSwitchGroups" va="4"/>
 					<lst na="SwitchList" co="4">
 						<obj na="CAkSwitchPackage" ix="0">
-							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="Flesh"/>
+							<fld ty="sid" na="ulSwitchID" va="1153642577" hn="flesh"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="851347296"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="1">
-							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="Metal"/>
+							<fld ty="sid" na="ulSwitchID" va="2473969246" hn="metal"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="622245715"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="2">
-							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="Stone"/>
+							<fld ty="sid" na="ulSwitchID" va="1216965916" hn="stone"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="189659914"/>
 							</obj>
 						</obj>
 						<obj na="CAkSwitchPackage" ix="3">
-							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="Wood"/>
+							<fld ty="sid" na="ulSwitchID" va="2058049674" hn="wood"/>
 							<fld ty="u32" na="ulNumItems" va="1"/>
 							<obj na="NodeList">
 								<fld ty="tid" na="NodeID" va="572173411"/>
@@ -19251,7 +19251,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="211064428" hn="SFX_Champ_Combat_Sounds"/>
+						<fld ty="tid" na="OverrideBusId" va="211064428" hn="sfx_champ_combat_sounds"/>
 						<fld ty="tid" na="DirectParentID" va="0"/>
 						<fld ty="u8" na="byBitVector" va="1" vf="0x01">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="1"/>
@@ -19489,7 +19489,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="872676948"/>
 				<fld ty="u16" na="ulActionType" va="3074" vf="0x0C02 [SetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="sfx_environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -20039,7 +20039,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="837873353"/>
 				<fld ty="u16" na="ulActionType" va="3330" vf="0x0D02 [ResetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="sfx_environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -21536,7 +21536,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="438229325"/>
 				<fld ty="u16" na="ulActionType" va="3330" vf="0x0D02 [ResetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="sfx_environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>
@@ -22102,7 +22102,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 				<fld ty="sid" na="ulID" va="951886743"/>
 				<fld ty="u16" na="ulActionType" va="3074" vf="0x0C02 [SetBusVolume_M]"/>
 				<obj na="ActionInitialValues">
-					<fld ty="tid" na="idExt" va="573128568" hn="SFX_Environment"/>
+					<fld ty="tid" na="idExt" va="573128568" hn="sfx_environment"/>
 					<fld ty="u8" na="idExt_4" va="1" vf="0x01">
 						<fld ty="bit0" na="bIsBus" va="1"/>
 					</fld>

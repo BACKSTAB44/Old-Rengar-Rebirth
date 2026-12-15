@@ -1,7 +1,7 @@
-211064428 SFX_Champ_Combat_Sounds
-2232828494 SFX_Champ_Emotes
-2884657442 SFX_Champ_Special
-1259461568 SFX_Champ_Spells
-137676564 SFX_Champ_Spells_All
-573128568 SFX_Environment
-3213050561 VO_Champions
+211064428 sfx_champ_combat_sounds
+2232828494 sfx_champ_emotes
+2884657442 sfx_champ_special
+1259461568 sfx_champ_spells
+137676564 sfx_champ_spells_all
+573128568 sfx_environment
+3213050561 vo_champions

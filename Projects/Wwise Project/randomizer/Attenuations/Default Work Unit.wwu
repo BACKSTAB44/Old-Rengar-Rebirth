@@ -3,7 +3,7 @@
 	<Attenuations>
 		<WorkUnit Name="Default Work Unit" ID="{ABB6F66D-BA03-4AA1-B1D4-3304648E6840}" PersistMode="Standalone">
 			<ChildrenList>
-				<Attenuation Name="Short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" ShortID="133066238">
+				<Attenuation Name="short" ID="{5D387EC4-0B75-4596-B6BC-BE998DC66F52}" ShortID="133066238">
 					<PropertyList>
 						<Property Name="HeightSpreadEnable" Type="bool">
 							<ValueList>
@@ -27,7 +27,7 @@
 										</Point>
 										<Point>
 											<XPos>1350</XPos>
-											<YPos>-0</YPos>
+											<YPos>0</YPos>
 											<Flags>0</Flags>
 										</Point>
 										<Point>
@@ -95,7 +95,7 @@
 						</TransmissionHPFUsage>
 					</CurveUsageInfoList>
 				</Attenuation>
-				<Attenuation Name="Long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" ShortID="609179396">
+				<Attenuation Name="long" ID="{25A1F643-7EA1-41FE-A023-4DC05D0C04AD}" ShortID="609179396">
 					<PropertyList>
 						<Property Name="HeightSpreadEnable" Type="bool">
 							<ValueList>
@@ -120,7 +120,7 @@
 										</Point>
 										<Point>
 											<XPos>1750</XPos>
-											<YPos>-0</YPos>
+											<YPos>0</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Log1</SegmentShape>
 										</Point>
