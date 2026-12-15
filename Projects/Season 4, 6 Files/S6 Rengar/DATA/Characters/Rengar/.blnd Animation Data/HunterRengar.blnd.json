@@ -11,7 +11,13 @@
     "mCascadeBlendValue": 0.0,
     "mBlendDataAry": [
       {
-        "mFromAnimId": 24, #Joke
+        "mFromAnimId": 25, #Joke
+        "mToAnimId": 21, #Attack1
+        "mBlendFlags": 0,
+        "mBlendTime": 0.2
+      },
+      {
+        "mFromAnimId": 24, #Recall
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -47,7 +53,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 18, #Taunt_BASE
+        "mFromAnimId": 18, #Taunt
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -95,7 +101,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 10, #Spell1 (Attack4)
+        "mFromAnimId": 10, #Spell1
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -113,19 +119,19 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 7, #Laugh_BASE
+        "mFromAnimId": 7, #Laugh
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 6, #Idle2_BASE
+        "mFromAnimId": 6, #Idle2
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 5, #Idle1_BASE
+        "mFromAnimId": 5, #Idle1
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -137,7 +143,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 3, #Dance_BASE
+        "mFromAnimId": 3, #Dance
         "mToAnimId": 21, #Attack1
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -161,7 +167,13 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 24, #Joke
+        "mFromAnimId": 25, #Joke
+        "mToAnimId": 22, #Attack2
+        "mBlendFlags": 0,
+        "mBlendTime": 0.2
+      },
+      {
+        "mFromAnimId": 24, #Recall
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -197,7 +209,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 18, #Taunt_BASE
+        "mFromAnimId": 18, #Taunt
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -216,7 +228,7 @@
       },
       {
         "mFromAnimId": 15, #Spell4_Winddown
-        "mToAnimId": 22, #Attack2
+        "mToAnimId": 22, #Laugh
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
@@ -263,19 +275,19 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 7, #Laugh_BASE
+        "mFromAnimId": 7, #Laugh
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 6, #Idle2_BASE
+        "mFromAnimId": 6, #Idle2
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 5, #Idle1_BASE
+        "mFromAnimId": 5, #Idle1
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -287,7 +299,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 3, #Dance_BASE
+        "mFromAnimId": 3, #Dance
         "mToAnimId": 22, #Attack2
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -311,7 +323,13 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 24, #Joke
+        "mFromAnimId": 25, #Joke
+        "mToAnimId": 23, #Attack3
+        "mBlendFlags": 0,
+        "mBlendTime": 0.2
+      },
+      {
+        "mFromAnimId": 24, #Recall
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -341,13 +359,13 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 19, #Raw_LionGuy_recall
+        "mFromAnimId": 19,  #Raw_LionGuy_recall
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 18, #Taunt_BASE
+        "mFromAnimId": 18, #Taunt
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -413,19 +431,19 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 7, #Laugh_BASE
+        "mFromAnimId": 7, #Laugh
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 6, #Idle2_BASE
+        "mFromAnimId": 6, #Idle2
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 5, #Idle1_BASE
+        "mFromAnimId": 5, #Idle1
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -437,7 +455,7 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 3, #Dance_BASE
+        "mFromAnimId": 3, #Dance
         "mToAnimId": 23, #Attack3
         "mBlendFlags": 0,
         "mBlendTime": 0.2
@@ -461,90 +479,6 @@
         "mBlendTime": 0.2
       },
       {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 36, #Idle3_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 25, #Idle3_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 33, #Idle2_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 6, #Idle2_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 31, #Idle1_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 4, #Death
-        "mToAnimId": 5, #Idle1_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 36, #Idle3_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 25, #Idle3_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 33, #Idle2_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 6, #Idle2_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 31, #Idle1_TASSEL
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 5, #Idle1_BASE
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 43, #recall_winddown
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 28, #Recall
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
         "mFromAnimId": 0, #Channel
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
@@ -563,7 +497,7 @@
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 3, #Dance_BASE
+        "mFromAnimId": 3, #Dance
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
@@ -575,19 +509,19 @@
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 5, #Idle1_BASE
+        "mFromAnimId": 5, #Idle1
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 6, #Idle2_BASE
+        "mFromAnimId": 6, #Idle2
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 7, #Laugh_BASE
+        "mFromAnimId": 7, #Laugh
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
@@ -653,7 +587,7 @@
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 18, #Taunt_BASE
+        "mFromAnimId": 18, #Taunt
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
@@ -689,139 +623,31 @@
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 24, #Joke
+        "mFromAnimId": 24, #Recall
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 25, #Idle3_BASE
+        "mFromAnimId": 25, #Joke
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 26, #Spell1_Long
+        "mFromAnimId": 26, #Idle3
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 27, #run1_Fast_BASE
+        "mFromAnimId": 27, #Spell1_Long
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
       },
       {
-        "mFromAnimId": 28, #Recall
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 29, #run1_Fast
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 30, #run1_Fast_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 31, #Idle1_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 32, #Idle1
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 33, #Idle2_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 34, #Idle2
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 35, #Idle3
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 36, #Idle3_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 37, #Taunt_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 38, #Taunt
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 39, #Laugh_Tassel
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 40, #Laugh
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 41, #Dance
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 42, #Dance_TASSEL
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 43, #recall_winddown
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 44, #Hood_Loop
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 45, #Hood_Off
-        "mToAnimId": 4, #Death
-        "mBlendFlags": 0,
-        "mBlendTime": 0.0
-      },
-      {
-        "mFromAnimId": 46, #Hood_On_BASE
+        "mFromAnimId": 28, #run1_Fast
         "mToAnimId": 4, #Death
         "mBlendFlags": 0,
         "mBlendTime": 0.0
@@ -833,41 +659,27 @@
         "mBlendWeight": 1.0,
         "mBlendMode": 0,
         "mIndex": 0,
-        "mName": "Recall",
+        "mName": "channel",
         "mResourceSize": 48
       },
       {
         "mBlendWeight": 1.0,
         "mBlendMode": 0,
         "mIndex": 1,
-        "mName": "hood",
-        "mResourceSize": 48
-      },
-      {
-        "mBlendWeight": 1.0,
-        "mBlendMode": 0,
-        "mIndex": 2,
-        "mName": "Tassel",
-        "mResourceSize": 48
-      },
-      {
-        "mBlendWeight": 1.0,
-        "mBlendMode": 0,
-        "mIndex": 3,
         "mName": "Actions",
         "mResourceSize": 48
       },
       {
         "mBlendWeight": 1.0,
         "mBlendMode": 0,
-        "mIndex": 4,
+        "mIndex": 2,
         "mName": "Spell",
         "mResourceSize": 48
       },
       {
         "mBlendWeight": 1.0,
         "mBlendMode": 0,
-        "mIndex": 5,
+        "mIndex": 3,
         "mName": "Default",
         "mResourceSize": 48
       }
@@ -887,8 +699,8 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
-            "mName": "Default",
+            "mIndex": 0,
+            "mName": "channel",
             "mResourceSize": 48
           },
           "mUpdaterData": null,
@@ -916,8 +728,8 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
-            "mName": "Default",
+            "mIndex": 0,
+            "mName": "channel",
             "mResourceSize": 48
           },
           "mUpdaterData": null,
@@ -939,7 +751,7 @@
           "mStartTick": 0,
           "mEndTick": 60,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 16,
+          "mAnimDataIndex": 18,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -947,7 +759,7 @@
             "mUniqueID": 0,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_C_Cas.troy",
+                "mEffectName": "Rengar_Skin01_C_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -959,7 +771,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_C_Cas.troy",
+              "mEffectName": "Rengar_Skin01_C_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -984,7 +796,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1002,7 +814,7 @@
       {
         "mFlags": 2,
         "mUniqueID": 3,
-        "mName": "Dance_BASE",
+        "mName": "Dance",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 323,
@@ -1045,43 +857,14 @@
               "mDataID": 0,
               "mFrame": 0.0
             },
-            "mName": "Dance_BASE",
-            "mResourceSize": 184
+            "mName": "Dance",
+            "mResourceSize": 180
           },
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
-            "mName": "Default",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 84
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 4,
-        "mName": "Death",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 67,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 3,
-          "mEventData": null,
-          "mMaskData": null,
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1097,9 +880,38 @@
         "mResourceSize": 80
       },
       {
-        "mFlags": 3,
+        "mFlags": 0,
+        "mUniqueID": 4,
+        "mName": "Death",
+        "mClipData": {
+          "mStartTick": 0,
+          "mEndTick": 67,
+          "mTickDuration": 0.033333335,
+          "mAnimDataIndex": 3,
+          "mEventData": null,
+          "mMaskData": null,
+          "mTrackData": {
+            "mBlendWeight": 1.0,
+            "mBlendMode": 0,
+            "mIndex": 1,
+            "mName": "Actions",
+            "mResourceSize": 48
+          },
+          "mUpdaterData": null,
+          "mSyncGroupName": null,
+          "mSyncGroup": 0,
+          "mExtBuffer": [
+            0,
+            0
+          ],
+          "mClipTypeID": 1
+        },
+        "mResourceSize": 80
+      },
+      {
+        "mFlags": 2,
         "mUniqueID": 5,
-        "mName": "Idle1_BASE",
+        "mName": "Idle1",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 60,
@@ -1110,7 +922,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1123,12 +935,12 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 84
+        "mResourceSize": 80
       },
       {
-        "mFlags": 1,
+        "mFlags": 0,
         "mUniqueID": 6,
-        "mName": "Idle2_BASE",
+        "mName": "Idle2",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 300,
@@ -1139,7 +951,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1152,12 +964,12 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 84
+        "mResourceSize": 80
       },
       {
-        "mFlags": 1,
+        "mFlags": 0,
         "mUniqueID": 7,
-        "mName": "Laugh_BASE",
+        "mName": "Laugh",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 118,
@@ -1200,14 +1012,14 @@
               "mDataID": 0,
               "mFrame": 0.0
             },
-            "mName": "Laugh_BASE",
-            "mResourceSize": 184
+            "mName": "Laugh",
+            "mResourceSize": 180
           },
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1220,7 +1032,7 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 84
+        "mResourceSize": 80
       },
       {
         "mFlags": 2,
@@ -1230,13 +1042,13 @@
           "mStartTick": 0,
           "mEndTick": 30,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 23,
+          "mAnimDataIndex": 9,
           "mEventData": null,
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1259,13 +1071,13 @@
           "mStartTick": 0,
           "mEndTick": 30,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 9,
+          "mAnimDataIndex": 10,
           "mEventData": null,
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1288,7 +1100,7 @@
           "mStartTick": 0,
           "mEndTick": 50,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 10,
+          "mAnimDataIndex": 11,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1296,7 +1108,7 @@
             "mUniqueID": 3,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+                "mEffectName": "Rengar_Skin01_Q_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -1308,7 +1120,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+              "mEffectName": "Rengar_Skin01_Q_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -1333,7 +1145,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1356,13 +1168,13 @@
           "mStartTick": 0,
           "mEndTick": 40,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 19,
+          "mAnimDataIndex": 21,
           "mEventData": null,
           "mMaskData": {
             "mFormatToken": 1270564215,
             "mVersion": 0,
             "mFlags": 0,
-            "mNumElement": 82,
+            "mNumElement": 80,
             "mUniqueID": 0,
             "mWeight": 0.0,
             "mJointHash": {
@@ -1374,12 +1186,12 @@
               "mJointNdx": 0
             },
             "mName": "TopBody",
-            "mResourceSize": 1712
+            "mResourceSize": 1672
           },
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 4,
+            "mIndex": 2,
             "mName": "Spell",
             "mResourceSize": 48
           },
@@ -1402,13 +1214,13 @@
           "mStartTick": 0,
           "mEndTick": 56,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 20,
+          "mAnimDataIndex": 22,
           "mEventData": null,
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1437,7 +1249,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1466,7 +1278,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1495,7 +1307,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1518,13 +1330,13 @@
           "mStartTick": 0,
           "mEndTick": 50,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 17,
+          "mAnimDataIndex": 19,
           "mEventData": null,
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1553,7 +1365,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1569,14 +1381,14 @@
         "mResourceSize": 80
       },
       {
-        "mFlags": 1,
+        "mFlags": 0,
         "mUniqueID": 18,
-        "mName": "Taunt_BASE",
+        "mName": "Taunt",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 165,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 11,
+          "mAnimDataIndex": 12,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1614,14 +1426,14 @@
               "mDataID": 0,
               "mFrame": 0.0
             },
-            "mName": "Taunt_BASE",
-            "mResourceSize": 184
+            "mName": "Taunt",
+            "mResourceSize": 180
           },
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1634,7 +1446,7 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 84
+        "mResourceSize": 80
       },
       {
         "mFlags": 8,
@@ -1650,7 +1462,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1679,7 +1491,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1702,7 +1514,7 @@
           "mStartTick": 0,
           "mEndTick": 60,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 12,
+          "mAnimDataIndex": 13,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1710,7 +1522,7 @@
             "mUniqueID": 5,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_BA1_Cas.troy",
+                "mEffectName": "Rengar_Skin01_BA1_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -1722,7 +1534,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_BA1_Cas.troy",
+              "mEffectName": "Rengar_Skin01_BA1_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -1747,7 +1559,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1770,7 +1582,7 @@
           "mStartTick": 0,
           "mEndTick": 60,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 13,
+          "mAnimDataIndex": 14,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1778,7 +1590,7 @@
             "mUniqueID": 6,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_BA2_Cas.troy",
+                "mEffectName": "Rengar_Skin01_BA2_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -1790,7 +1602,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_BA2_Cas.troy",
+              "mEffectName": "Rengar_Skin01_BA2_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -1815,7 +1627,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1838,7 +1650,7 @@
           "mStartTick": 0,
           "mEndTick": 62,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 14,
+          "mAnimDataIndex": 15,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1846,7 +1658,7 @@
             "mUniqueID": 7,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_BA3_Cas.troy",
+                "mEffectName": "Rengar_Skin01_BA3_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -1858,7 +1670,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_BA3_Cas.troy",
+              "mEffectName": "Rengar_Skin01_BA3_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -1883,7 +1695,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -1899,14 +1711,25 @@
         "mResourceSize": 80
       },
       {
-        "mFlags": 1,
+        "mFlags": 2,
         "mUniqueID": 24,
+        "mName": "Recall",
+        "mClipData": {
+          "mTrackIndex": 0,
+          "mNumPairs": 2,
+          "mClipTypeID": 3
+        },
+        "mResourceSize": 48
+      },
+      {
+        "mFlags": 0,
+        "mUniqueID": 25,
         "mName": "Joke",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 164,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 29,
+          "mAnimDataIndex": 17,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -1951,7 +1774,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1967,20 +1790,20 @@
         "mResourceSize": 80
       },
       {
-        "mFlags": 1,
-        "mUniqueID": 25,
-        "mName": "Idle3_BASE",
+        "mFlags": 0,
+        "mUniqueID": 26,
+        "mName": "Idle3",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 239,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 15,
+          "mAnimDataIndex": 16,
           "mEventData": null,
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -1993,17 +1816,17 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 84
+        "mResourceSize": 80
       },
       {
         "mFlags": 0,
-        "mUniqueID": 26,
+        "mUniqueID": 27,
         "mName": "Spell1_Long",
         "mClipData": {
           "mStartTick": 0,
           "mEndTick": 50,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 18,
+          "mAnimDataIndex": 20,
           "mEventData": {
             "mFormatToken": 0,
             "mVersion": 0,
@@ -2011,7 +1834,7 @@
             "mUniqueID": 9,
             "mEventArray": [
               {
-                "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+                "mEffectName": "Rengar_Skin01_Q_Cas.troy",
                 "mBoneName": "",
                 "mTargetBoneName": "",
                 "mEndFrame": -1.0,
@@ -2023,7 +1846,7 @@
               }
             ],
             "mEventData": {
-              "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+              "mEffectName": "Rengar_Skin01_Q_Cas.troy",
               "mBoneName": "",
               "mTargetBoneName": "",
               "mEndFrame": -1.0,
@@ -2048,7 +1871,7 @@
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 3,
+            "mIndex": 1,
             "mName": "Actions",
             "mResourceSize": 48
           },
@@ -2064,562 +1887,20 @@
         "mResourceSize": 84
       },
       {
-        "mFlags": 3,
-        "mUniqueID": 27,
-        "mName": "run1_Fast_BASE",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 30,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 21,
-          "mEventData": null,
-          "mMaskData": null,
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 5,
-            "mName": "Default",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
+        "mFlags": 2,
         "mUniqueID": 28,
-        "mName": "Recall",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 260,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 22,
-          "mEventData": {
-            "mFormatToken": 0,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mUniqueID": 10,
-            "mEventArray": [
-              {
-                "mEndFrame": -1.0,
-                "mShowSubmeshHash": 456276,
-                "mHideSubmeshHash": 0,
-                "mEventTypeId": 3,
-                "mFlags": 0,
-                "mFrame": 67.0,
-                "mName": "hood",
-                "mResourceSize": 0
-              },
-              {
-                "mEffectName": "rengar_skin02_recall_start_sound.troy",
-                "mBoneName": "root",
-                "mTargetBoneName": "",
-                "mEndFrame": -1.0,
-                "mEventTypeId": 2,
-                "mFlags": 2,
-                "mFrame": 0.0,
-                "mName": "AUDIO_event",
-                "mResourceSize": 0
-              }
-            ],
-            "mEventData": {
-              "mEndFrame": -1.0,
-              "mShowSubmeshHash": 456276,
-              "mHideSubmeshHash": 0,
-              "mEventTypeId": 3,
-              "mFlags": 0,
-              "mFrame": 67.0,
-              "mName": "hood",
-              "mResourceSize": 0
-            },
-            "mEventNameHash": {
-              "mDataID": 0,
-              "mNameHash": 3147851415
-            },
-            "mEventFrame": {
-              "mDataID": 1,
-              "mFrame": 0.0
-            },
-            "mName": "Recall",
-            "mResourceSize": 236
-          },
-          "mMaskData": null,
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 0,
-            "mName": "Recall",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 80
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 29,
         "mName": "run1_Fast",
         "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 52
-      },
-      {
-        "mFlags": 6,
-        "mUniqueID": 30,
-        "mName": "run1_Fast_TASSEL",
-        "mClipData": {
           "mStartTick": 0,
           "mEndTick": 30,
           "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 24,
+          "mAnimDataIndex": 23,
           "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 92
-      },
-      {
-        "mFlags": 6,
-        "mUniqueID": 31,
-        "mName": "Idle1_TASSEL",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 60,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 25,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 32,
-        "mName": "Idle1",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 4,
-        "mUniqueID": 33,
-        "mName": "Idle2_TASSEL",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 300,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 26,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 34,
-        "mName": "Idle2",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 35,
-        "mName": "Idle3",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 4,
-        "mUniqueID": 36,
-        "mName": "Idle3_TASSEL",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 239,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 27,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 4,
-        "mUniqueID": 37,
-        "mName": "Taunt_TASSEL",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 165,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 28,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 38,
-        "mName": "Taunt",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 4,
-        "mUniqueID": 39,
-        "mName": "Laugh_Tassel",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 118,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 30,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 40,
-        "mName": "Laugh",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 41,
-        "mName": "Dance",
-        "mClipData": {
-          "mClipFlag": 0,
-          "mNumClips": 2,
-          "mClipTypeID": 4
-        },
-        "mResourceSize": 48
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 42,
-        "mName": "Dance_TASSEL",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 323,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 31,
-          "mEventData": null,
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 2,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Tassel",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 2,
-            "mName": "Tassel",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 43,
-        "mName": "recall_winddown",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 60,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 4,
-          "mEventData": {
-            "mFormatToken": 0,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mUniqueID": 11,
-            "mEventArray": [
-              {
-                "mEndFrame": 2.0,
-                "mShowSubmeshHash": 456276,
-                "mHideSubmeshHash": 0,
-                "mEventTypeId": 3,
-                "mFlags": 0,
-                "mFrame": 0.0,
-                "mName": "winddown",
-                "mResourceSize": 0
-              }
-            ],
-            "mEventData": {
-              "mEndFrame": 2.0,
-              "mShowSubmeshHash": 456276,
-              "mHideSubmeshHash": 0,
-              "mEventTypeId": 3,
-              "mFlags": 0,
-              "mFrame": 0.0,
-              "mName": "winddown",
-              "mResourceSize": 0
-            },
-            "mEventNameHash": {
-              "mDataID": 0,
-              "mNameHash": 3990258979
-            },
-            "mEventFrame": {
-              "mDataID": 0,
-              "mFrame": 0.0
-            },
-            "mName": "recall_winddown",
-            "mResourceSize": 128
-          },
           "mMaskData": null,
           "mTrackData": {
             "mBlendWeight": 1.0,
             "mBlendMode": 0,
-            "mIndex": 5,
+            "mIndex": 3,
             "mName": "Default",
             "mResourceSize": 48
           },
@@ -2632,267 +1913,7 @@
           ],
           "mClipTypeID": 1
         },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 2,
-        "mUniqueID": 44,
-        "mName": "Hood_Loop",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 1,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 32,
-          "mEventData": {
-            "mFormatToken": 0,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mUniqueID": 12,
-            "mEventArray": [
-              {
-                "mEndFrame": -1.0,
-                "mShowSubmeshHash": 456276,
-                "mHideSubmeshHash": 0,
-                "mEventTypeId": 3,
-                "mFlags": 0,
-                "mFrame": 0.0,
-                "mName": "hoodloop",
-                "mResourceSize": 0
-              }
-            ],
-            "mEventData": {
-              "mEndFrame": -1.0,
-              "mShowSubmeshHash": 456276,
-              "mHideSubmeshHash": 0,
-              "mEventTypeId": 3,
-              "mFlags": 0,
-              "mFrame": 0.0,
-              "mName": "hoodloop",
-              "mResourceSize": 0
-            },
-            "mEventNameHash": {
-              "mDataID": 0,
-              "mNameHash": 656951161
-            },
-            "mEventFrame": {
-              "mDataID": 0,
-              "mFrame": 0.0
-            },
-            "mName": "Hood_Loop",
-            "mResourceSize": 124
-          },
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 1,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "Hood",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 1,
-            "mName": "hood",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
         "mResourceSize": 84
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 45,
-        "mName": "Hood_Off",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 60,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 33,
-          "mEventData": {
-            "mFormatToken": 0,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mUniqueID": 13,
-            "mEventArray": [
-              {
-                "mEndFrame": 17.0,
-                "mShowSubmeshHash": 456276,
-                "mHideSubmeshHash": 0,
-                "mEventTypeId": 3,
-                "mFlags": 0,
-                "mFrame": 0.0,
-                "mName": "hoodoff",
-                "mResourceSize": 0
-              }
-            ],
-            "mEventData": {
-              "mEndFrame": 17.0,
-              "mShowSubmeshHash": 456276,
-              "mHideSubmeshHash": 0,
-              "mEventTypeId": 3,
-              "mFlags": 0,
-              "mFrame": 0.0,
-              "mName": "hoodoff",
-              "mResourceSize": 0
-            },
-            "mEventNameHash": {
-              "mDataID": 0,
-              "mNameHash": 1975483710
-            },
-            "mEventFrame": {
-              "mDataID": 0,
-              "mFrame": 0.0
-            },
-            "mName": "Hood_Off",
-            "mResourceSize": 120
-          },
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 3,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "arm",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 1,
-            "mName": "hood",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 84
-      },
-      {
-        "mFlags": 8,
-        "mUniqueID": 46,
-        "mName": "Hood_On_BASE",
-        "mClipData": {
-          "mStartTick": 0,
-          "mEndTick": 60,
-          "mTickDuration": 0.033333335,
-          "mAnimDataIndex": 34,
-          "mEventData": {
-            "mFormatToken": 0,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mUniqueID": 14,
-            "mEventArray": [
-              {
-                "mEndFrame": -1.0,
-                "mShowSubmeshHash": 456276,
-                "mHideSubmeshHash": 0,
-                "mEventTypeId": 3,
-                "mFlags": 0,
-                "mFrame": 14.0,
-                "mName": "HoodOn",
-                "mResourceSize": 0
-              }
-            ],
-            "mEventData": {
-              "mEndFrame": -1.0,
-              "mShowSubmeshHash": 456276,
-              "mHideSubmeshHash": 0,
-              "mEventTypeId": 3,
-              "mFlags": 0,
-              "mFrame": 14.0,
-              "mName": "HoodOn",
-              "mResourceSize": 0
-            },
-            "mEventNameHash": {
-              "mDataID": 0,
-              "mNameHash": 3252438080
-            },
-            "mEventFrame": {
-              "mDataID": 0,
-              "mFrame": 14.0
-            },
-            "mName": "Hood_On_BASE",
-            "mResourceSize": 124
-          },
-          "mMaskData": {
-            "mFormatToken": 1270564215,
-            "mVersion": 0,
-            "mFlags": 0,
-            "mNumElement": 82,
-            "mUniqueID": 3,
-            "mWeight": 0.0,
-            "mJointHash": {
-              "mWeightID": 0,
-              "mJointHash": 0
-            },
-            "mJointNdx": {
-              "mWeightID": 0,
-              "mJointNdx": 0
-            },
-            "mName": "arm",
-            "mResourceSize": 1712
-          },
-          "mTrackData": {
-            "mBlendWeight": 1.0,
-            "mBlendMode": 0,
-            "mIndex": 1,
-            "mName": "hood",
-            "mResourceSize": 48
-          },
-          "mUpdaterData": null,
-          "mSyncGroupName": null,
-          "mSyncGroup": 0,
-          "mExtBuffer": [
-            0,
-            0
-          ],
-          "mClipTypeID": 1
-        },
-        "mResourceSize": 88
-      },
-      {
-        "mFlags": 0,
-        "mUniqueID": 47,
-        "mName": "Hood_On",
-        "mClipData": {
-          "mTrackIndex": 0,
-          "mNumPairs": 2,
-          "mClipTypeID": 3
-        },
-        "mResourceSize": 48
       }
     ],
     "mMaskDataAry": [
@@ -2900,7 +1921,7 @@
         "mFormatToken": 1270564215,
         "mVersion": 0,
         "mFlags": 0,
-        "mNumElement": 82,
+        "mNumElement": 80,
         "mUniqueID": 0,
         "mWeight": 0.0,
         "mJointHash": {
@@ -2912,61 +1933,7 @@
           "mJointNdx": 0
         },
         "mName": "TopBody",
-        "mResourceSize": 1712
-      },
-      {
-        "mFormatToken": 1270564215,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mNumElement": 82,
-        "mUniqueID": 1,
-        "mWeight": 0.0,
-        "mJointHash": {
-          "mWeightID": 0,
-          "mJointHash": 0
-        },
-        "mJointNdx": {
-          "mWeightID": 0,
-          "mJointNdx": 0
-        },
-        "mName": "Hood",
-        "mResourceSize": 1712
-      },
-      {
-        "mFormatToken": 1270564215,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mNumElement": 82,
-        "mUniqueID": 2,
-        "mWeight": 0.0,
-        "mJointHash": {
-          "mWeightID": 0,
-          "mJointHash": 0
-        },
-        "mJointNdx": {
-          "mWeightID": 0,
-          "mJointNdx": 0
-        },
-        "mName": "Tassel",
-        "mResourceSize": 1712
-      },
-      {
-        "mFormatToken": 1270564215,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mNumElement": 82,
-        "mUniqueID": 3,
-        "mWeight": 0.0,
-        "mJointHash": {
-          "mWeightID": 0,
-          "mJointHash": 0
-        },
-        "mJointNdx": {
-          "mWeightID": 0,
-          "mJointNdx": 0
-        },
-        "mName": "arm",
-        "mResourceSize": 1712
+        "mResourceSize": 1672
       }
     ],
     "mEventDataAry": [
@@ -2977,7 +1944,7 @@
         "mUniqueID": 0,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_C_Cas.troy",
+            "mEffectName": "Rengar_Skin01_C_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -2989,7 +1956,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_C_Cas.troy",
+          "mEffectName": "Rengar_Skin01_C_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3047,8 +2014,8 @@
           "mDataID": 0,
           "mFrame": 0.0
         },
-        "mName": "Dance_BASE",
-        "mResourceSize": 184
+        "mName": "Dance",
+        "mResourceSize": 180
       },
       {
         "mFormatToken": 0,
@@ -3087,8 +2054,8 @@
           "mDataID": 0,
           "mFrame": 0.0
         },
-        "mName": "Laugh_BASE",
-        "mResourceSize": 184
+        "mName": "Laugh",
+        "mResourceSize": 180
       },
       {
         "mFormatToken": 0,
@@ -3097,7 +2064,7 @@
         "mUniqueID": 3,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+            "mEffectName": "Rengar_Skin01_Q_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -3109,7 +2076,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+          "mEffectName": "Rengar_Skin01_Q_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3167,8 +2134,8 @@
           "mDataID": 0,
           "mFrame": 0.0
         },
-        "mName": "Taunt_BASE",
-        "mResourceSize": 184
+        "mName": "Taunt",
+        "mResourceSize": 180
       },
       {
         "mFormatToken": 0,
@@ -3177,7 +2144,7 @@
         "mUniqueID": 5,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_BA1_Cas.troy",
+            "mEffectName": "Rengar_Skin01_BA1_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -3189,7 +2156,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_BA1_Cas.troy",
+          "mEffectName": "Rengar_Skin01_BA1_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3217,7 +2184,7 @@
         "mUniqueID": 6,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_BA2_Cas.troy",
+            "mEffectName": "Rengar_Skin01_BA2_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -3229,7 +2196,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_BA2_Cas.troy",
+          "mEffectName": "Rengar_Skin01_BA2_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3257,7 +2224,7 @@
         "mUniqueID": 7,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_BA3_Cas.troy",
+            "mEffectName": "Rengar_Skin01_BA3_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -3269,7 +2236,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_BA3_Cas.troy",
+          "mEffectName": "Rengar_Skin01_BA3_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3337,7 +2304,7 @@
         "mUniqueID": 9,
         "mEventArray": [
           {
-            "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+            "mEffectName": "Rengar_Skin01_Q_Cas.troy",
             "mBoneName": "",
             "mTargetBoneName": "",
             "mEndFrame": -1.0,
@@ -3349,7 +2316,7 @@
           }
         ],
         "mEventData": {
-          "mEffectName": "Rengar_Skin02_Q_Cas.troy",
+          "mEffectName": "Rengar_Skin01_Q_Cas.troy",
           "mBoneName": "",
           "mTargetBoneName": "",
           "mEndFrame": -1.0,
@@ -3369,221 +2336,9 @@
         },
         "mName": "Spell1_Long",
         "mResourceSize": 160
-      },
-      {
-        "mFormatToken": 0,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mUniqueID": 10,
-        "mEventArray": [
-          {
-            "mEndFrame": -1.0,
-            "mShowSubmeshHash": 456276,
-            "mHideSubmeshHash": 0,
-            "mEventTypeId": 3,
-            "mFlags": 0,
-            "mFrame": 67.0,
-            "mName": "hood",
-            "mResourceSize": 0
-          },
-          {
-            "mEffectName": "rengar_skin02_recall_start_sound.troy",
-            "mBoneName": "root",
-            "mTargetBoneName": "",
-            "mEndFrame": -1.0,
-            "mEventTypeId": 2,
-            "mFlags": 2,
-            "mFrame": 0.0,
-            "mName": "AUDIO_event",
-            "mResourceSize": 0
-          }
-        ],
-        "mEventData": {
-          "mEndFrame": -1.0,
-          "mShowSubmeshHash": 456276,
-          "mHideSubmeshHash": 0,
-          "mEventTypeId": 3,
-          "mFlags": 0,
-          "mFrame": 67.0,
-          "mName": "hood",
-          "mResourceSize": 0
-        },
-        "mEventNameHash": {
-          "mDataID": 0,
-          "mNameHash": 3147851415
-        },
-        "mEventFrame": {
-          "mDataID": 1,
-          "mFrame": 0.0
-        },
-        "mName": "Recall",
-        "mResourceSize": 236
-      },
-      {
-        "mFormatToken": 0,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mUniqueID": 11,
-        "mEventArray": [
-          {
-            "mEndFrame": 2.0,
-            "mShowSubmeshHash": 456276,
-            "mHideSubmeshHash": 0,
-            "mEventTypeId": 3,
-            "mFlags": 0,
-            "mFrame": 0.0,
-            "mName": "winddown",
-            "mResourceSize": 0
-          }
-        ],
-        "mEventData": {
-          "mEndFrame": 2.0,
-          "mShowSubmeshHash": 456276,
-          "mHideSubmeshHash": 0,
-          "mEventTypeId": 3,
-          "mFlags": 0,
-          "mFrame": 0.0,
-          "mName": "winddown",
-          "mResourceSize": 0
-        },
-        "mEventNameHash": {
-          "mDataID": 0,
-          "mNameHash": 3990258979
-        },
-        "mEventFrame": {
-          "mDataID": 0,
-          "mFrame": 0.0
-        },
-        "mName": "recall_winddown",
-        "mResourceSize": 128
-      },
-      {
-        "mFormatToken": 0,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mUniqueID": 12,
-        "mEventArray": [
-          {
-            "mEndFrame": -1.0,
-            "mShowSubmeshHash": 456276,
-            "mHideSubmeshHash": 0,
-            "mEventTypeId": 3,
-            "mFlags": 0,
-            "mFrame": 0.0,
-            "mName": "hoodloop",
-            "mResourceSize": 0
-          }
-        ],
-        "mEventData": {
-          "mEndFrame": -1.0,
-          "mShowSubmeshHash": 456276,
-          "mHideSubmeshHash": 0,
-          "mEventTypeId": 3,
-          "mFlags": 0,
-          "mFrame": 0.0,
-          "mName": "hoodloop",
-          "mResourceSize": 0
-        },
-        "mEventNameHash": {
-          "mDataID": 0,
-          "mNameHash": 656951161
-        },
-        "mEventFrame": {
-          "mDataID": 0,
-          "mFrame": 0.0
-        },
-        "mName": "Hood_Loop",
-        "mResourceSize": 124
-      },
-      {
-        "mFormatToken": 0,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mUniqueID": 13,
-        "mEventArray": [
-          {
-            "mEndFrame": 17.0,
-            "mShowSubmeshHash": 456276,
-            "mHideSubmeshHash": 0,
-            "mEventTypeId": 3,
-            "mFlags": 0,
-            "mFrame": 0.0,
-            "mName": "hoodoff",
-            "mResourceSize": 0
-          }
-        ],
-        "mEventData": {
-          "mEndFrame": 17.0,
-          "mShowSubmeshHash": 456276,
-          "mHideSubmeshHash": 0,
-          "mEventTypeId": 3,
-          "mFlags": 0,
-          "mFrame": 0.0,
-          "mName": "hoodoff",
-          "mResourceSize": 0
-        },
-        "mEventNameHash": {
-          "mDataID": 0,
-          "mNameHash": 1975483710
-        },
-        "mEventFrame": {
-          "mDataID": 0,
-          "mFrame": 0.0
-        },
-        "mName": "Hood_Off",
-        "mResourceSize": 120
-      },
-      {
-        "mFormatToken": 0,
-        "mVersion": 0,
-        "mFlags": 0,
-        "mUniqueID": 14,
-        "mEventArray": [
-          {
-            "mEndFrame": -1.0,
-            "mShowSubmeshHash": 456276,
-            "mHideSubmeshHash": 0,
-            "mEventTypeId": 3,
-            "mFlags": 0,
-            "mFrame": 14.0,
-            "mName": "HoodOn",
-            "mResourceSize": 0
-          }
-        ],
-        "mEventData": {
-          "mEndFrame": -1.0,
-          "mShowSubmeshHash": 456276,
-          "mHideSubmeshHash": 0,
-          "mEventTypeId": 3,
-          "mFlags": 0,
-          "mFrame": 14.0,
-          "mName": "HoodOn",
-          "mResourceSize": 0
-        },
-        "mEventNameHash": {
-          "mDataID": 0,
-          "mNameHash": 3252438080
-        },
-        "mEventFrame": {
-          "mDataID": 0,
-          "mFrame": 14.0
-        },
-        "mName": "Hood_On_BASE",
-        "mResourceSize": 124
       }
     ],
     "mAnimDataAry": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
       null,
       null,
       null,
@@ -3638,6 +2393,9 @@
         "path": "characters/rengar/skins/base/animations/rengar_recall_idle.anm"
       },
       {
+        "path": "characters/rengar/skins/base/animations/rengar_run1.anm"
+      },
+      {
         "path": "characters/rengar/skins/base/animations/rengar_run2.anm"
       },
       {
@@ -3659,6 +2417,9 @@
         "path": "characters/rengar/skins/base/animations/rengar_idle3.anm"
       },
       {
+        "path": "characters/rengar/skins/base/animations/rengar_joke.anm"
+      },
+      {
         "path": "characters/rengar/skins/base/animations/rengar_crit.anm"
       },
       {
@@ -3675,49 +2436,10 @@
       },
       {
         "path": "characters/rengar/skins/base/animations/rengar_run1_fast.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_recall.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_run1.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_run1_fast.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_idle1.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_idle2.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_idle3.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_taunt.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_joke.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_laugh.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_dance.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_hood_loop.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_hood_off.anm"
-      },
-      {
-        "path": "characters/rengar/skins/skin02/rengar_skin02_hood_on.anm"
       }
     ],
     "mSkeleton": {
-      "path": "characters/rengar/skins/skin02/rengar_skin02.skl"
+      "path": "characters/rengar/skins/skin01/rengar_hunter.skl"
     },
     "mResourceSize": 0
   }
