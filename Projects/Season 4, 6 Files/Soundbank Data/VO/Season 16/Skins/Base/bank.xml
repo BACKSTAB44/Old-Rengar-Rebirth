@@ -1138,7 +1138,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2829881979"/>
+						<fld ty="tid" na="OverrideBusId" va="2829881979" hn="vo_champion2d_stereo"/>
 						<fld ty="tid" na="DirectParentID" va="11449"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>
@@ -3596,7 +3596,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 						<fld ty="u8" na="bIsOverrideParentMetadata" va="0" vf="0x00"/>
 						<fld ty="u8" na="uNumFx" va="0"/>
 						<fld ty="u8" na="bOverrideAttachmentParams" va="0" vf="0x00"/>
-						<fld ty="tid" na="OverrideBusId" va="2829881979"/>
+						<fld ty="tid" na="OverrideBusId" va="2829881979" hn="vo_champion2d_stereo"/>
 						<fld ty="tid" na="DirectParentID" va="11449"/>
 						<fld ty="u8" na="byBitVector" va="0" vf="0x00">
 							<fld ty="bit0" na="bPriorityOverrideParent" va="0"/>

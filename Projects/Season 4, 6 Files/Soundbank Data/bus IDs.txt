@@ -4,4 +4,5 @@
 1259461568 sfx_champ_spells
 137676564 sfx_champ_spells_all
 573128568 sfx_environment
+2829881979 vo_champion2d_stereo
 3213050561 vo_champions

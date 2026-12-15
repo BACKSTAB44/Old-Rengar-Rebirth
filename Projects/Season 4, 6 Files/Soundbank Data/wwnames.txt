@@ -135,6 +135,7 @@ sfx_champ_special
 sfx_champ_spells
 sfx_champ_spells_all
 sfx_environment
+stone
 Stop_sfx_HunterRengar_RengarQbuff_OnBuffActivate
 Stop_sfx_HunterRengar_RengarR_buffactivateheartbeat
 Stop_sfx_HunterRengar_RengarR_OnBuffActivate
@@ -148,6 +149,9 @@ Stop_sfx_Rengar_RengarR_OnBuffDeactivate
 Stop_sfx_RengarSkin01_RengarR_buffactivateheartbeat
 Stop_sfx_RengarSkin01_RengarR_OnBuffActivate
 Stop_sfx_RengarSkin01_RengarR_OnBuffDeactivate
-stone
+vo_champion2d_mono
+vo_champion2d_stereo
 vo_champions
+vo_champions2d
+vo_unit_responses
 wood
