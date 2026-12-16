@@ -19,7 +19,6 @@ entries: map[hash,embed] = {
             tagEventList: list[string] = {
                 "Rengar"
                 "RengarSkin02"
-                "Old"
             }
             bankUnits: list2[embed] = {
                 BankUnit {
@@ -1220,7 +1219,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin02_E_Max_Mis"
         particlePath: string = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_E_Max_Mis"
-        soundPersistentDefault: string = "Play_sfx_Old_RengarEEmp_OML"
+        soundPersistentDefault: string = "Play_sfx_Rengar_RengarEEmp_OML"
         objectPath: hash = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_E_Max_Mis"
     }
     "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_R_Buf" = VfxSystemDefinitionData {
@@ -2285,7 +2284,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin02_E_Mis"
         particlePath: string = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_E_Mis"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarE_OML"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarE_OML"
         objectPath: hash = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_E_Mis"
     }
     "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Cas2" = VfxSystemDefinitionData {
@@ -2550,7 +2549,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin02_Q_Cas2"
         particlePath: string = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Cas2"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarQ_Stab"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarQAttack_hit"
         voiceOverOnCreateDefault: string = "Play_vo_Rengar_RengarQ_cast3D"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Cas2"
@@ -3107,7 +3106,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin02_Q_Max_Tar"
         particlePath: string = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Max_Tar"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarQEmp_Stab"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarQ_hit"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Max_Tar"
     }
@@ -4859,7 +4858,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Skin02_P_Buf_Max"
         particlePath: string = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_P_Buf_Max"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarP_MaxFerocity"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarManager_buffactivate"
         objectPath: hash = "Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_P_Buf_Max"
     }
     "Characters/Rengar/Skins/Skin2/Resources" = ResourceResolver {

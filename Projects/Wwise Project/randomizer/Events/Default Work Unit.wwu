@@ -9,7 +9,7 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
-						<Event Name="Play_sfx_Old_RengarQ_Stab" ID="{FD099423-1E9A-4CCB-B62B-D3CD9371C095}">
+						<Event Name="Play_sfx_Rengar_RengarQAttack_hit" ID="{FD099423-1E9A-4CCB-B62B-D3CD9371C095}">
 							<ChildrenList>
 								<Action Name="" ID="{CCD89880-D5BD-4DC1-8788-491216D3E454}" ShortID="902996520">
 									<ReferenceList>
@@ -20,7 +20,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarP_Leap_Grass" ID="{36A171A8-7D72-4186-BDC9-F256D947D131}">
+						<Event Name="Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate" ID="{36A171A8-7D72-4186-BDC9-F256D947D131}">
 							<ChildrenList>
 								<Action Name="" ID="{48DC14D4-D04D-46CC-8F9E-0CA731FE176A}" ShortID="718093795">
 									<ReferenceList>
@@ -31,7 +31,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarEEmp_OH" ID="{4E031159-56CD-4663-A204-B0B8684E8638}">
+						<Event Name="Play_sfx_Rengar_RengarEEmp_OH" ID="{4E031159-56CD-4663-A204-B0B8684E8638}">
 							<ChildrenList>
 								<Action Name="" ID="{852256AC-70FC-4E53-8730-8898D8F61011}" ShortID="553908893">
 									<ReferenceList>
@@ -49,7 +49,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarE_OH" ID="{7BA61CDF-885E-4C5F-853A-1A8285963E47}">
+						<Event Name="Play_sfx_Rengar_RengarE_OH" ID="{7BA61CDF-885E-4C5F-853A-1A8285963E47}">
 							<ChildrenList>
 								<Action Name="" ID="{A149C2DC-9654-4D55-AF05-B73E0E0233A7}" ShortID="687043681">
 									<ReferenceList>
@@ -60,7 +60,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarEEmp_OML" ID="{F241709F-420B-44DE-8957-A88EDF103847}">
+						<Event Name="Play_sfx_Rengar_RengarEEmp_OML" ID="{F241709F-420B-44DE-8957-A88EDF103847}">
 							<ChildrenList>
 								<Action Name="" ID="{C942F5CD-77DD-4F1B-BB3B-EDD22B9F7F50}" ShortID="1064714561">
 									<ReferenceList>
@@ -71,7 +71,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarQEmp_Stab" ID="{F3093717-CFAA-46C8-923B-400AB44C035D}">
+						<Event Name="Play_sfx_Rengar_RengarQ_hit" ID="{F3093717-CFAA-46C8-923B-400AB44C035D}">
 							<ChildrenList>
 								<Action Name="" ID="{349B2CF1-A19C-4F99-ACA2-60778AC3D740}" ShortID="954505763">
 									<PropertyList>
@@ -85,7 +85,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarE_OML" ID="{5D47E5E2-E66A-4CA2-BE58-50BCE0B8546C}">
+						<Event Name="Play_sfx_Rengar_RengarE_OML" ID="{5D47E5E2-E66A-4CA2-BE58-50BCE0B8546C}">
 							<ChildrenList>
 								<Action Name="" ID="{6305BE2D-856F-4E15-A3D6-7FA8BDE22062}" ShortID="633869108">
 									<ReferenceList>
@@ -96,7 +96,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_Old_RengarP_MaxFerocity" ID="{1F3E6473-F08D-4AC2-B8BD-476C9F20F3A3}">
+						<Event Name="Play_sfx_Rengar_RengarManager_buffactivate" ID="{1F3E6473-F08D-4AC2-B8BD-476C9F20F3A3}">
 							<ChildrenList>
 								<Action Name="" ID="{90EBC204-4D5E-4A87-AC55-7FAF4555A12A}" ShortID="543452757">
 									<PropertyList>
@@ -572,7 +572,7 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
-						<Event Name="Play_sfx_OldHH_RengarEEmp_OH" ID="{F51B8D2F-6B6E-4A72-9032-CA296201CB01}">
+						<Event Name="Play_sfx_RengarSkin01_RengarEEmp_OH" ID="{F51B8D2F-6B6E-4A72-9032-CA296201CB01}">
 							<ChildrenList>
 								<Action Name="" ID="{1F4609DA-1B51-42D9-BB12-6E4F2A840F98}" ShortID="235392615">
 									<ReferenceList>
@@ -590,7 +590,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_sfx_OldHH_RengarEEmp_OML" ID="{F104F9D7-A0DB-4B56-979F-DA80E18C3DF8}">
+						<Event Name="Play_sfx_RengarSkin01_RengarEEmp_OML" ID="{F104F9D7-A0DB-4B56-979F-DA80E18C3DF8}">
 							<ChildrenList>
 								<Action Name="" ID="{BB70CF42-50E5-4832-A964-14B2A49F514A}" ShortID="448723199">
 									<ReferenceList>

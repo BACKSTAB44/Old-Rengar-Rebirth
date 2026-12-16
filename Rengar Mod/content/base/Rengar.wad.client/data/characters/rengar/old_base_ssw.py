@@ -551,7 +551,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_E_Max_Mis"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Max_Mis"
-        soundPersistentDefault: string = "Play_sfx_Old_RengarEEmp_OML"
+        soundPersistentDefault: string = "Play_sfx_Rengar_RengarEEmp_OML"
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Max_Mis"
     }
     "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_BA2_Cas" = VfxSystemDefinitionData {
@@ -1664,7 +1664,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_Q_Max_Tar"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Max_Tar"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarQEmp_Stab"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarQ_hit"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Max_Tar"
     }
@@ -1893,7 +1893,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_E_Mis"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Mis"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarE_OML"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarE_OML"
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Mis"
     }
     "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_W_Max_Roar" = VfxSystemDefinitionData {
@@ -3121,7 +3121,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_Q_Cas2"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Cas2"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarQ_Stab"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarQAttack_hit"
         voiceOverOnCreateDefault: string = "Play_vo_Rengar_RengarQ_cast3D"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Cas2"

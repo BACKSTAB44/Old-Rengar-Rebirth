@@ -19,7 +19,6 @@ entries: map[hash,embed] = {
         skinAudioProperties: embed = skinAudioProperties {
             tagEventList: list[string] = {
                 "Rengar"
-                "Old"
             }
             bankUnits: list2[embed] = {
                 BankUnit {
@@ -29,14 +28,6 @@ entries: map[hash,embed] = {
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/base/rengar_base_sfx_events.bnk"
                     }
                     events: list[string] = {
-                        "Play_sfx_Old_RengarE_OH"
-                        "Play_sfx_Old_RengarE_OML"
-                        "Play_sfx_Old_RengarEEmp_OH"
-                        "Play_sfx_Old_RengarEEmp_OML"
-                        "Play_sfx_Old_RengarP_Leap_Grass"
-                        "Play_sfx_Old_RengarP_MaxFerocity"
-                        "Play_sfx_Old_RengarQ_Stab"
-                        "Play_sfx_Old_RengarQEmp_Stab"
                         "Play_sfx_Rengar_Dance3D_buffactivate"
                         "Play_sfx_Rengar_Death3D_cast"
                         "Play_sfx_Rengar_Joke3D_buffactivate"
@@ -49,10 +40,18 @@ entries: map[hash,embed] = {
                         "Play_sfx_Rengar_RengarBasicAttack_OnHit"
                         "Play_sfx_Rengar_RengarCritAttack_OnCast"
                         "Play_sfx_Rengar_RengarCritAttack_OnHit"
+                        "Play_sfx_Rengar_RengarE_OH"
+                        "Play_sfx_Rengar_RengarE_OML"
                         "Play_sfx_Rengar_RengarE_OnCast"
+                        "Play_sfx_Rengar_RengarEEmp_OH"
+                        "Play_sfx_Rengar_RengarEEmp_OML"
                         "Play_sfx_Rengar_RengarEEmp_OnCast"
+                        "Play_sfx_Rengar_RengarManager_buffactivate"
+                        "Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate"
                         "Play_sfx_Rengar_RengarP_cast"
+                        "Play_sfx_Rengar_RengarQ_hit"
                         "Play_sfx_Rengar_RengarQ_OnCast"
+                        "Play_sfx_Rengar_RengarQAttack_hit"
                         "Play_sfx_Rengar_RengarQAttack_OnCast"
                         "Play_sfx_Rengar_RengarQEmp_OnCast"
                         "Play_sfx_Rengar_RengarQEmpAttack_OnCast"

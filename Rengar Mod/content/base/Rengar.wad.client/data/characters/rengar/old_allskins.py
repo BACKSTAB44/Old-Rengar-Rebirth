@@ -2965,7 +2965,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_P_Leap_Grass"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_P_Leap_Grass"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarP_Leap_Grass"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate"
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_P_Leap_Grass"
     }
     "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_W_Heal" = VfxSystemDefinitionData {
@@ -4561,7 +4561,7 @@ entries: map[hash,embed] = {
         overrideScaleCap: option[f32] = {
             500
         }
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarEEmp_OH"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarEEmp_OH"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Max_Tar"
     }
@@ -4861,7 +4861,7 @@ entries: map[hash,embed] = {
         overrideScaleCap: option[f32] = {
             375
         }
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarE_OH"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarE_OH"
         flags: u16 = 198
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_E_Tar"
     }
@@ -5371,7 +5371,7 @@ entries: map[hash,embed] = {
         }
         particleName: string = "Rengar_Base_P_Buf_Max_New"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_P_Buf_Max_New"
-        soundOnCreateDefault: string = "Play_sfx_Old_RengarP_MaxFerocity"
+        soundOnCreateDefault: string = "Play_sfx_Rengar_RengarManager_buffactivate"
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_P_Buf_Max_New"
     }
     "Characters/Rengar/CAC/Rengar_Base" = ContextualActionData {

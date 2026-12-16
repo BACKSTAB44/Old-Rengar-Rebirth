@@ -20,8 +20,6 @@ entries: map[hash,embed] = {
             tagEventList: list[string] = {
                 "Rengar"
                 "RengarSkin01"
-                "Old"
-                "OldHH"
             }
             bankUnits: list2[embed] = {
                 BankUnit {
@@ -31,8 +29,8 @@ entries: map[hash,embed] = {
                         "assets/repath/sounds/wwise2016/sfx/characters/rengar/skins/skin01/rengar_skin01_sfx_events.bnk"
                     }
                     events: list[string] = {
-                        "Play_sfx_OldHH_RengarEEmp_OH"
-                        "Play_sfx_OldHH_RengarEEmp_OML"
+                        "Play_sfx_RengarSkin01_RengarEEmp_OH"
+                        "Play_sfx_RengarSkin01_RengarEEmp_OML"
                         "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat"
                         "Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat_stop"
                         "Play_sfx_RengarSkin01_RengarR_OnCast"
