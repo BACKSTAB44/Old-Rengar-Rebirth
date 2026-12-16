@@ -2944,13 +2944,16 @@ entries: map[hash,embed] = {
                 particleLifetime: embed = ValueFloat {
                     constantValue: f32 = 0.3
                 }
+                particleLinger: option[f32] = {
+                    10.3
+                }
                 lifetime: option[f32] = {
                     1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Slash"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 20, 220 }
+                    constantValue: vec3 = { 0, 100, 80 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
@@ -3035,13 +3038,16 @@ entries: map[hash,embed] = {
                 particleLifetime: embed = ValueFloat {
                     constantValue: f32 = 0.3
                 }
+                particleLinger: option[f32] = {
+                    10.3
+                }
                 lifetime: option[f32] = {
                     1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "SlashAdd"
                 EmitterPosition: embed = ValueVector3 {
-                    constantValue: vec3 = { 0, 20, 220 }
+                    constantValue: vec3 = { 0, 100, 80 }
                 }
                 primitive: pointer = VfxPrimitiveMesh {
                     mMesh: embed = VfxMeshDefinitionData {
