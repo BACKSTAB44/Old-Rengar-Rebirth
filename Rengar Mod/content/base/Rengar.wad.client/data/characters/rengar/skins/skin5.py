@@ -190,7 +190,7 @@ entries: map[hash,embed] = {
                     constantValue: f32 = 1
                 }
                 particleLifetime: embed = ValueFloat {
-                    constantValue: f32 = 1
+                    constantValue: f32 = -1
                 }
                 isSingleParticle: flag = true
                 emitterName: string = "Leap5"
@@ -199,20 +199,6 @@ entries: map[hash,embed] = {
                 }
                 primitive: pointer = VfxPrimitiveAttachedMesh {}
                 blendMode: u8 = 1
-                Color: embed = ValueColor {
-                    dynamics: pointer = VfxAnimatedColorVariableData {
-                        times: list[f32] = {
-                            0
-                            0.3
-                            1
-                        }
-                        values: list[vec4] = {
-                            { 1, 1, 1, 1 }
-                            { 1, 1, 1, 1 }
-                            { 1, 1, 1, 0 }
-                        }
-                    }
-                }
                 pass: i16 = -2001
                 meshRenderFlags: u8 = 0
                 depthBiasFactors: vec2 = { -1, -4 }
