@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Skin01" name="Play_sfx_OldHH_RengarEEmp_OH" eventIndex="0041" eventId="4074191928">
+<SoundEvent skin="Skin01" name="Play_sfx_RengarSkin01_RengarEEmp_OH" eventIndex="0041" eventId="4074191928">
   <Files>
     <TxtpFiles>
-      <Txtp file="Play_sfx_OldHH_RengarEEmp_OH {r}.txtp"/>
+      <Txtp file="Play_sfx_RengarSkin01_RengarEEmp_OH {r}.txtp"/>
     </TxtpFiles>
     <WemFiles count="8">
       <Wem file="wems/802507544/13442858.wem" id="13442858"/>
       <Wem file="wems/802507544/352864373.wem" id="352864373"/>
       <Wem file="wems/802507544/475043371.wem" id="475043371"/>
       <Wem file="wems/802507544/867374308.wem" id="867374308"/>
-      <Wem file="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem" id="348165191"/>
-      <Wem file="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem" id="378530708"/>
-      <Wem file="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem" id="480788489"/>
-      <Wem file="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem" id="512393751"/>
+      <Wem file="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/348165191.wem" id="348165191"/>
+      <Wem file="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/378530708.wem" id="378530708"/>
+      <Wem file="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/480788489.wem" id="480788489"/>
+      <Wem file="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/512393751.wem" id="512393751"/>
     </WemFiles>
   </Files>
   <Wwise>
@@ -1119,12 +1119,12 @@
 </HierarchyNode>
     </ParentFirstHierarchy>
     <EventTrigger>
-<CAkEvent index="41" id="4074191928" name="Play_sfx_OldHH_RengarEEmp_OH">
+<CAkEvent index="41" id="4074191928" name="Play_sfx_RengarSkin01_RengarEEmp_OH">
   <ObjectData>
 <obj na="CAkEvent" ix="41">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="13" vf="0x0D"/>
-				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="2"/>
 					<lst na="actions" co="2">
@@ -1208,7 +1208,7 @@
 <MediaFile id="13442858" path="wems/802507544/13442858.wem" soundObjectIds="800806378">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="0">
-				<fld ty="sid" na="id" va="13442858" usedby="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="13442858" usedby="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="0" vf="0x00"/>
 				<fld ty="u32" na="uSize" va="9133" vf="0x23AD"/>
 			</obj>
@@ -1217,7 +1217,7 @@
 <MediaFile id="352864373" path="wems/802507544/352864373.wem" soundObjectIds="260188940">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="2">
-				<fld ty="sid" na="id" va="352864373" usedby="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="352864373" usedby="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="13616" vf="0x3530"/>
 				<fld ty="u32" na="uSize" va="12235" vf="0x2FCB"/>
 			</obj>
@@ -1226,7 +1226,7 @@
 <MediaFile id="475043371" path="wems/802507544/475043371.wem" soundObjectIds="1026309994">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="4">
-				<fld ty="sid" na="id" va="475043371" usedby="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="475043371" usedby="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="31088" vf="0x7970"/>
 				<fld ty="u32" na="uSize" va="10121" vf="0x2789"/>
 			</obj>
@@ -1235,43 +1235,43 @@
 <MediaFile id="867374308" path="wems/802507544/867374308.wem" soundObjectIds="200427774">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="6">
-				<fld ty="sid" na="id" va="867374308" usedby="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="867374308" usedby="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="44752" vf="0xAED0"/>
 				<fld ty="u32" na="uSize" va="9030" vf="0x2346"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="348165191" path="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem" soundObjectIds="1043356008">
+<MediaFile id="348165191" path="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/348165191.wem" soundObjectIds="1043356008">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="49">
-				<fld ty="sid" na="id" va="348165191" usedby="Play_sfx_Old_RengarE_OH; Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="348165191" usedby="Play_sfx_Rengar_RengarE_OH; Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="940336" vf="0xE5930"/>
 				<fld ty="u32" na="uSize" va="13204" vf="0x3394"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="378530708" path="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem" soundObjectIds="317519366">
+<MediaFile id="378530708" path="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/378530708.wem" soundObjectIds="317519366">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="52">
-				<fld ty="sid" na="id" va="378530708" usedby="Play_sfx_Old_RengarE_OH; Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="378530708" usedby="Play_sfx_Rengar_RengarE_OH; Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="1006048" vf="0xF59E0"/>
 				<fld ty="u32" na="uSize" va="14148" vf="0x3744"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="480788489" path="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem" soundObjectIds="630924288">
+<MediaFile id="480788489" path="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/480788489.wem" soundObjectIds="630924288">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="56">
-				<fld ty="sid" na="id" va="480788489" usedby="Play_sfx_Old_RengarE_OH; Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="480788489" usedby="Play_sfx_Rengar_RengarE_OH; Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="1169808" vf="0x11D990"/>
 				<fld ty="u32" na="uSize" va="12457" vf="0x30A9"/>
 			</obj>
   </MediaHeaderData>
 </MediaFile>
-<MediaFile id="512393751" path="../../Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem" soundObjectIds="654424753">
+<MediaFile id="512393751" path="../../Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/512393751.wem" soundObjectIds="654424753">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="58">
-				<fld ty="sid" na="id" va="512393751" usedby="Play_sfx_Old_RengarE_OH; Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="id" va="512393751" usedby="Play_sfx_Rengar_RengarE_OH; Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<fld ty="u32" na="uOffset" va="1196560" vf="0x124210"/>
 				<fld ty="u32" na="uSize" va="13634" vf="0x3542"/>
 			</obj>

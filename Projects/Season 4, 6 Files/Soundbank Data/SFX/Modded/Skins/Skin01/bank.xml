@@ -2603,7 +2603,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="34">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="2245252203" hn="Play_sfx_OldHH_RengarEEmp_OML"/>
+				<fld ty="sid" na="ulID" va="2245252203" hn="Play_sfx_RengarSkin01_RengarEEmp_OML"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -2736,7 +2736,7 @@ body { font-family: monospace; font-size: 16px; white-space: nowrap; }
 			<obj na="CAkEvent" ix="41">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_OldHH_RengarEEmp_OH"/>
+				<fld ty="sid" na="ulID" va="4074191928" hn="Play_sfx_RengarSkin01_RengarEEmp_OH"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">

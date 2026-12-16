@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<SoundEvent skin="Base" name="Play_sfx_Old_RengarP_MaxFerocity" eventIndex="0176" eventId="360531173">
+<SoundEvent skin="Base" name="Play_sfx_Rengar_RengarManager_buffactivate" eventIndex="0176" eventId="360531173">
   <Files>
     <TxtpFiles>
-      <Txtp file="Play_sfx_Old_RengarP_MaxFerocity.txtp"/>
+      <Txtp file="Play_sfx_Rengar_RengarManager_buffactivate.txtp"/>
     </TxtpFiles>
     <WemFiles count="1">
       <Wem file="wems/376126023.wem" id="376126023"/>
@@ -248,12 +248,12 @@
 </HierarchyNode>
     </ParentFirstHierarchy>
     <EventTrigger>
-      <CAkEvent index="176" id="360531173" name="Play_sfx_Old_RengarP_MaxFerocity">
+      <CAkEvent index="176" id="360531173" name="Play_sfx_Rengar_RengarManager_buffactivate">
   <ObjectData>
 <obj na="CAkEvent" ix="176">
 				<fld ty="u8" na="eHircType" va="4" vf="0x04 [Event]"/>
 				<fld ty="u32" na="dwSectionSize" va="9" vf="0x09"/>
-				<fld ty="sid" na="ulID" va="360531173" hn="Play_sfx_Old_RengarP_MaxFerocity"/>
+				<fld ty="sid" na="ulID" va="360531173" hn="Play_sfx_Rengar_RengarManager_buffactivate"/>
 				<obj na="EventInitialValues">
 					<fld ty="var" na="ulActionListSize" va="1"/>
 					<lst na="actions" co="1">
@@ -308,7 +308,7 @@
 <MediaFile id="376126023" path="wems/376126023.wem" soundObjectIds="699929720">
   <MediaHeaderData>
 <obj na="MediaHeader" ix="51">
-				<fld ty="sid" na="id" va="376126023" usedby="Play_sfx_Old_RengarP_MaxFerocity"/>
+				<fld ty="sid" na="id" va="376126023" usedby="Play_sfx_Rengar_RengarManager_buffactivate"/>
 				<fld ty="u32" na="uOffset" va="979952" vf="0xEF3F0"/>
 				<fld ty="u32" na="uSize" va="26084" vf="0x65E4"/>
 			</obj>
