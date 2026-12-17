@@ -8,6 +8,8 @@ c00f52f7 Attack2_Null
 4c2be847 Attack4_Actions
 28d4e4a0 Channel_Actions
 b4b8b888 Channel_Channel
+8d279b00 Characters/Rengar/Animations/Skin1
+8f279e26 Characters/Rengar/Animations/Skin3
 6925893a Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Cas2
 911f73d4 Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Tar_Visuals
 632cea50 Characters/Rengar/Skins/Skin0/Particles/Rengar_EmptyVFX

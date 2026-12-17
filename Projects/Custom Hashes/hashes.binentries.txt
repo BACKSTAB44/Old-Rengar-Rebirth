@@ -1,3 +1,5 @@
+8d279b00 Characters/Rengar/Animations/Skin1
+8f279e26 Characters/Rengar/Animations/Skin3
 6925893a Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Cas2
 911f73d4 Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Tar_Visuals
 63f45b60 Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_R_LeapMat
