@@ -218,7 +218,7 @@ entries: map[hash,embed] = {
         particleName: string = "Rengar_Base_R_LeapMat"
         particlePath: string = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_R_LeapMat"
         flags: u16 = 198
-        0x9836cd87: u8 = 1
+        assetCategoryType: u8 = 1
         objectPath: hash = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_R_LeapMat"
     }
     "Characters/Rengar/Skins/Skin0/Resources" = ResourceResolver {

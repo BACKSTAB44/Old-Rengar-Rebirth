@@ -179,7 +179,7 @@ entries: map[hash,embed] = {
                 }
             }
         }
-        0x55d3758e: string = "assets/repath/characters/rengar/skins/skin01/chromapreview.tex"
+        chromaPreviewImage: string = "assets/repath/characters/rengar/skins/skin01/chromapreview.tex"
         objectPath: hash = "Characters/Rengar/Skins/Skin4"
     }
     "Characters/Rengar/Skins/Skin4/Resources" = ResourceResolver {
