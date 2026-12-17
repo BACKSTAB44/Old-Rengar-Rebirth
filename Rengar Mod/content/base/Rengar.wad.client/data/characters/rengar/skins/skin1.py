@@ -140,7 +140,6 @@ entries: map[hash,embed] = {
                             mDriver: pointer = OneTrueMaterialDriver {
                                 mDrivers: list[pointer] = {
                                     IsInGrassDynamicMaterialBoolDriver {}
-                                    IsStealthedBoolDriver {}
                                     HasBuffDynamicMaterialBoolDriver {
                                         Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
                                     }
@@ -174,36 +173,6 @@ entries: map[hash,embed] = {
         }
         0x55d3758e: string = "assets/repath/characters/rengar/skins/skin01/chromapreview.tex"
         objectPath: hash = "Characters/Rengar/Skins/Skin1"
-    }
-    "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin1_R_LeapMat" = VfxSystemDefinitionData {
-        complexEmitterDefinitionData: list[pointer] = {
-            VfxEmitterDefinitionData {
-                rate: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                particleLifetime: embed = ValueFloat {
-                    constantValue: f32 = -1
-                }
-                isSingleParticle: flag = true
-                emitterName: string = "Leap1"
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                primitive: pointer = VfxPrimitiveAttachedMesh {}
-                blendMode: u8 = 1
-                pass: i16 = -2001
-                meshRenderFlags: u8 = 0
-                depthBiasFactors: vec2 = { -1, -4 }
-                particleIsLocalOrientation: flag = true
-                isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter_tx_cm.tex"
-            }
-        }
-        particleName: string = "Rengar_Skin1_R_LeapMat"
-        particlePath: string = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin1_R_LeapMat"
-        flags: u16 = 198
-        0x9836cd87: u8 = 1
-        objectPath: hash = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin1_R_LeapMat"
     }
     "Characters/Rengar/Skins/Skin1/Resources" = ResourceResolver {
         resourceMap: map[hash,link] = {

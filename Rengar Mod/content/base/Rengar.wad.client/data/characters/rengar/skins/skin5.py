@@ -96,7 +96,7 @@ entries: map[hash,embed] = {
         skinMeshProperties: embed = SkinMeshDataProperties {
             skeleton: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter.skl"
             simpleSkin: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter.skn"
-            texture: file = "assets/repath/characters/rengar/skins/skin05/rengar_skin05_tx_cm.tex"
+            texture: file = "assets/repath/characters/rengar/skins/skin01/rengar_hunter_tx_cm.tex"
             skinScale: f32 = 0.9
             selfIllumination: f32 = 0.7
             overrideBoundingBox: option[vec3] = {
@@ -148,7 +148,6 @@ entries: map[hash,embed] = {
                             mDriver: pointer = OneTrueMaterialDriver {
                                 mDrivers: list[pointer] = {
                                     IsInGrassDynamicMaterialBoolDriver {}
-                                    IsStealthedBoolDriver {}
                                     HasBuffDynamicMaterialBoolDriver {
                                         Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
                                     }
@@ -180,38 +179,8 @@ entries: map[hash,embed] = {
                 }
             }
         }
-        0x55d3758e: string = "assets/repath/characters/rengar/skins/skin05/chromapreview.tex"
+        0x55d3758e: string = "assets/repath/characters/rengar/skins/skin01/chromapreview.tex"
         objectPath: hash = "Characters/Rengar/Skins/Skin5"
-    }
-    "Characters/Rengar/Skins/Skin5/Particles/Rengar_Skin5_R_LeapMat" = VfxSystemDefinitionData {
-        complexEmitterDefinitionData: list[pointer] = {
-            VfxEmitterDefinitionData {
-                rate: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                particleLifetime: embed = ValueFloat {
-                    constantValue: f32 = -1
-                }
-                isSingleParticle: flag = true
-                emitterName: string = "Leap5"
-                bindWeight: embed = ValueFloat {
-                    constantValue: f32 = 1
-                }
-                primitive: pointer = VfxPrimitiveAttachedMesh {}
-                blendMode: u8 = 1
-                pass: i16 = -2001
-                meshRenderFlags: u8 = 0
-                depthBiasFactors: vec2 = { -1, -4 }
-                particleIsLocalOrientation: flag = true
-                isUniformScale: flag = true
-                texture: string = "assets/repath/characters/rengar/skins/skin05/rengar_skin05_tx_cm.tex"
-            }
-        }
-        particleName: string = "Rengar_Skin5_R_LeapMat"
-        particlePath: string = "Characters/Rengar/Skins/Skin5/Particles/Rengar_Skin5_R_LeapMat"
-        flags: u16 = 198
-        0x9836cd87: u8 = 1
-        objectPath: hash = "Characters/Rengar/Skins/Skin5/Particles/Rengar_Skin5_R_LeapMat"
     }
     "Characters/Rengar/Skins/Skin5/Resources" = ResourceResolver {
         resourceMap: map[hash,link] = {
@@ -265,7 +234,7 @@ entries: map[hash,embed] = {
             "Rengar_R_Screen_Overlay_Target" = "Characters/Rengar/Skins/Skin0/TextureResources/Rengar_Base_R_screen_overlay_target"
             "Rengar_Q_Cas2" = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin01_Q_Cas2"
             "Rengar_Q_Tar_Visuals" = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Tar_Visuals"
-            "Rengar_R_LeapMat" = "Characters/Rengar/Skins/Skin5/Particles/Rengar_Skin5_R_LeapMat"
+            "Rengar_R_LeapMat" = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin1_R_LeapMat"
         }
     }
 }

@@ -158,7 +158,6 @@ entries: map[hash,embed] = {
                             mDriver: pointer = OneTrueMaterialDriver {
                                 mDrivers: list[pointer] = {
                                     IsInGrassDynamicMaterialBoolDriver {}
-                                    IsStealthedBoolDriver {}
                                     HasBuffDynamicMaterialBoolDriver {
                                         Spell: hash = "Characters/Rengar/Spells/RengarRAbility/RengarR"
                                     }

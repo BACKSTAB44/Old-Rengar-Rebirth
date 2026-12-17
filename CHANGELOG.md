@@ -90,7 +90,7 @@
 **-** Added Bonetooth stack count in HUD.  
 **-** Enforced changes to make sure the mod stays working long-term.  
 **-** Mod fully debloated.  
-**-** File count reduced from 417 to 193.  
+**-** File count reduced from 417 to 185.  
 **-** All .DDS converted to .TEX (modern format).  
 **-** All .SCO converted to .SCB (modern format).  
 **-** Rewritten a lot of code to modern Riot standards.  
@@ -100,6 +100,7 @@
 **-** Disabled skin-hacking.  
 **-** Better optimization for low-end PCs.  
 **-** Cracked all hashed info.  
+**-** Disabled Headhunter chromas.  
 **-** Restored *region (Ixtal)*, *race (Vastaya)* and *apperance (Feline)* traits for Headhunter chromas. They're now properly recognized for special interactions with other champions.
 
 ‎

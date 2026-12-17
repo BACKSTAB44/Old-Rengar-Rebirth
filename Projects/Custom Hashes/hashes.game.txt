@@ -141,14 +141,6 @@ c767d45c028499ed assets/repath/characters/rengar/skins/skin02/rengar_skin02_tx_c
 b2fdd26f18b50fd8 assets/repath/characters/rengar/skins/skin03/rengar_skin03.skn
 20a75c3abf006695 assets/repath/characters/rengar/skins/skin03/rengar_skin03_tx_cm.tex
 96cda4be1f71a60a assets/repath/characters/rengar/skins/skin03/rengarloadscreen_3.tex
-83e0ae8d5cbdeda1 assets/repath/characters/rengar/skins/skin04/chromapreview.tex
-730437773d7cf75f assets/repath/characters/rengar/skins/skin04/rengar_skin04_tx_cm.tex
-66bb6ab881cf0c38 assets/repath/characters/rengar/skins/skin05/chromapreview.tex
-15b3466c4fa8571e assets/repath/characters/rengar/skins/skin05/rengar_skin05_tx_cm.tex
-c3f5c8ed44badc75 assets/repath/characters/rengar/skins/skin06/chromapreview.tex
-eba01e9ce6170bd7 assets/repath/characters/rengar/skins/skin06/rengar_skin06_tx_cm.tex
-9302abb0b7cc5052 assets/repath/characters/rengar/skins/skin07/chromapreview.tex
-ee6c5ca35713efd5 assets/repath/characters/rengar/skins/skin07/rengar_skin07_tx_cm.tex
 b8f72985f339c132 assets/repath/shared/particles/3161common_color-hold.tex
 ace461cf4abbaff5 assets/repath/shared/particles/armor_pen.tex
 0c6bad772b00c8f5 assets/repath/shared/particles/common_0fluid.tex
@@ -180,3 +172,11 @@ a5352847b2563d25 data/characters/rengar/old_allskins.py
 c586616293f65a5b data/characters/rengar/old_base_ssw.py
 a85efa1deef02c98 data/characters/rengar/old_headhunter.bin
 7739e5a87997ed4c data/characters/rengar/old_headhunter.py
+d1057ce479103f46 data/characters/rengar/skins/skin0.py
+be040a47070262e8 data/characters/rengar/skins/skin1.py
+6a8760c4d017d0c0 data/characters/rengar/skins/skin2.py
+a3ef07a37891cef0 data/characters/rengar/skins/skin3.py
+b2c965be6ea00618 data/characters/rengar/skins/skin4.py
+bf96c42b0b0c0aa0 data/characters/rengar/skins/skin5.py
+61c3e0f7093952c9 data/characters/rengar/skins/skin6.py
+94e18b60e8e746cf data/characters/rengar/skins/skin7.py
