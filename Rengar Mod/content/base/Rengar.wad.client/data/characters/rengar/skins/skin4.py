@@ -96,7 +96,7 @@ entries: map[hash,embed] = {
         skinMeshProperties: embed = SkinMeshDataProperties {
             skeleton: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter.skl"
             simpleSkin: string = "assets/repath/characters/rengar/skins/skin01/rengar_hunter.skn"
-            texture: file = "assets/repath/characters/rengar/skins/skin01/rengar_hunter_tx_cm.tex"
+            texture: file = "assets/repath/characters/rengar/skins/skin04/rengar_skin04_tx_cm.tex"
             skinScale: f32 = 0.9
             selfIllumination: f32 = 0.7
             overrideBoundingBox: option[vec3] = {
@@ -179,8 +179,38 @@ entries: map[hash,embed] = {
                 }
             }
         }
-        chromaPreviewImage: string = "assets/repath/characters/rengar/skins/skin01/chromapreview.tex"
+        chromaPreviewImage: string = "assets/repath/characters/rengar/skins/skin04/chromapreview.tex"
         objectPath: hash = "Characters/Rengar/Skins/Skin4"
+    }
+    "Characters/Rengar/Skins/Skin4/Particles/Rengar_Skin4_R_LeapMat" = VfxSystemDefinitionData {
+        complexEmitterDefinitionData: list[pointer] = {
+            VfxEmitterDefinitionData {
+                rate: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
+                particleLifetime: embed = ValueFloat {
+                    constantValue: f32 = -1
+                }
+                isSingleParticle: flag = true
+                emitterName: string = "Leap4"
+                bindWeight: embed = ValueFloat {
+                    constantValue: f32 = 1
+                }
+                primitive: pointer = VfxPrimitiveAttachedMesh {}
+                blendMode: u8 = 1
+                pass: i16 = -2001
+                meshRenderFlags: u8 = 0
+                depthBiasFactors: vec2 = { -1, -4 }
+                particleIsLocalOrientation: flag = true
+                isUniformScale: flag = true
+                texture: string = "assets/repath/characters/rengar/skins/skin04/rengar_skin04_tx_cm.tex"
+            }
+        }
+        particleName: string = "Rengar_Skin4_R_LeapMat"
+        particlePath: string = "Characters/Rengar/Skins/Skin4/Particles/Rengar_Skin4_R_LeapMat"
+        flags: u16 = 198
+        assetCategoryType: u8 = 1
+        objectPath: hash = "Characters/Rengar/Skins/Skin4/Particles/Rengar_Skin4_R_LeapMat"
     }
     "Characters/Rengar/Skins/Skin4/Resources" = ResourceResolver {
         resourceMap: map[hash,link] = {
@@ -234,7 +264,7 @@ entries: map[hash,embed] = {
             "Rengar_R_Screen_Overlay_Target" = "Characters/Rengar/Skins/Skin0/TextureResources/Rengar_Base_R_screen_overlay_target"
             "Rengar_Q_Cas2" = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin01_Q_Cas2"
             "Rengar_Q_Tar_Visuals" = "Characters/Rengar/Skins/Skin0/Particles/Rengar_Base_Q_Tar_Visuals"
-            "Rengar_R_LeapMat" = "Characters/Rengar/Skins/Skin1/Particles/Rengar_Skin1_R_LeapMat"
+            "Rengar_R_LeapMat" = "Characters/Rengar/Skins/Skin4/Particles/Rengar_Skin4_R_LeapMat"
         }
     }
 }

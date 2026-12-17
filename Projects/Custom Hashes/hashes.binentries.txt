@@ -9,3 +9,7 @@
 d02e2122 Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin02_Q_Cas2
 1c6834b0 Characters/Rengar/Skins/Skin2/Particles/Rengar_Skin2_R_LeapMat
 20c4d76a Characters/Rengar/Skins/Skin3/Particles/Rengar_Skin3_R_LeapMat
+2a9e8600 Characters/Rengar/Skins/Skin4/Particles/Rengar_Skin4_R_LeapMat
+97471906 Characters/Rengar/Skins/Skin5/Particles/Rengar_Skin5_R_LeapMat
+7664a210 Characters/Rengar/Skins/Skin6/Particles/Rengar_Skin6_R_LeapMat
+14be2432 Characters/Rengar/Skins/Skin7/Particles/Rengar_Skin7_R_LeapMat
