@@ -13,34 +13,34 @@ COMPRESSION CONFIGURATION GROUPS
 ------------------------------------------------------
 [1] 143 file(s) — audio-payload avg range 77.357–138.519 kbps; seek-window min/max span 53.650–144.757 kbps
     Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0x1C16EBEE
-    - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem
-    - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem
-    - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem
-    - Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem
-    - Skins/Base/Play_sfx_Old_RengarE_OML/wems/529024126.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/348165191.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/378530708.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/480788489.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/512393751.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/126200230.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/134591802.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/245970227.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/538901060.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/188191846.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/813652005.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/847154451.wem
-    - Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/851874346.wem
-    - Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/356096601.wem
-    - Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/697414359.wem
-    - Skins/Base/Play_sfx_Old_RengarP_MaxFerocity/wems/376126023.wem
-    - Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/16328525.wem
-    - Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/47372571.wem
-    - Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/627961472.wem
-    - Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/966444736.wem
-    - Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/344488071.wem
-    - Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/760848260.wem
-    - Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/793166515.wem
-    - Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/793965013.wem
+    - Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/348165191.wem
+    - Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/378530708.wem
+    - Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/480788489.wem
+    - Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/512393751.wem
+    - Skins/Base/Play_sfx_Rengar_RengarE_OML/wems/529024126.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/348165191.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/378530708.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/480788489.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/512393751.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/126200230.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/134591802.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/245970227.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/538901060.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/188191846.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/813652005.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/847154451.wem
+    - Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/851874346.wem
+    - Skins/Base/Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate/wems/955547889/356096601.wem
+    - Skins/Base/Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate/wems/955547889/697414359.wem
+    - Skins/Base/Play_sfx_Rengar_RengarManager_buffactivate/wems/376126023.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/16328525.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/47372571.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/627961472.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/966444736.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/344488071.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/760848260.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/793166515.wem
+    - Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/793965013.wem
     - Skins/Base/Play_sfx_Rengar_Dance3D_buffactivate/wems/410508721.wem
     - Skins/Base/Play_sfx_Rengar_Death3D_cast/wems/855295182.wem
     - Skins/Base/Play_sfx_Rengar_Joke3D_buffactivate/wems/952189502.wem
@@ -152,20 +152,20 @@ COMPRESSION CONFIGURATION GROUPS
     - Skins/Base/Play_sfx_Rengar_RengarWEmp_OnCast/wems/862572970/199448525.wem
     - Skins/Base/Play_sfx_Rengar_RengarWEmp_OnCast/wems/862572970/390969.wem
     - Skins/Base/Play_sfx_Rengar_Taunt3D_buffactivate/wems/72205692.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/348165191.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/378530708.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/480788489.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/512393751.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/348165191.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/378530708.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/480788489.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/512393751.wem
 [2] 11 file(s) — audio-payload avg range 45.253–70.000 kbps; seek-window min/max span 0.345–78.927 kbps
     Wwise Vorbis v62 (fmt extra 0x30) | 44100 Hz | 1 ch | Wwise channel/config field 0x00000004 | blocks 256 / 2048 | codebook 0xFC772C73
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/13442858.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/352864373.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/475043371.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/867374308.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/248233133.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/381930791.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/757986132.wem
-    - Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/991365751.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/13442858.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/352864373.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/475043371.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/867374308.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/248233133.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/381930791.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/757986132.wem
+    - Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/991365751.wem
     - Skins/Skin01/Play_sfx_RengarSkin01_RengarR_buffactivateheartbeat/wems/883472462.wem
     - Skins/Skin01/Play_sfx_RengarSkin01_RengarR_OnCast/wems/938297541.wem
     - Skins/Skin02/Play_sfx_RengarSkin02_Recall3D_buffactivate/wems/601374783.wem
@@ -187,7 +187,7 @@ COMPRESSION CONFIGURATION GROUPS
 PER-FILE DETAILS
 ------------------------------------------------------
 
-Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem
+Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/348165191.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -239,7 +239,7 @@ Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/348165191.wem
   Raw Vorbis block: 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem
+Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/378530708.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -291,7 +291,7 @@ Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/378530708.wem
   Raw Vorbis block: 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem
+Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/480788489.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -343,7 +343,7 @@ Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/480788489.wem
   Raw Vorbis block: 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem
+Skins/Base/Play_sfx_Rengar_RengarE_OH/wems/620775827/512393751.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -395,7 +395,7 @@ Skins/Base/Play_sfx_Old_RengarE_OH/wems/620775827/512393751.wem
   Raw Vorbis block: CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarE_OML/wems/529024126.wem
+Skins/Base/Play_sfx_Rengar_RengarE_OML/wems/529024126.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -447,7 +447,7 @@ Skins/Base/Play_sfx_Old_RengarE_OML/wems/529024126.wem
   Raw Vorbis block: 35 D3 00 00 DD 00 00 00 21 33 00 00 00 00 8B 03 04 00 00 00 E1 00 00 00 06 01 8B 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 35 D3 00 00 DD 00 00 00 21 33 00 00 00 00 8B 03 04 00 00 00 E1 00 00 00 06 01 8B 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/348165191.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/348165191.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -499,7 +499,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/348165191.wem
   Raw Vorbis block: 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/378530708.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/378530708.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -551,7 +551,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/378530708.wem
   Raw Vorbis block: 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/480788489.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/480788489.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -603,7 +603,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/480788489.wem
   Raw Vorbis block: 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/512393751.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/620775827/512393751.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -655,7 +655,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/620775827/512393751.wem
   Raw Vorbis block: CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/126200230.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/126200230.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -707,7 +707,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/126200230.wem
   Raw Vorbis block: 25 E7 00 00 DD 00 00 00 06 3F 00 00 00 00 1B 01 04 00 00 00 E1 00 00 00 66 02 1B 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 25 E7 00 00 DD 00 00 00 06 3F 00 00 00 00 1B 01 04 00 00 00 E1 00 00 00 66 02 1B 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/134591802.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/134591802.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -759,7 +759,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/134591802.wem
   Raw Vorbis block: 7D AD 00 00 DD 00 00 00 67 31 00 00 00 00 C3 00 04 00 00 00 E1 00 00 00 20 01 C3 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 7D AD 00 00 DD 00 00 00 67 31 00 00 00 00 C3 00 04 00 00 00 E1 00 00 00 20 01 C3 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/245970227.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/245970227.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -811,7 +811,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/245970227.wem
   Raw Vorbis block: DA AF 00 00 DD 00 00 00 9B 32 00 00 00 00 E6 03 04 00 00 00 E1 00 00 00 37 01 E6 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 DA AF 00 00 DD 00 00 00 9B 32 00 00 00 00 E6 03 04 00 00 00 E1 00 00 00 37 01 E6 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/538901060.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OH/wems/626956285/538901060.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -863,7 +863,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OH/wems/626956285/538901060.wem
   Raw Vorbis block: CD 98 00 00 DD 00 00 00 A7 26 00 00 00 00 F3 02 04 00 00 00 E1 00 00 00 3E 01 F3 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 CD 98 00 00 DD 00 00 00 A7 26 00 00 00 00 F3 02 04 00 00 00 E1 00 00 00 3E 01 F3 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/188191846.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/188191846.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -915,7 +915,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/188191846.wem
   Raw Vorbis block: 4C 87 00 00 DD 00 00 00 FD 24 00 00 00 00 F4 01 04 00 00 00 E1 00 00 00 27 01 F4 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 4C 87 00 00 DD 00 00 00 FD 24 00 00 00 00 F4 01 04 00 00 00 E1 00 00 00 27 01 F4 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/813652005.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/813652005.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -967,7 +967,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/813652005.wem
   Raw Vorbis block: C7 98 00 00 DD 00 00 00 AD 26 00 00 00 00 F9 01 04 00 00 00 E1 00 00 00 18 01 F9 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 C7 98 00 00 DD 00 00 00 AD 26 00 00 00 00 F9 01 04 00 00 00 E1 00 00 00 18 01 F9 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/847154451.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/847154451.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1019,7 +1019,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/847154451.wem
   Raw Vorbis block: 9A 9F 00 00 DD 00 00 00 F6 28 00 00 00 00 A6 00 04 00 00 00 E1 00 00 00 2C 01 A6 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 9A 9F 00 00 DD 00 00 00 F6 28 00 00 00 00 A6 00 04 00 00 00 E1 00 00 00 2C 01 A6 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/851874346.wem
+Skins/Base/Play_sfx_Rengar_RengarEEmp_OML/wems/262217399/851874346.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1071,7 +1071,7 @@ Skins/Base/Play_sfx_Old_RengarEEmp_OML/wems/262217399/851874346.wem
   Raw Vorbis block: B4 96 00 00 DD 00 00 00 3F 25 00 00 00 00 8C 01 04 00 00 00 E1 00 00 00 1D 01 8C 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 B4 96 00 00 DD 00 00 00 3F 25 00 00 00 00 8C 01 04 00 00 00 E1 00 00 00 1D 01 8C 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/356096601.wem
+Skins/Base/Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate/wems/955547889/356096601.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1123,7 +1123,7 @@ Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/356096601.wem
   Raw Vorbis block: 86 9D 01 00 DD 00 00 00 AC 66 00 00 00 00 BA 01 0C 00 00 00 E9 00 00 00 2E 01 BA 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 86 9D 01 00 DD 00 00 00 AC 66 00 00 00 00 BA 01 0C 00 00 00 E9 00 00 00 2E 01 BA 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/697414359.wem
+Skins/Base/Play_sfx_Rengar_RengarNewPassiveBuffDash_buffactivate/wems/955547889/697414359.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1175,7 +1175,7 @@ Skins/Base/Play_sfx_Old_RengarP_Leap_Grass/wems/955547889/697414359.wem
   Raw Vorbis block: F6 C4 01 00 DD 00 00 00 98 6C 00 00 00 00 4A 02 0C 00 00 00 E9 00 00 00 33 01 4A 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 F6 C4 01 00 DD 00 00 00 98 6C 00 00 00 00 4A 02 0C 00 00 00 E9 00 00 00 33 01 4A 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarP_MaxFerocity/wems/376126023.wem
+Skins/Base/Play_sfx_Rengar_RengarManager_buffactivate/wems/376126023.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1227,7 +1227,7 @@ Skins/Base/Play_sfx_Old_RengarP_MaxFerocity/wems/376126023.wem
   Raw Vorbis block: 8F A5 01 00 DD 00 00 00 7A 65 00 00 00 00 B1 02 0C 00 00 00 E9 00 00 00 1A 01 B1 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 8F A5 01 00 DD 00 00 00 7A 65 00 00 00 00 B1 02 0C 00 00 00 E9 00 00 00 1A 01 B1 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/16328525.wem
+Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/16328525.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1279,7 +1279,7 @@ Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/16328525.wem
   Raw Vorbis block: BD 22 01 00 DD 00 00 00 68 74 00 00 00 00 03 00 08 00 00 00 E5 00 00 00 36 01 03 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 BD 22 01 00 DD 00 00 00 68 74 00 00 00 00 03 00 08 00 00 00 E5 00 00 00 36 01 03 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/47372571.wem
+Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/47372571.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1331,7 +1331,7 @@ Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/47372571.wem
   Raw Vorbis block: 69 F4 00 00 DD 00 00 00 7C 49 00 00 00 00 D7 02 04 00 00 00 E1 00 00 00 34 01 D7 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 69 F4 00 00 DD 00 00 00 7C 49 00 00 00 00 D7 02 04 00 00 00 E1 00 00 00 34 01 D7 02 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/627961472.wem
+Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/627961472.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1383,7 +1383,7 @@ Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/627961472.wem
   Raw Vorbis block: DC FC 00 00 DD 00 00 00 48 57 00 00 00 00 64 01 04 00 00 00 E1 00 00 00 34 01 64 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 DC FC 00 00 DD 00 00 00 48 57 00 00 00 00 64 01 04 00 00 00 E1 00 00 00 34 01 64 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/966444736.wem
+Skins/Base/Play_sfx_Rengar_RengarQAttack_hit/wems/979416574/966444736.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1435,7 +1435,7 @@ Skins/Base/Play_sfx_Old_RengarQ_Stab/wems/979416574/966444736.wem
   Raw Vorbis block: FD 02 01 00 DD 00 00 00 13 57 00 00 00 00 43 03 08 00 00 00 E5 00 00 00 2C 01 43 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 FD 02 01 00 DD 00 00 00 13 57 00 00 00 00 43 03 08 00 00 00 E5 00 00 00 2C 01 43 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/344488071.wem
+Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/344488071.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1487,7 +1487,7 @@ Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/344488071.wem
   Raw Vorbis block: 17 88 01 00 DD 00 00 00 4E 6B 00 00 00 00 29 00 0C 00 00 00 E9 00 00 00 2F 01 29 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 17 88 01 00 DD 00 00 00 4E 6B 00 00 00 00 29 00 0C 00 00 00 E9 00 00 00 2F 01 29 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/760848260.wem
+Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/760848260.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1539,7 +1539,7 @@ Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/760848260.wem
   Raw Vorbis block: D9 87 01 00 DD 00 00 00 DA 6E 00 00 00 00 E7 03 0C 00 00 00 E9 00 00 00 2D 01 E7 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 D9 87 01 00 DD 00 00 00 DA 6E 00 00 00 00 E7 03 0C 00 00 00 E9 00 00 00 2D 01 E7 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/793166515.wem
+Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/793166515.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -1591,7 +1591,7 @@ Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/793166515.wem
   Raw Vorbis block: FB 80 01 00 DD 00 00 00 68 6D 00 00 00 00 45 03 0C 00 00 00 E9 00 00 00 2E 01 45 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 FB 80 01 00 DD 00 00 00 68 6D 00 00 00 00 45 03 0C 00 00 00 E9 00 00 00 2E 01 45 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Base/Play_sfx_Old_RengarQEmp_Stab/wems/767024194/793965013.wem
+Skins/Base/Play_sfx_Rengar_RengarQ_hit/wems/767024194/793965013.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7675,7 +7675,7 @@ Skins/Base/Play_sfx_Rengar_Taunt3D_buffactivate/wems/72205692.wem
   Raw Vorbis block: BB 38 03 00 DD 00 00 00 1E D7 00 00 00 00 85 00 18 00 00 00 F5 00 00 00 33 01 85 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 BB 38 03 00 DD 00 00 00 1E D7 00 00 00 00 85 00 18 00 00 00 F5 00 00 00 33 01 85 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/348165191.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/348165191.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7727,7 +7727,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/348165191.wem
   Raw Vorbis block: 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 8B A6 00 00 DD 00 00 00 32 33 00 00 00 00 35 01 04 00 00 00 E1 00 00 00 1B 01 35 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/378530708.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/378530708.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7779,7 +7779,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/378530708.wem
   Raw Vorbis block: 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 97 BD 00 00 DD 00 00 00 E2 36 00 00 00 00 A9 03 04 00 00 00 E1 00 00 00 28 01 A9 03 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/480788489.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/480788489.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7831,7 +7831,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/480788489.wem
   Raw Vorbis block: 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 32 A5 00 00 DD 00 00 00 47 30 00 00 00 00 8E 00 04 00 00 00 E1 00 00 00 16 01 8E 00 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/512393751.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/620775827/512393751.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7883,7 +7883,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/620775827/512393751.wem
   Raw Vorbis block: CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
   Raw fmt extension: 00 00 04 00 00 00 CF 9E 00 00 DD 00 00 00 E0 34 00 00 00 00 F1 01 04 00 00 00 E1 00 00 00 26 01 F1 01 A0 4E 00 00 80 50 00 00 EE EB 16 1C 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/13442858.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/13442858.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7935,7 +7935,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/13442858.wem
   Raw Vorbis block: D4 BD 00 00 BC 00 00 00 4B 23 00 00 00 00 EC 03 04 00 00 00 C0 00 00 00 C6 00 EC 03 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 D4 BD 00 00 BC 00 00 00 4B 23 00 00 00 00 EC 03 04 00 00 00 C0 00 00 00 C6 00 EC 03 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/352864373.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/352864373.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -7987,7 +7987,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/352864373.wem
   Raw Vorbis block: 70 FA 00 00 BC 00 00 00 69 2F 00 00 00 00 50 02 04 00 00 00 C0 00 00 00 CA 00 50 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 70 FA 00 00 BC 00 00 00 69 2F 00 00 00 00 50 02 04 00 00 00 C0 00 00 00 CA 00 50 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/475043371.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/475043371.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -8039,7 +8039,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/475043371.wem
   Raw Vorbis block: 59 D8 00 00 BC 00 00 00 27 27 00 00 00 00 E7 02 04 00 00 00 C0 00 00 00 CB 00 E7 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 59 D8 00 00 BC 00 00 00 27 27 00 00 00 00 E7 02 04 00 00 00 C0 00 00 00 CB 00 E7 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/867374308.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OH/wems/802507544/867374308.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -8091,7 +8091,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OH/wems/802507544/867374308.wem
   Raw Vorbis block: F5 BE 00 00 BC 00 00 00 E4 22 00 00 00 00 4B 00 04 00 00 00 C0 00 00 00 C9 00 4B 00 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 F5 BE 00 00 BC 00 00 00 E4 22 00 00 00 00 4B 00 04 00 00 00 C0 00 00 00 C9 00 4B 00 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/248233133.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/248233133.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -8143,7 +8143,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/248233133.wem
   Raw Vorbis block: AE 56 00 00 BC 00 00 00 16 11 00 00 00 00 12 00 00 00 00 00 BC 00 00 00 C3 00 12 00 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 AE 56 00 00 BC 00 00 00 16 11 00 00 00 00 12 00 00 00 00 00 BC 00 00 00 C3 00 12 00 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/381930791.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/381930791.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -8195,7 +8195,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/381930791.wem
   Raw Vorbis block: 2A 65 00 00 BC 00 00 00 0B 14 00 00 00 00 96 02 00 00 00 00 BC 00 00 00 C1 00 96 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 2A 65 00 00 BC 00 00 00 0B 14 00 00 00 00 96 02 00 00 00 00 BC 00 00 00 C1 00 96 02 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/757986132.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/757986132.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
@@ -8247,7 +8247,7 @@ Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/757986132.wem
   Raw Vorbis block: 05 3F 00 00 BC 00 00 00 71 0D 00 00 00 00 BB 03 00 00 00 00 BC 00 00 00 C3 00 BB 03 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
   Raw fmt extension: 00 00 04 00 00 00 05 3F 00 00 BC 00 00 00 71 0D 00 00 00 00 BB 03 00 00 00 00 BC 00 00 00 C3 00 BB 03 40 3F 00 00 E8 40 00 00 73 2C 77 FC 08 0B
 
-Skins/Skin01/Play_sfx_OldHH_RengarEEmp_OML/wems/807425802/991365751.wem
+Skins/Skin01/Play_sfx_RengarSkin01_RengarEEmp_OML/wems/807425802/991365751.wem
   Status: OK
   Codec: Wwise custom Vorbis (0xFFFF)
   Compression mode: Wwise custom Vorbis (encoder rate-control mode unknown from WEM)
