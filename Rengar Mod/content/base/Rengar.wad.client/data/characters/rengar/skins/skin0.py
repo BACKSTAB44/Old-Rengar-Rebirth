@@ -112,7 +112,6 @@ entries: map[hash,embed] = {
             simpleSkin: string = "assets/repath/characters/rengar/skins/base/rengar_base.skn"
             texture: file = "assets/repath/characters/rengar/skins/base/rengar_base_tx_cm.tex"
             skinScale: f32 = 0.9
-            vfxSkinSizeOverride: f32 = 14.2
             selfIllumination: f32 = 0.7
             overrideBoundingBox: option[vec3] = {
                 { 180, 250, 180 }
