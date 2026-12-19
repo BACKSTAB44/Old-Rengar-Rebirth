@@ -439,7 +439,6 @@ entries: map[hash,embed] = {
             }
             "Attack4_Actions" = AtomicClipData {
                 mTrackDataName: hash = "Actions"
-                mTickDuration: f32 = 0.034
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_attack4.anm"
                 }
@@ -459,7 +458,6 @@ entries: map[hash,embed] = {
                         mIsKillEvent: bool = false
                     }
                 }
-                mTickDuration: f32 = 0.034
                 mAnimationResourceData: embed = AnimationResourceData {
                     mAnimationFilePath: file = "assets/repath/characters/rengar/skins/base/animations/rengar_attack4.anm"
                 }
