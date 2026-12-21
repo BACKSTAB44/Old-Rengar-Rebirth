@@ -1,7 +1,11 @@
-# v1.3.5
+# v1.3.6
 **IN-GAME CHANGES**
-+ _Changed Kha'Zix interaction VO from "First Encounter" to the old behavior._ [[PREVIEW]](https://youtu.be/uAcS34lKjRI)
-+ **FIXED:** _Restored Bonetooth VO for winning "The Hunt is On!" (live bug)._ 
-+ **FIXED:** _Empowered Q no longer snaps Rengar onto the target (live bug)._
++ _Minor VFX tweaks to closely match old ones._
++ _Added stack count on the Bonetooth icon._
++ _Restored missing E SFX variations._
++ _Restored missing Attack SFX variations._
++ _Adjusted R SFX settings to match the old ones._
++ _All SFX reverted to their S6 encoding settings._
++ **FIXED:** _Empowered tooltips once again show cooldown (live bug)._
 #
 _Release by: [BACKSTAB](https://x.com/backstab44)_
